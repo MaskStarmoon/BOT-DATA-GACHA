@@ -1,0 +1,19 @@
+[
+  {
+    "nama": "Amiya E1",
+    "id": "R00E1",
+    "b": 5,
+    "harga": 52,
+    "dropRate": -,
+    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_1+b.png"
+  },
+  {
+    "nama": "Amiya E2",
+    "id": "R00E2",
+    "b": 5,
+    "harga": 52,
+    "dropRate": -,
+    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_2b.png"
+  }
+  
+]

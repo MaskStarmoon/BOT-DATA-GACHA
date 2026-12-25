@@ -4,7 +4,7 @@
     "id": "R00E1",
     "b": 5,
     "harga": 52,
-    "dropRate": -,
+    "dropRate": 5,
     "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_1+b.png"
   },
   {
@@ -12,7 +12,7 @@
     "id": "R00E2",
     "b": 5,
     "harga": 52,
-    "dropRate": -,
+    "dropRate": 5,
     "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_2b.png"
   }
   

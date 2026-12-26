@@ -37,7 +37,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_009_12fce_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_009_12fce_1b.png"
   },
   {
     "nama": "Ch'en E1",
@@ -1781,7 +1781,7 @@
     "b": 1,
     "harga": 9.2,
     "dropRate": 40,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_285_medic2_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_285_medic2_1b.png"
   },
   {
     "nama": "Castle-3",
@@ -1789,7 +1789,7 @@
     "b": 1,
     "harga": 9.2,
     "dropRate": 40,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_286_cast3_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_286_cast3_1b.png"
   },
   {
     "nama": "Matoimaru E1",
@@ -2405,7 +2405,7 @@
     "b": 1,
     "harga": 9.2,
     "dropRate": 40,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_376_therex_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_376_therex_1b.png"
   },
   {
     "nama": "Asbestos E1",
@@ -2845,7 +2845,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_500_noirc_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_500_noirc_1b.png"
   },
   {
     "nama": "Durin",
@@ -2853,7 +2853,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_501_durin_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_501_durin_1b.png"
   },
   {
     "nama": "Yato",
@@ -2861,7 +2861,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_502_nblade_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_502_nblade_1b.png"
   },
   {
     "nama": "Rangers",
@@ -2869,6 +2869,6 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_503_rang_1.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_503_rang_1b.png"
   }
 ]

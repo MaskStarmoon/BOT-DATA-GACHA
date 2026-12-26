@@ -5,7 +5,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_1%2Bb.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_1%2Bb.png"
   },
   {
     "nama": "Amiya E2",
@@ -13,7 +13,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_2b.png"
   },
   {
     "nama": "Kal'tsit E1",
@@ -21,7 +21,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_1b.png"
   },
   {
     "nama": "Kal'tsit E2",
@@ -29,7 +29,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_2b.png"
   },
   {
     "nama": "12F",
@@ -37,7 +37,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_009_12fce.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_009_12fce_1.png"
   },
   {
     "nama": "Ch'en E1",
@@ -45,7 +45,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_010_chen_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_010_chen_1b.png"
   },
   {
     "nama": "Ch'en E2",
@@ -53,7 +53,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_010_chen_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_010_chen_2b.png"
   },
   {
     "nama": "Blaze E1",
@@ -61,7 +61,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_017_huang_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_017_huang_1b.png"
   },
   {
     "nama": "Blaze E2",
@@ -69,7 +69,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_017_huang_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_017_huang_2b.png"
   },
   {
     "nama": "Sora E1",
@@ -77,7 +77,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_101_sora_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_101_sora_1b.png"
   },
   {
     "nama": "Sora E2",
@@ -85,7 +85,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_101_sora_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_101_sora_2b.png"
   },
   {
     "nama": "Lava the Purgatory E1",
@@ -93,7 +93,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_1b.png"
   },
   {
     "nama": "Lava the Purgatory E2",
@@ -101,7 +101,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_2b.png"
   },
   {
     "nama": "Skadi the Corrupting Heart E1",
@@ -109,7 +109,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_1b.png"
   },
   {
     "nama": "Skadi the Corrupting Heart E2",
@@ -117,7 +117,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_2b.png"
   },
   {
     "nama": "Texas E1",
@@ -125,7 +125,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_102_texas_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_102_texas_1b.png"
   },
   {
     "nama": "Texas E2",
@@ -133,7 +133,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_102_texas_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_102_texas_2b.png"
   },
   {
     "nama": "Exusiai E1",
@@ -141,7 +141,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_103_angel_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_1b.png"
   },
   {
     "nama": "Exusiai E2",
@@ -149,7 +149,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_103_angel_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_2b.png"
   },
   {
     "nama": "Franka E1",
@@ -157,7 +157,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_106_franka_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_106_franka_1b.png"
   },
   {
     "nama": "Franka E2",
@@ -165,7 +165,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_106_franka_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_106_franka_2b.png"
   },
   {
     "nama": "Liskarm E1",
@@ -173,7 +173,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_1b.png"
   },
   {
     "nama": "Liskarm E2",
@@ -181,7 +181,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_2b.png"
   },
   {
     "nama": "Silence E1",
@@ -189,7 +189,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_108_silent_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_108_silent_1b.png"
   },
   {
     "nama": "Silence E2",
@@ -197,7 +197,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_108_silent_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_108_silent_2b.png"
   },
   {
     "nama": "Gitano E1",
@@ -205,7 +205,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_1b.png"
   },
   {
     "nama": "Gitano E2",
@@ -213,7 +213,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_2b.png"
   },
   {
     "nama": "Deepcolor E1",
@@ -221,7 +221,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_1b.png"
   },
   {
     "nama": "Deepcolor E2",
@@ -229,7 +229,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_2b.png"
   },
   {
     "nama": "Siege E1",
@@ -237,7 +237,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_112_siege_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_112_siege_1b.png"
   },
   {
     "nama": "Siege E2",
@@ -245,7 +245,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_112_siege_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_112_siege_2b.png"
   },
   {
     "nama": "W E1",
@@ -253,7 +253,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_1b.png"
   },
   {
     "nama": "W E2",
@@ -261,7 +261,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_2b.png"
   },
   {
     "nama": "Zima E1",
@@ -269,7 +269,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_1b.png"
   },
   {
     "nama": "Zima E2",
@@ -277,7 +277,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_2b.png"
   },
   {
     "nama": "Myrrh E1",
@@ -285,7 +285,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_1b.png"
   },
   {
     "nama": "Myrrh E2",
@@ -293,7 +293,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_2b.png"
   },
   {
     "nama": "Shirayuki E1",
@@ -301,7 +301,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_1b.png"
   },
   {
     "nama": "Shirayuki E2",
@@ -309,7 +309,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_2b.png"
   },
   {
     "nama": "Hibiscus E1",
@@ -317,7 +317,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_120_hibisc_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_120_hibisc_1b.png"
   },
   {
     "nama": "Lava E1",
@@ -325,7 +325,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_121_lava_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_121_lava_1b.png"
   },
   {
     "nama": "Beagle E1",
@@ -333,7 +333,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_122_beagle_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_122_beagle_1b.png"
   },
   {
     "nama": "Fang E1",
@@ -341,7 +341,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_123_fang_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_123_fang_1b.png"
   },
   {
     "nama": "Kroos E1",
@@ -349,7 +349,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_124_kroos_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_124_kroos_1b.png"
   },
   {
     "nama": "Meteor E1",
@@ -357,7 +357,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_1b.png"
   },
   {
     "nama": "Meteor E2",
@@ -365,7 +365,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_2b.png"
   },
   {
     "nama": "Estelle E1",
@@ -373,7 +373,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_127_estell_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_127_estell_1b.png"
   },
   {
     "nama": "Estelle E2",
@@ -381,7 +381,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_127_estell_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_127_estell_2b.png"
   },
   {
     "nama": "Ptilopsis E1",
@@ -389,7 +389,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_1b.png"
   },
   {
     "nama": "Ptilopsis E2",
@@ -397,7 +397,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_2b.png"
   },
   {
     "nama": "Blue Poison E1",
@@ -405,7 +405,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_1b.png"
   },
   {
     "nama": "Blue Poison E2",
@@ -413,7 +413,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_2b.png"
   },
   {
     "nama": "Dobermann E1",
@@ -421,7 +421,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_1b.png"
   },
   {
     "nama": "Dobermann E2",
@@ -429,7 +429,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_2b.png"
   },
   {
     "nama": "Flamebringer E1",
@@ -437,7 +437,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_1b.png"
   },
   {
     "nama": "Flamebringer E2",
@@ -445,7 +445,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_2b.png"
   },
   {
     "nama": "May E1",
@@ -453,7 +453,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_133_mm_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_133_mm_1b.png"
   },
   {
     "nama": "May E2",
@@ -461,7 +461,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_133_mm_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_133_mm_2b.png"
   },
   {
     "nama": "Ifrit E1",
@@ -469,7 +469,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_1b.png"
   },
   {
     "nama": "Ifrit E2",
@@ -477,7 +477,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_2b.png"
   },
   {
     "nama": "Hoshiguma E1",
@@ -485,7 +485,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_1b.png"
   },
   {
     "nama": "Hoshiguma E2",
@@ -493,7 +493,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_2b.png"
   },
   {
     "nama": "Beehunter E1",
@@ -501,7 +501,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_1b.png"
   },
   {
     "nama": "Beehunter E2",
@@ -509,7 +509,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_2b.png"
   },
   {
     "nama": "Lappland E1",
@@ -517,7 +517,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_1b.png"
   },
   {
     "nama": "Lappland E2",
@@ -525,7 +525,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_2b.png"
   },
   {
     "nama": "Haze E1",
@@ -533,7 +533,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_141_nights_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_141_nights_1b.png"
   },
   {
     "nama": "Haze E2",
@@ -541,7 +541,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_141_nights_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_141_nights_2b.png"
   },
   {
     "nama": "Specter E1",
@@ -549,7 +549,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_1b.png"
   },
   {
     "nama": "Specter E2",
@@ -557,7 +557,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_2b.png"
   },
   {
     "nama": "Projekt Red E1",
@@ -565,7 +565,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_144_red_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_144_red_1b.png"
   },
   {
     "nama": "Projekt Red E2",
@@ -573,7 +573,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_144_red_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_144_red_2b.png"
   },
   {
     "nama": "Provence E1",
@@ -581,7 +581,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_145_prove_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_145_prove_1b.png"
   },
   {
     "nama": "Provence E2",
@@ -589,7 +589,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_145_prove_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_145_prove_2b.png"
   },
   {
     "nama": "Shining E1",
@@ -597,7 +597,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_147_shining_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_147_shining_1b.png"
   },
   {
     "nama": "Shining E2",
@@ -605,7 +605,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_147_shining_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_147_shining_2b.png"
   },
   {
     "nama": "Nearl E1",
@@ -613,7 +613,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_1b.png"
   },
   {
     "nama": "Nearl E2",
@@ -621,7 +621,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_2b.png"
   },
   {
     "nama": "Scavenger E1",
@@ -629,7 +629,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_149_scave_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_149_scave_1b.png"
   },
   {
     "nama": "Scavenger E2",
@@ -637,7 +637,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_149_scave_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_149_scave_2b.png"
   },
   {
     "nama": "Cuora E1",
@@ -645,7 +645,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_1b.png"
   },
   {
     "nama": "Cuora E2",
@@ -653,7 +653,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_2b.png"
   },
   {
     "nama": "Myrtle E1",
@@ -661,7 +661,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_1b.png"
   },
   {
     "nama": "Myrtle E2",
@@ -669,7 +669,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_2b.png"
   },
   {
     "nama": "Indra E1",
@@ -677,7 +677,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_1b.png"
   },
   {
     "nama": "Indra E2",
@@ -685,7 +685,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_2b.png"
   },
   {
     "nama": "Firewatch E1",
@@ -693,7 +693,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_158_milu_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_158_milu_1b.png"
   },
   {
     "nama": "Firewatch E2",
@@ -701,7 +701,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_158_milu_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_158_milu_2b.png"
   },
   {
     "nama": "Conviction E1",
@@ -709,7 +709,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_1b.png"
   },
   {
     "nama": "Conviction E2",
@@ -717,7 +717,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_2b.png"
   },
   {
     "nama": "Vulcan E1",
@@ -725,7 +725,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_1b.png"
   },
   {
     "nama": "Vulcan E2",
@@ -733,7 +733,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_2b.png"
   },
   {
     "nama": "Nightmare E1",
@@ -741,7 +741,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_1b.png"
   },
   {
     "nama": "Nightmare E2",
@@ -749,7 +749,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_2b.png"
   },
   {
     "nama": "Skyfire E1",
@@ -757,7 +757,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_1b.png"
   },
   {
     "nama": "Skyfire E2",
@@ -765,7 +765,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_2b.png"
   },
   {
     "nama": "Warfarin E1",
@@ -773,7 +773,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_1b.png"
   },
   {
     "nama": "Warfarin E2",
@@ -781,7 +781,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_2b.png"
   },
   {
     "nama": "SilverAsh E1",
@@ -789,7 +789,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_1b.png"
   },
   {
     "nama": "SilverAsh E2",
@@ -797,7 +797,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_2b.png"
   },
   {
     "nama": "Cliffheart E1",
@@ -805,7 +805,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_1b.png"
   },
   {
     "nama": "Cliffheart E2",
@@ -813,7 +813,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_2b.png"
   },
   {
     "nama": "Pramanix E1",
@@ -821,7 +821,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_1b.png"
   },
   {
     "nama": "Pramanix E2",
@@ -829,7 +829,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_2b.png"
   },
   {
     "nama": "Nightingale E1",
@@ -837,7 +837,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_1b.png"
   },
   {
     "nama": "Nightingale E2",
@@ -845,7 +845,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_2b.png"
   },
   {
     "nama": "Eyjafjalla E1",
@@ -853,7 +853,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_1b.png"
   },
   {
     "nama": "Eyjafjalla E2",
@@ -861,7 +861,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_2b.png"
   },
   {
     "nama": "Perfumer E1",
@@ -869,7 +869,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_181_flower_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_181_flower_1b.png"
   },
   {
     "nama": "Perfumer E2",
@@ -877,7 +877,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_181_flower_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_181_flower_2b.png"
   },
   {
     "nama": "Earthspirit E1",
@@ -885,7 +885,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_1b.png"
   },
   {
     "nama": "Earthspirit E2",
@@ -893,7 +893,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_2b.png"
   },
   {
     "nama": "Mousse E1",
@@ -901,7 +901,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_1b.png"
   },
   {
     "nama": "Mousse E2",
@@ -909,7 +909,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_2b.png"
   },
   {
     "nama": "Gavial E1",
@@ -917,7 +917,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_1b.png"
   },
   {
     "nama": "Gavial E2",
@@ -925,7 +925,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_2b.png"
   },
   {
     "nama": "Hellagur E1",
@@ -933,7 +933,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_188_helage_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_188_helage_1b.png"
   },
   {
     "nama": "Hellagur E2",
@@ -941,7 +941,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_188_helage_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_188_helage_2b.png"
   },
   {
     "nama": "Vermeil E1",
@@ -949,7 +949,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_190_clour_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_190_clour_1b.png"
   },
   {
     "nama": "Vermeil E2",
@@ -957,7 +957,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_190_clour_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_190_clour_2b.png"
   },
   {
     "nama": "Plume E1",
@@ -965,7 +965,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_192_falco_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_192_falco_1b.png"
   },
   {
     "nama": "Frostleaf E1",
@@ -973,7 +973,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_1b.png"
   },
   {
     "nama": "Frostleaf E2",
@@ -981,7 +981,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_2b.png"
   },
   {
     "nama": "Istina E1",
@@ -989,7 +989,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_1b.png"
   },
   {
     "nama": "Istina E2",
@@ -997,7 +997,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_2b.png"
   },
   {
     "nama": "Gummy E1",
@@ -1005,7 +1005,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_1b.png"
   },
   {
     "nama": "Gummy E2",
@@ -1013,7 +1013,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_2b.png"
   },
   {
     "nama": "Rosa E1",
@@ -1021,7 +1021,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_197_poca_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_197_poca_1b.png"
   },
   {
     "nama": "Rosa E2",
@@ -1029,7 +1029,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_197_poca_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_197_poca_2b.png"
   },
   {
     "nama": "Courier E1",
@@ -1037,7 +1037,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_1b.png"
   },
   {
     "nama": "Courier E2",
@@ -1045,7 +1045,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_2b.png"
   },
   {
     "nama": "Matterhorn E1",
@@ -1053,7 +1053,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_199_yak_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_199_yak_1b.png"
   },
   {
     "nama": "Matterhorn E2",
@@ -1061,7 +1061,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_199_yak_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_199_yak_2b.png"
   },
   {
     "nama": "Croissant E1",
@@ -1069,7 +1069,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_1b.png"
   },
   {
     "nama": "Croissant E2",
@@ -1077,7 +1077,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_2b.png"
   },
   {
     "nama": "Ceobe E1",
@@ -1085,7 +1085,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_1b.png"
   },
   {
     "nama": "Ceobe E2",
@@ -1093,7 +1093,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_2b.png"
   },
   {
     "nama": "Nian E1",
@@ -1101,7 +1101,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_1b.png"
   },
   {
     "nama": "Nian E2",
@@ -1109,7 +1109,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_2b.png"
   },
   {
     "nama": "Dusk E1",
@@ -1117,7 +1117,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_1b.png"
   },
   {
     "nama": "Dusk E2",
@@ -1125,7 +1125,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_2b.png"
   },
   {
     "nama": "Saria E1",
@@ -1133,7 +1133,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_1b.png"
   },
   {
     "nama": "Saria E2",
@@ -1141,7 +1141,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_2b.png"
   },
   {
     "nama": "Platinum E1",
@@ -1149,7 +1149,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_1b.png"
   },
   {
     "nama": "Platinum E2",
@@ -1157,7 +1157,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_2b.png"
   },
   {
     "nama": "Melantha E1",
@@ -1165,7 +1165,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_208_melan_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_208_melan_1b.png"
   },
   {
     "nama": "Cardigan E1",
@@ -1173,7 +1173,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_209_ardign_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_209_ardign_1b.png"
   },
   {
     "nama": "Steward E1",
@@ -1181,7 +1181,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_210_stward_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_210_stward_1b.png"
   },
   {
     "nama": "Adnachiel E1",
@@ -1189,7 +1189,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_211_adnach_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_211_adnach_1b.png"
   },
   {
     "nama": "Ansel E1",
@@ -1197,7 +1197,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_212_ansel_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_212_ansel_1b.png"
   },
   {
     "nama": "Mostima E1",
@@ -1205,7 +1205,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_1b.png"
   },
   {
     "nama": "Mostima E2",
@@ -1213,7 +1213,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_2b.png"
   },
   {
     "nama": "Kafka E1",
@@ -1221,7 +1221,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_1b.png"
   },
   {
     "nama": "Kafka E2",
@@ -1229,7 +1229,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_2b.png"
   },
   {
     "nama": "Manticore E1",
@@ -1237,7 +1237,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_1b.png"
   },
   {
     "nama": "Manticore E2",
@@ -1245,7 +1245,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_2b.png"
   },
   {
     "nama": "Andreana E1",
@@ -1253,7 +1253,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_1b.png"
   },
   {
     "nama": "Andreana E2",
@@ -1261,7 +1261,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_2b.png"
   },
   {
     "nama": "Meteorite E1",
@@ -1269,7 +1269,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_1b.png"
   },
   {
     "nama": "Meteorite E2",
@@ -1277,7 +1277,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_2b.png"
   },
   {
     "nama": "Grani E1",
@@ -1285,7 +1285,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_220_grani_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_220_grani_1b.png"
   },
   {
     "nama": "Grani E2",
@@ -1293,7 +1293,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_220_grani_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_220_grani_2b.png"
   },
   {
     "nama": "Bagpipe E1",
@@ -1301,7 +1301,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_1b.png"
   },
   {
     "nama": "Bagpipe E2",
@@ -1309,7 +1309,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_2b.png"
   },
   {
     "nama": "Aak E1",
@@ -1317,7 +1317,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_225_haak_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_225_haak_1b.png"
   },
   {
     "nama": "Aak E2",
@@ -1325,7 +1325,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_225_haak_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_225_haak_2b.png"
   },
   {
     "nama": "Hung E1",
@@ -1333,7 +1333,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_1b.png"
   },
   {
     "nama": "Hung E2",
@@ -1341,7 +1341,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_2b.png"
   },
   {
     "nama": "Savage E1",
@@ -1349,7 +1349,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_230_savage_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_1b.png"
   },
   {
     "nama": "Savage E2",
@@ -1357,7 +1357,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_230_savage_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_2b.png"
   },
   {
     "nama": "Jessica E1",
@@ -1365,7 +1365,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_1b.png"
   },
   {
     "nama": "Jessica E2",
@@ -1373,7 +1373,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_2b.png"
   },
   {
     "nama": "Rope E1",
@@ -1381,7 +1381,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_236_rope_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_236_rope_1b.png"
   },
   {
     "nama": "Rope E2",
@@ -1389,7 +1389,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_236_rope_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_236_rope_2b.png"
   },
   {
     "nama": "Gravel E1",
@@ -1397,7 +1397,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_1b.png"
   },
   {
     "nama": "Gravel E2",
@@ -1405,7 +1405,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_2b.png"
   },
   {
     "nama": "Vanilla E1",
@@ -1413,7 +1413,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_240_wyvern_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_240_wyvern_1b.png"
   },
   {
     "nama": "FEater E1",
@@ -1421,7 +1421,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_241_panda_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_241_panda_1b.png"
   },
   {
     "nama": "FEater E2",
@@ -1429,7 +1429,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_241_panda_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_241_panda_2b.png"
   },
   {
     "nama": "Mayer E1",
@@ -1437,7 +1437,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_242_otter_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_242_otter_1b.png"
   },
   {
     "nama": "Mayer E2",
@@ -1445,7 +1445,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_242_otter_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_242_otter_2b.png"
   },
   {
     "nama": "Waai Fu E1",
@@ -1453,7 +1453,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_1b.png"
   },
   {
     "nama": "Waai Fu E2",
@@ -1461,7 +1461,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_2b.png"
   },
   {
     "nama": "Magallan E1",
@@ -1469,7 +1469,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_1b.png"
   },
   {
     "nama": "Magallan E2",
@@ -1477,7 +1477,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_2b.png"
   },
   {
     "nama": "Phantom E1",
@@ -1485,7 +1485,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_1b.png"
   },
   {
     "nama": "Phantom E2",
@@ -1493,7 +1493,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_2b.png"
   },
   {
     "nama": "Bibeak E1",
@@ -1501,7 +1501,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_1b.png"
   },
   {
     "nama": "Bibeak E2",
@@ -1509,7 +1509,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_2b.png"
   },
   {
     "nama": "Greyy E1",
@@ -1517,7 +1517,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_1b.png"
   },
   {
     "nama": "Greyy E2",
@@ -1525,7 +1525,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_2b.png"
   },
   {
     "nama": "Shamare E1",
@@ -1533,7 +1533,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_1b.png"
   },
   {
     "nama": "Shamare E2",
@@ -1541,7 +1541,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_2b.png"
   },
   {
     "nama": "Podenco E1",
@@ -1549,7 +1549,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_258_podego_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_258_podego_1b.png"
   },
   {
     "nama": "Podenco E2",
@@ -1557,7 +1557,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_258_podego_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_258_podego_2b.png"
   },
   {
     "nama": "Dur-nar E1",
@@ -1565,7 +1565,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_1b.png"
   },
   {
     "nama": "Dur-nar E2",
@@ -1573,7 +1573,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_2b.png"
   },
   {
     "nama": "Reed E1",
@@ -1581,7 +1581,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_1b.png"
   },
   {
     "nama": "Reed E2",
@@ -1589,7 +1589,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_2b.png"
   },
   {
     "nama": "Skadi E1",
@@ -1597,7 +1597,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_1b.png"
   },
   {
     "nama": "Skadi E2",
@@ -1605,7 +1605,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_2b.png"
   },
   {
     "nama": "Mountain E1",
@@ -1613,7 +1613,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_1b.png"
   },
   {
     "nama": "Mountain E2",
@@ -1621,7 +1621,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_2b.png"
   },
   {
     "nama": "Whislash E1",
@@ -1629,7 +1629,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_1b.png"
   },
   {
     "nama": "Whislash E2",
@@ -1637,7 +1637,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_2b.png"
   },
   {
     "nama": "Arene E1",
@@ -1645,7 +1645,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_1b.png"
   },
   {
     "nama": "Arene E2",
@@ -1653,7 +1653,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_2b.png"
   },
   {
     "nama": "Jaye E1",
@@ -1661,7 +1661,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_272_strong_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_272_strong_1b.png"
   },
   {
     "nama": "Jaye E2",
@@ -1669,7 +1669,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_272_strong_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_272_strong_2b.png"
   },
   {
     "nama": "Astesia E1",
@@ -1677,7 +1677,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_1b.png"
   },
   {
     "nama": "Astesia E2",
@@ -1685,7 +1685,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_2b.png"
   },
   {
     "nama": "Breeze E1",
@@ -1693,7 +1693,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_1b.png"
   },
   {
     "nama": "Breeze E2",
@@ -1701,7 +1701,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_2b.png"
   },
   {
     "nama": "Shaw E1",
@@ -1709,7 +1709,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_1b.png"
   },
   {
     "nama": "Shaw E2",
@@ -1717,7 +1717,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_2b.png"
   },
   {
     "nama": "Orchid E1",
@@ -1725,7 +1725,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_278_orchid_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_278_orchid_1b.png"
   },
   {
     "nama": "Executor E1",
@@ -1733,7 +1733,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_279_excu_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_279_excu_1b.png"
   },
   {
     "nama": "Executor E2",
@@ -1741,7 +1741,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_279_excu_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_279_excu_2b.png"
   },
   {
     "nama": "Popukar E1",
@@ -1749,7 +1749,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_281_popka_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_281_popka_1b.png"
   },
   {
     "nama": "Catapult E1",
@@ -1757,7 +1757,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_282_catap_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_282_catap_1b.png"
   },
   {
     "nama": "Midnight E1",
@@ -1765,7 +1765,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_283_midn_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_283_midn_1b.png"
   },
   {
     "nama": "Spot E1",
@@ -1773,7 +1773,7 @@
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_284_spot_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_284_spot_1b.png"
   },
   {
     "nama": "Lancet-2",
@@ -1781,7 +1781,7 @@
     "b": 1,
     "harga": 9.2,
     "dropRate": 40,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_285_medic2.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_285_medic2_1.png"
   },
   {
     "nama": "Castle-3",
@@ -1789,7 +1789,7 @@
     "b": 1,
     "harga": 9.2,
     "dropRate": 40,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_286_cast3.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_286_cast3_1.png"
   },
   {
     "nama": "Matoimaru E1",
@@ -1797,7 +1797,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_1b.png"
   },
   {
     "nama": "Matoimaru E2",
@@ -1805,7 +1805,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_2b.png"
   },
   {
     "nama": "Vigna E1",
@@ -1813,7 +1813,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_1b.png"
   },
   {
     "nama": "Vigna E2",
@@ -1821,7 +1821,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_2b.png"
   },
   {
     "nama": "Angelina E1",
@@ -1829,7 +1829,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_1b.png"
   },
   {
     "nama": "Angelina E2",
@@ -1837,7 +1837,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_2b.png"
   },
   {
     "nama": "Thorns E1",
@@ -1845,7 +1845,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_1b.png"
   },
   {
     "nama": "Thorns E2",
@@ -1853,7 +1853,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_2b.png"
   },
   {
     "nama": "Ayerscarpe E1",
@@ -1861,7 +1861,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_1b.png"
   },
   {
     "nama": "Ayerscarpe E2",
@@ -1869,7 +1869,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_2b.png"
   },
   {
     "nama": "Sussurro E1",
@@ -1877,7 +1877,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_1b.png"
   },
   {
     "nama": "Sussurro E2",
@@ -1885,7 +1885,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_2b.png"
   },
   {
     "nama": "Cutter E1",
@@ -1893,7 +1893,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_1b.png"
   },
   {
     "nama": "Cutter E2",
@@ -1901,7 +1901,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_2b.png"
   },
   {
     "nama": "Ambriel E1",
@@ -1909,7 +1909,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_1b.png"
   },
   {
     "nama": "Ambriel E2",
@@ -1917,7 +1917,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_2b.png"
   },
   {
     "nama": "Heavyrain E1",
@@ -1925,7 +1925,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_1b.png"
   },
   {
     "nama": "Heavyrain E2",
@@ -1933,7 +1933,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_2b.png"
   },
   {
     "nama": "Leizi E1",
@@ -1941,7 +1941,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_1b.png"
   },
   {
     "nama": "Leizi E2",
@@ -1949,7 +1949,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_2b.png"
   },
   {
     "nama": "Swire E1",
@@ -1957,7 +1957,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_308_swire_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_308_swire_1b.png"
   },
   {
     "nama": "Swire E2",
@@ -1965,7 +1965,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_308_swire_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_308_swire_2b.png"
   },
   {
     "nama": "Mudrock E1",
@@ -1973,7 +1973,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_1b.png"
   },
   {
     "nama": "Mudrock E2",
@@ -1981,7 +1981,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_2b.png"
   },
   {
     "nama": "Bison E1",
@@ -1989,7 +1989,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_325_bison_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_325_bison_1b.png"
   },
   {
     "nama": "Bison E2",
@@ -1997,7 +1997,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_325_bison_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_325_bison_2b.png"
   },
   {
     "nama": "Glaucus E1",
@@ -2005,7 +2005,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_1b.png"
   },
   {
     "nama": "Glaucus E2",
@@ -2013,7 +2013,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_2b.png"
   },
   {
     "nama": "Click E1",
@@ -2021,7 +2021,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_1b.png"
   },
   {
     "nama": "Click E2",
@@ -2029,7 +2029,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_2b.png"
   },
   {
     "nama": "Archetto E1",
@@ -2037,7 +2037,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_332_archet_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_332_archet_1b.png"
   },
   {
     "nama": "Archetto E2",
@@ -2045,7 +2045,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_332_archet_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_332_archet_2b.png"
   },
   {
     "nama": "Sideroca E1",
@@ -2053,7 +2053,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_1b.png"
   },
   {
     "nama": "Sideroca E2",
@@ -2061,7 +2061,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_2b.png"
   },
   {
     "nama": "Scene E1",
@@ -2069,7 +2069,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_1b.png"
   },
   {
     "nama": "Scene E2",
@@ -2077,7 +2077,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_2b.png"
   },
   {
     "nama": "Utage E1",
@@ -2085,7 +2085,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_337_utage_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_337_utage_1b.png"
   },
   {
     "nama": "Utage E2",
@@ -2093,7 +2093,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_337_utage_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_337_utage_2b.png"
   },
   {
     "nama": "Iris E1",
@@ -2101,7 +2101,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_338_iris_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_338_iris_1b.png"
   },
   {
     "nama": "Iris E2",
@@ -2109,7 +2109,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_338_iris_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_338_iris_2b.png"
   },
   {
     "nama": "Schwarz E1",
@@ -2117,7 +2117,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_1b.png"
   },
   {
     "nama": "Schwarz E2",
@@ -2125,7 +2125,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_2b.png"
   },
   {
     "nama": "Tsukinogi E1",
@@ -2133,7 +2133,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_1b.png"
   },
   {
     "nama": "Tsukinogi E2",
@@ -2141,7 +2141,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_2b.png"
   },
   {
     "nama": "Beeswax E1",
@@ -2149,7 +2149,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_1b.png"
   },
   {
     "nama": "Beeswax E2",
@@ -2157,7 +2157,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_2b.png"
   },
   {
     "nama": "Folinic E1",
@@ -2165,7 +2165,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_1b.png"
   },
   {
     "nama": "Folinic E2",
@@ -2173,7 +2173,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_2b.png"
   },
   {
     "nama": "Aosta E1",
@@ -2181,7 +2181,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_1b.png"
   },
   {
     "nama": "Aosta E2",
@@ -2189,7 +2189,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_2b.png"
   },
   {
     "nama": "Jackie E1",
@@ -2197,7 +2197,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_1b.png"
   },
   {
     "nama": "Jackie E2",
@@ -2205,7 +2205,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_2b.png"
   },
   {
     "nama": "Ceylon E1",
@@ -2213,7 +2213,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_1b.png"
   },
   {
     "nama": "Ceylon E2",
@@ -2221,7 +2221,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_2b.png"
   },
   {
     "nama": "Chiave E1",
@@ -2229,7 +2229,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_1b.png"
   },
   {
     "nama": "Chiave E2",
@@ -2237,7 +2237,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_2b.png"
   },
   {
     "nama": "Surtr E1",
@@ -2245,7 +2245,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_1b.png"
   },
   {
     "nama": "Surtr E2",
@@ -2253,7 +2253,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_2b.png"
   },
   {
     "nama": "Ethan E1",
@@ -2261,7 +2261,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_1b.png"
   },
   {
     "nama": "Ethan E2",
@@ -2269,7 +2269,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_2b.png"
   },
   {
     "nama": "Broca E1",
@@ -2277,7 +2277,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_356_broca_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_356_broca_1b.png"
   },
   {
     "nama": "Broca E2",
@@ -2285,7 +2285,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_356_broca_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_356_broca_2b.png"
   },
   {
     "nama": "Suzuran E1",
@@ -2293,7 +2293,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_1b.png"
   },
   {
     "nama": "Suzuran E2",
@@ -2301,7 +2301,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_2b.png"
   },
   {
     "nama": "Saga E1",
@@ -2309,7 +2309,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_362_saga_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_362_saga_1b.png"
   },
   {
     "nama": "Saga E2",
@@ -2317,7 +2317,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_362_saga_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_362_saga_2b.png"
   },
   {
     "nama": "Toddifons E1",
@@ -2325,7 +2325,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_363_toddi_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_363_toddi_1b.png"
   },
   {
     "nama": "Toddifons E2",
@@ -2333,7 +2333,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_363_toddi_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_363_toddi_2b.png"
   },
   {
     "nama": "April E1",
@@ -2341,7 +2341,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_1b.png"
   },
   {
     "nama": "April E2",
@@ -2349,7 +2349,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_2b.png"
   },
   {
     "nama": "Aciddrop E1",
@@ -2357,7 +2357,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_1b.png"
   },
   {
     "nama": "Aciddrop E2",
@@ -2365,7 +2365,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_2b.png"
   },
   {
     "nama": "GreyThroat E1",
@@ -2373,7 +2373,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_1b.png"
   },
   {
     "nama": "GreyThroat E2",
@@ -2381,7 +2381,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_2b.png"
   },
   {
     "nama": "Leonhardt E1",
@@ -2389,7 +2389,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_1b.png"
   },
   {
     "nama": "Leonhardt E2",
@@ -2397,7 +2397,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_2b.png"
   },
   {
     "nama": "THRM-EX",
@@ -2405,7 +2405,7 @@
     "b": 1,
     "harga": 9.2,
     "dropRate": 40,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_376_therex.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_376_therex_1.png"
   },
   {
     "nama": "Asbestos E1",
@@ -2413,7 +2413,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_1b.png"
   },
   {
     "nama": "Asbestos E2",
@@ -2421,7 +2421,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_2b.png"
   },
   {
     "nama": "Sesa E1",
@@ -2429,7 +2429,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_1b.png"
   },
   {
     "nama": "Sesa E2",
@@ -2437,7 +2437,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_2b.png"
   },
   {
     "nama": "Bubble E1",
@@ -2445,7 +2445,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_1b.png"
   },
   {
     "nama": "Bubble E2",
@@ -2453,7 +2453,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_2b.png"
   },
   {
     "nama": "Snowsant E1",
@@ -2461,7 +2461,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_1b.png"
   },
   {
     "nama": "Snowsant E2",
@@ -2469,7 +2469,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_2b.png"
   },
   {
     "nama": "Purestream E1",
@@ -2477,7 +2477,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_1b.png"
   },
   {
     "nama": "Purestream E2",
@@ -2485,7 +2485,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_2b.png"
   },
   {
     "nama": "Mint E1",
@@ -2493,7 +2493,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_388_mint_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_388_mint_1b.png"
   },
   {
     "nama": "Mint E2",
@@ -2501,7 +2501,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_388_mint_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_388_mint_2b.png"
   },
   {
     "nama": "Rosmontis E1",
@@ -2509,7 +2509,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_1b.png"
   },
   {
     "nama": "Rosmontis E2",
@@ -2517,7 +2517,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_2b.png"
   },
   {
     "nama": "Weedy E1",
@@ -2525,7 +2525,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_1b.png"
   },
   {
     "nama": "Weedy E2",
@@ -2533,7 +2533,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_2b.png"
   },
   {
     "nama": "Elysium E1",
@@ -2541,7 +2541,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_1b.png"
   },
   {
     "nama": "Elysium E2",
@@ -2549,7 +2549,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_2b.png"
   },
   {
     "nama": "Tuye E1",
@@ -2557,7 +2557,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_1b.png"
   },
   {
     "nama": "Tuye E2",
@@ -2565,7 +2565,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_2b.png"
   },
   {
     "nama": "Absinthe E1",
@@ -2573,7 +2573,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_405_absin_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_405_absin_1b.png"
   },
   {
     "nama": "Absinthe E2",
@@ -2581,7 +2581,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_405_absin_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_405_absin_2b.png"
   },
   {
     "nama": "Tomimi E1",
@@ -2589,7 +2589,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_1b.png"
   },
   {
     "nama": "Tomimi E2",
@@ -2597,7 +2597,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_2b.png"
   },
   {
     "nama": "Flint E1",
@@ -2605,7 +2605,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_415_flint_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_415_flint_1b.png"
   },
   {
     "nama": "Flint E2",
@@ -2613,7 +2613,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_415_flint_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_415_flint_2b.png"
   },
   {
     "nama": "Eunectes E1",
@@ -2621,7 +2621,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_1b.png"
   },
   {
     "nama": "Eunectes E2",
@@ -2629,7 +2629,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_2b.png"
   },
   {
     "nama": "Blemishine E1",
@@ -2637,7 +2637,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_1b.png"
   },
   {
     "nama": "Blemishine E2",
@@ -2645,7 +2645,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_2b.png"
   },
   {
     "nama": "Whisperain E1",
@@ -2653,7 +2653,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_1b.png"
   },
   {
     "nama": "Whisperain E2",
@@ -2661,7 +2661,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_2b.png"
   },
   {
     "nama": "Pinecone E1",
@@ -2669,7 +2669,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_1b.png"
   },
   {
     "nama": "Pinecone E2",
@@ -2677,7 +2677,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_2b.png"
   },
   {
     "nama": "Robin E1",
@@ -2685,7 +2685,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_451_robin_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_451_robin_1b.png"
   },
   {
     "nama": "Robin E2",
@@ -2693,7 +2693,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_451_robin_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_451_robin_2b.png"
   },
   {
     "nama": "Beanstalk E1",
@@ -2701,7 +2701,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_1b.png"
   },
   {
     "nama": "Beanstalk E2",
@@ -2709,7 +2709,7 @@
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_2b.png"
   },
   {
     "nama": "Mr. Nothing E1",
@@ -2717,7 +2717,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_1b.png"
   },
   {
     "nama": "Mr. Nothing E2",
@@ -2725,7 +2725,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_2b.png"
   },
   {
     "nama": "Ash E1",
@@ -2733,7 +2733,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_456_ash_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_456_ash_1b.png"
   },
   {
     "nama": "Ash E2",
@@ -2741,7 +2741,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_456_ash_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_456_ash_2b.png"
   },
   {
     "nama": "Blitz E1",
@@ -2749,7 +2749,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_457_blitz_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_457_blitz_1b.png"
   },
   {
     "nama": "Blitz E2",
@@ -2757,7 +2757,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_457_blitz_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_457_blitz_2b.png"
   },
   {
     "nama": "Frost E1",
@@ -2765,7 +2765,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_458_rfrost_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_458_rfrost_1b.png"
   },
   {
     "nama": "Frost E2",
@@ -2773,7 +2773,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_458_rfrost_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_458_rfrost_2b.png"
   },
   {
     "nama": "Tachanka E1",
@@ -2781,7 +2781,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_1b.png"
   },
   {
     "nama": "Tachanka E2",
@@ -2789,7 +2789,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_2b.png"
   },
   {
     "nama": "Passenger E1",
@@ -2797,7 +2797,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_1b.png"
   },
   {
     "nama": "Passenger E2",
@@ -2805,7 +2805,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_2b.png"
   },
   {
     "nama": "Gladiia E1",
@@ -2813,7 +2813,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_474_glady_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_474_glady_1b.png"
   },
   {
     "nama": "Gladiia E2",
@@ -2821,7 +2821,7 @@
     "b": 6,
     "harga": 70.2,
     "dropRate": 1,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_474_glady_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_474_glady_2b.png"
   },
   {
     "nama": "Akafuyu E1",
@@ -2829,7 +2829,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_1b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_1b.png"
   },
   {
     "nama": "Akafuyu E2",
@@ -2837,7 +2837,7 @@
     "b": 5,
     "harga": 52,
     "dropRate": 5,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_2b.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_2b.png"
   },
   {
     "nama": "Noir Corne",
@@ -2845,7 +2845,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_500_noirc.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_500_noirc_1.png"
   },
   {
     "nama": "Durin",
@@ -2853,7 +2853,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_501_durin.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_501_durin_1.png"
   },
   {
     "nama": "Yato",
@@ -2861,7 +2861,7 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_502_nblade.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_502_nblade_1.png"
   },
   {
     "nama": "Rangers",
@@ -2869,6 +2869,6 @@
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
-    "card": "https://raw.githubusercontent.com/0zl/ArknightsGameResource/refs/heads/main/avatar/char_503_rang.png"
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/portrait/char_503_rang_1.png"
   }
 ]

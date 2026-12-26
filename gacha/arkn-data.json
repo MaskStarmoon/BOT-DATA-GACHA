@@ -1,7 +1,7 @@
 [
   {
     "nama": "Amiya E1",
-    "id": "R001E1",
+    "id": "R001",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -9,7 +9,7 @@
   },
   {
     "nama": "Amiya E2",
-    "id": "R001E2",
+    "id": "R001U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -17,7 +17,7 @@
   },
   {
     "nama": "Kal'tsit E1",
-    "id": "R002E1",
+    "id": "R002",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -25,7 +25,7 @@
   },
   {
     "nama": "Kal'tsit E2",
-    "id": "R002E2",
+    "id": "R002U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -33,7 +33,7 @@
   },
   {
     "nama": "Ch'en E1",
-    "id": "R003E1",
+    "id": "R003",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -41,7 +41,7 @@
   },
   {
     "nama": "Ch'en E2",
-    "id": "R003E2",
+    "id": "R003U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -49,7 +49,7 @@
   },
   {
     "nama": "Blaze E1",
-    "id": "R004E1",
+    "id": "R004",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -57,7 +57,7 @@
   },
   {
     "nama": "Blaze E2",
-    "id": "R004E2",
+    "id": "R004U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -65,7 +65,7 @@
   },
   {
     "nama": "Sora E1",
-    "id": "R005E1",
+    "id": "R005",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -73,7 +73,7 @@
   },
   {
     "nama": "Sora E2",
-    "id": "R005E2",
+    "id": "R005U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -81,7 +81,7 @@
   },
   {
     "nama": "Lava the Purgatory E1",
-    "id": "R006E1",
+    "id": "R006",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -89,7 +89,7 @@
   },
   {
     "nama": "Lava the Purgatory E2",
-    "id": "R006E2",
+    "id": "R006U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -97,7 +97,7 @@
   },
   {
     "nama": "Skadi the Corrupting Heart E1",
-    "id": "R007E1",
+    "id": "R007",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -105,7 +105,7 @@
   },
   {
     "nama": "Skadi the Corrupting Heart E2",
-    "id": "R007E2",
+    "id": "R007U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -113,7 +113,7 @@
   },
   {
     "nama": "Texas E1",
-    "id": "R008E1",
+    "id": "R008",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -121,7 +121,7 @@
   },
   {
     "nama": "Texas E2",
-    "id": "R008E2",
+    "id": "R008U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -129,7 +129,7 @@
   },
   {
     "nama": "Exusiai E1",
-    "id": "R009E1",
+    "id": "R009",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -137,7 +137,7 @@
   },
   {
     "nama": "Exusiai E2",
-    "id": "R009E2",
+    "id": "R009U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -145,7 +145,7 @@
   },
   {
     "nama": "Franka E1",
-    "id": "R010E1",
+    "id": "R010",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -153,7 +153,7 @@
   },
   {
     "nama": "Franka E2",
-    "id": "R010E2",
+    "id": "R010U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -161,7 +161,7 @@
   },
   {
     "nama": "Liskarm E1",
-    "id": "R011E1",
+    "id": "R011",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -169,7 +169,7 @@
   },
   {
     "nama": "Liskarm E2",
-    "id": "R011E2",
+    "id": "R011U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -177,7 +177,7 @@
   },
   {
     "nama": "Silence E1",
-    "id": "R012E1",
+    "id": "R012",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -185,7 +185,7 @@
   },
   {
     "nama": "Silence E2",
-    "id": "R012E2",
+    "id": "R012U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -193,7 +193,7 @@
   },
   {
     "nama": "Gitano E1",
-    "id": "R013E1",
+    "id": "R013",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -201,7 +201,7 @@
   },
   {
     "nama": "Gitano E2",
-    "id": "R013E2",
+    "id": "R013U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -209,7 +209,7 @@
   },
   {
     "nama": "Deepcolor E1",
-    "id": "R014E1",
+    "id": "R014",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -217,7 +217,7 @@
   },
   {
     "nama": "Deepcolor E2",
-    "id": "R014E2",
+    "id": "R014U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -225,7 +225,7 @@
   },
   {
     "nama": "Siege E1",
-    "id": "R015E1",
+    "id": "R015",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -233,7 +233,7 @@
   },
   {
     "nama": "Siege E2",
-    "id": "R015E2",
+    "id": "R015U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -241,7 +241,7 @@
   },
   {
     "nama": "W E1",
-    "id": "R016E1",
+    "id": "R016",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -249,7 +249,7 @@
   },
   {
     "nama": "W E2",
-    "id": "R016E2",
+    "id": "R016U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -257,7 +257,7 @@
   },
   {
     "nama": "Zima E1",
-    "id": "R017E1",
+    "id": "R017",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -265,7 +265,7 @@
   },
   {
     "nama": "Zima E2",
-    "id": "R017E2",
+    "id": "R017U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -273,7 +273,7 @@
   },
   {
     "nama": "Myrrh E1",
-    "id": "R018E1",
+    "id": "R018",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -281,7 +281,7 @@
   },
   {
     "nama": "Myrrh E2",
-    "id": "R018E2",
+    "id": "R018U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -289,7 +289,7 @@
   },
   {
     "nama": "Shirayuki E1",
-    "id": "R019E1",
+    "id": "R019",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -297,7 +297,7 @@
   },
   {
     "nama": "Shirayuki E2",
-    "id": "R019E2",
+    "id": "R019U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -305,7 +305,7 @@
   },
   {
     "nama": "Hibiscus E1",
-    "id": "R020E1",
+    "id": "R020",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -313,7 +313,7 @@
   },
   {
     "nama": "Lava E1",
-    "id": "R021E1",
+    "id": "R021",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -321,7 +321,7 @@
   },
   {
     "nama": "Beagle E1",
-    "id": "R022E1",
+    "id": "R022",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -329,7 +329,7 @@
   },
   {
     "nama": "Fang E1",
-    "id": "R023E1",
+    "id": "R023",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -337,7 +337,7 @@
   },
   {
     "nama": "Kroos E1",
-    "id": "R024E1",
+    "id": "R024",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -345,7 +345,7 @@
   },
   {
     "nama": "Meteor E1",
-    "id": "R025E1",
+    "id": "R025",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -353,7 +353,7 @@
   },
   {
     "nama": "Meteor E2",
-    "id": "R025E2",
+    "id": "R025U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -361,7 +361,7 @@
   },
   {
     "nama": "Estelle E1",
-    "id": "R026E1",
+    "id": "R026",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -369,7 +369,7 @@
   },
   {
     "nama": "Estelle E2",
-    "id": "R026E2",
+    "id": "R026U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -377,7 +377,7 @@
   },
   {
     "nama": "Ptilopsis E1",
-    "id": "R027E1",
+    "id": "R027",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -385,7 +385,7 @@
   },
   {
     "nama": "Ptilopsis E2",
-    "id": "R027E2",
+    "id": "R027U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -393,7 +393,7 @@
   },
   {
     "nama": "Blue Poison E1",
-    "id": "R028E1",
+    "id": "R028",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -401,7 +401,7 @@
   },
   {
     "nama": "Blue Poison E2",
-    "id": "R028E2",
+    "id": "R028U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -409,7 +409,7 @@
   },
   {
     "nama": "Dobermann E1",
-    "id": "R029E1",
+    "id": "R029",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -417,7 +417,7 @@
   },
   {
     "nama": "Dobermann E2",
-    "id": "R029E2",
+    "id": "R029U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -425,7 +425,7 @@
   },
   {
     "nama": "Flamebringer E1",
-    "id": "R030E1",
+    "id": "R030",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -433,7 +433,7 @@
   },
   {
     "nama": "Flamebringer E2",
-    "id": "R030E2",
+    "id": "R030U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -441,7 +441,7 @@
   },
   {
     "nama": "May E1",
-    "id": "R031E1",
+    "id": "R031",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -449,7 +449,7 @@
   },
   {
     "nama": "May E2",
-    "id": "R031E2",
+    "id": "R031U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -457,7 +457,7 @@
   },
   {
     "nama": "Ifrit E1",
-    "id": "R032E1",
+    "id": "R032",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -465,7 +465,7 @@
   },
   {
     "nama": "Ifrit E2",
-    "id": "R032E2",
+    "id": "R032U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -473,7 +473,7 @@
   },
   {
     "nama": "Hoshiguma E1",
-    "id": "R033E1",
+    "id": "R033",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -481,7 +481,7 @@
   },
   {
     "nama": "Hoshiguma E2",
-    "id": "R033E2",
+    "id": "R033U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -489,7 +489,7 @@
   },
   {
     "nama": "Beehunter E1",
-    "id": "R034E1",
+    "id": "R034",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -497,7 +497,7 @@
   },
   {
     "nama": "Beehunter E2",
-    "id": "R034E2",
+    "id": "R034U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -505,7 +505,7 @@
   },
   {
     "nama": "Lappland E1",
-    "id": "R035E1",
+    "id": "R035",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -513,7 +513,7 @@
   },
   {
     "nama": "Lappland E2",
-    "id": "R035E2",
+    "id": "R035U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -521,7 +521,7 @@
   },
   {
     "nama": "Haze E1",
-    "id": "R036E1",
+    "id": "R036",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -529,7 +529,7 @@
   },
   {
     "nama": "Haze E2",
-    "id": "R036E2",
+    "id": "R036U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -537,7 +537,7 @@
   },
   {
     "nama": "Specter E1",
-    "id": "R037E1",
+    "id": "R037",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -545,7 +545,7 @@
   },
   {
     "nama": "Specter E2",
-    "id": "R037E2",
+    "id": "R037U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -553,7 +553,7 @@
   },
   {
     "nama": "Projekt Red E1",
-    "id": "R038E1",
+    "id": "R038",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -561,7 +561,7 @@
   },
   {
     "nama": "Projekt Red E2",
-    "id": "R038E2",
+    "id": "R038U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -569,7 +569,7 @@
   },
   {
     "nama": "Provence E1",
-    "id": "R039E1",
+    "id": "R039",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -577,7 +577,7 @@
   },
   {
     "nama": "Provence E2",
-    "id": "R039E2",
+    "id": "R039U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -585,7 +585,7 @@
   },
   {
     "nama": "Shining E1",
-    "id": "R040E1",
+    "id": "R040",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -593,7 +593,7 @@
   },
   {
     "nama": "Shining E2",
-    "id": "R040E2",
+    "id": "R040U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -601,7 +601,7 @@
   },
   {
     "nama": "Nearl E1",
-    "id": "R041E1",
+    "id": "R041",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -609,7 +609,7 @@
   },
   {
     "nama": "Nearl E2",
-    "id": "R041E2",
+    "id": "R041U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -617,7 +617,7 @@
   },
   {
     "nama": "Scavenger E1",
-    "id": "R042E1",
+    "id": "R042",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -625,7 +625,7 @@
   },
   {
     "nama": "Scavenger E2",
-    "id": "R042E2",
+    "id": "R042U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -633,7 +633,7 @@
   },
   {
     "nama": "Cuora E1",
-    "id": "R043E1",
+    "id": "R043",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -641,7 +641,7 @@
   },
   {
     "nama": "Cuora E2",
-    "id": "R043E2",
+    "id": "R043U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -649,7 +649,7 @@
   },
   {
     "nama": "Myrtle E1",
-    "id": "R044E1",
+    "id": "R044",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -657,7 +657,7 @@
   },
   {
     "nama": "Myrtle E2",
-    "id": "R044E2",
+    "id": "R044U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -665,7 +665,7 @@
   },
   {
     "nama": "Indra E1",
-    "id": "R045E1",
+    "id": "R045",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -673,7 +673,7 @@
   },
   {
     "nama": "Indra E2",
-    "id": "R045E2",
+    "id": "R045U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -681,7 +681,7 @@
   },
   {
     "nama": "Firewatch E1",
-    "id": "R046E1",
+    "id": "R046",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -689,7 +689,7 @@
   },
   {
     "nama": "Firewatch E2",
-    "id": "R046E2",
+    "id": "R046U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -697,7 +697,7 @@
   },
   {
     "nama": "Conviction E1",
-    "id": "R047E1",
+    "id": "R047",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -705,7 +705,7 @@
   },
   {
     "nama": "Conviction E2",
-    "id": "R047E2",
+    "id": "R047U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -713,7 +713,7 @@
   },
   {
     "nama": "Vulcan E1",
-    "id": "R048E1",
+    "id": "R048",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -721,7 +721,7 @@
   },
   {
     "nama": "Vulcan E2",
-    "id": "R048E2",
+    "id": "R048U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -729,7 +729,7 @@
   },
   {
     "nama": "Nightmare E1",
-    "id": "R049E1",
+    "id": "R049",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -737,7 +737,7 @@
   },
   {
     "nama": "Nightmare E2",
-    "id": "R049E2",
+    "id": "R049U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -745,7 +745,7 @@
   },
   {
     "nama": "Skyfire E1",
-    "id": "R050E1",
+    "id": "R050",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -753,7 +753,7 @@
   },
   {
     "nama": "Skyfire E2",
-    "id": "R050E2",
+    "id": "R050U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -761,7 +761,7 @@
   },
   {
     "nama": "Warfarin E1",
-    "id": "R051E1",
+    "id": "R051",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -769,7 +769,7 @@
   },
   {
     "nama": "Warfarin E2",
-    "id": "R051E2",
+    "id": "R051U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -777,7 +777,7 @@
   },
   {
     "nama": "SilverAsh E1",
-    "id": "R052E1",
+    "id": "R052",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -785,7 +785,7 @@
   },
   {
     "nama": "SilverAsh E2",
-    "id": "R052E2",
+    "id": "R052U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -793,7 +793,7 @@
   },
   {
     "nama": "Cliffheart E1",
-    "id": "R053E1",
+    "id": "R053",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -801,7 +801,7 @@
   },
   {
     "nama": "Cliffheart E2",
-    "id": "R053E2",
+    "id": "R053U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -809,7 +809,7 @@
   },
   {
     "nama": "Pramanix E1",
-    "id": "R054E1",
+    "id": "R054",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -817,7 +817,7 @@
   },
   {
     "nama": "Pramanix E2",
-    "id": "R054E2",
+    "id": "R054U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -825,7 +825,7 @@
   },
   {
     "nama": "Nightingale E1",
-    "id": "R055E1",
+    "id": "R055",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -833,7 +833,7 @@
   },
   {
     "nama": "Nightingale E2",
-    "id": "R055E2",
+    "id": "R055U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -841,7 +841,7 @@
   },
   {
     "nama": "Eyjafjalla E1",
-    "id": "R056E1",
+    "id": "R056",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -849,7 +849,7 @@
   },
   {
     "nama": "Eyjafjalla E2",
-    "id": "R056E2",
+    "id": "R056U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -857,7 +857,7 @@
   },
   {
     "nama": "Perfumer E1",
-    "id": "R057E1",
+    "id": "R057",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -865,7 +865,7 @@
   },
   {
     "nama": "Perfumer E2",
-    "id": "R057E2",
+    "id": "R057U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -873,7 +873,7 @@
   },
   {
     "nama": "Earthspirit E1",
-    "id": "R058E1",
+    "id": "R058",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -881,7 +881,7 @@
   },
   {
     "nama": "Earthspirit E2",
-    "id": "R058E2",
+    "id": "R058U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -889,7 +889,7 @@
   },
   {
     "nama": "Mousse E1",
-    "id": "R059E1",
+    "id": "R059",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -897,7 +897,7 @@
   },
   {
     "nama": "Mousse E2",
-    "id": "R059E2",
+    "id": "R059U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -905,7 +905,7 @@
   },
   {
     "nama": "Gavial E1",
-    "id": "R060E1",
+    "id": "R060",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -913,7 +913,7 @@
   },
   {
     "nama": "Gavial E2",
-    "id": "R060E2",
+    "id": "R060U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -921,7 +921,7 @@
   },
   {
     "nama": "Hellagur E1",
-    "id": "R061E1",
+    "id": "R061",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -929,7 +929,7 @@
   },
   {
     "nama": "Hellagur E2",
-    "id": "R061E2",
+    "id": "R061U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -937,7 +937,7 @@
   },
   {
     "nama": "Vermeil E1",
-    "id": "R062E1",
+    "id": "R062",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -945,7 +945,7 @@
   },
   {
     "nama": "Vermeil E2",
-    "id": "R062E2",
+    "id": "R062U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -953,7 +953,7 @@
   },
   {
     "nama": "Plume E1",
-    "id": "R063E1",
+    "id": "R063",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -961,7 +961,7 @@
   },
   {
     "nama": "Frostleaf E1",
-    "id": "R064E1",
+    "id": "R064",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -969,7 +969,7 @@
   },
   {
     "nama": "Frostleaf E2",
-    "id": "R064E2",
+    "id": "R064U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -977,7 +977,7 @@
   },
   {
     "nama": "Istina E1",
-    "id": "R065E1",
+    "id": "R065",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -985,7 +985,7 @@
   },
   {
     "nama": "Istina E2",
-    "id": "R065E2",
+    "id": "R065U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -993,7 +993,7 @@
   },
   {
     "nama": "Gummy E1",
-    "id": "R066E1",
+    "id": "R066",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1001,7 +1001,7 @@
   },
   {
     "nama": "Gummy E2",
-    "id": "R066E2",
+    "id": "R066U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1009,7 +1009,7 @@
   },
   {
     "nama": "Rosa E1",
-    "id": "R067E1",
+    "id": "R067",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1017,7 +1017,7 @@
   },
   {
     "nama": "Rosa E2",
-    "id": "R067E2",
+    "id": "R067U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1025,7 +1025,7 @@
   },
   {
     "nama": "Courier E1",
-    "id": "R068E1",
+    "id": "R068",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1033,7 +1033,7 @@
   },
   {
     "nama": "Courier E2",
-    "id": "R068E2",
+    "id": "R068U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1041,7 +1041,7 @@
   },
   {
     "nama": "Matterhorn E1",
-    "id": "R069E1",
+    "id": "R069",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1049,7 +1049,7 @@
   },
   {
     "nama": "Matterhorn E2",
-    "id": "R069E2",
+    "id": "R069U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1057,7 +1057,7 @@
   },
   {
     "nama": "Croissant E1",
-    "id": "R070E1",
+    "id": "R070",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1065,7 +1065,7 @@
   },
   {
     "nama": "Croissant E2",
-    "id": "R070E2",
+    "id": "R070U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1073,7 +1073,7 @@
   },
   {
     "nama": "Ceobe E1",
-    "id": "R071E1",
+    "id": "R071",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1081,7 +1081,7 @@
   },
   {
     "nama": "Ceobe E2",
-    "id": "R071E2",
+    "id": "R071U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1089,7 +1089,7 @@
   },
   {
     "nama": "Nian E1",
-    "id": "R072E1",
+    "id": "R072",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1097,7 +1097,7 @@
   },
   {
     "nama": "Nian E2",
-    "id": "R072E2",
+    "id": "R072U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1105,7 +1105,7 @@
   },
   {
     "nama": "Dusk E1",
-    "id": "R073E1",
+    "id": "R073",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1113,7 +1113,7 @@
   },
   {
     "nama": "Dusk E2",
-    "id": "R073E2",
+    "id": "R073U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1121,7 +1121,7 @@
   },
   {
     "nama": "Saria E1",
-    "id": "R074E1",
+    "id": "R074",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1129,7 +1129,7 @@
   },
   {
     "nama": "Saria E2",
-    "id": "R074E2",
+    "id": "R074U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1137,7 +1137,7 @@
   },
   {
     "nama": "Platinum E1",
-    "id": "R075E1",
+    "id": "R075",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1145,7 +1145,7 @@
   },
   {
     "nama": "Platinum E2",
-    "id": "R075E2",
+    "id": "R075U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1153,7 +1153,7 @@
   },
   {
     "nama": "Melantha E1",
-    "id": "R076E1",
+    "id": "R076",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1161,7 +1161,7 @@
   },
   {
     "nama": "Cardigan E1",
-    "id": "R077E1",
+    "id": "R077",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1169,7 +1169,7 @@
   },
   {
     "nama": "Steward E1",
-    "id": "R078E1",
+    "id": "R078",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1177,7 +1177,7 @@
   },
   {
     "nama": "Adnachiel E1",
-    "id": "R079E1",
+    "id": "R079",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1185,7 +1185,7 @@
   },
   {
     "nama": "Ansel E1",
-    "id": "R080E1",
+    "id": "R080",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1193,7 +1193,7 @@
   },
   {
     "nama": "Mostima E1",
-    "id": "R081E1",
+    "id": "R081",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1201,7 +1201,7 @@
   },
   {
     "nama": "Mostima E2",
-    "id": "R081E2",
+    "id": "R081U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1209,7 +1209,7 @@
   },
   {
     "nama": "Kafka E1",
-    "id": "R082E1",
+    "id": "R082",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1217,7 +1217,7 @@
   },
   {
     "nama": "Kafka E2",
-    "id": "R082E2",
+    "id": "R082U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1225,7 +1225,7 @@
   },
   {
     "nama": "Manticore E1",
-    "id": "R083E1",
+    "id": "R083",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1233,7 +1233,7 @@
   },
   {
     "nama": "Manticore E2",
-    "id": "R083E2",
+    "id": "R083U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1241,7 +1241,7 @@
   },
   {
     "nama": "Andreana E1",
-    "id": "R084E1",
+    "id": "R084",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1249,7 +1249,7 @@
   },
   {
     "nama": "Andreana E2",
-    "id": "R084E2",
+    "id": "R084U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1257,7 +1257,7 @@
   },
   {
     "nama": "Meteorite E1",
-    "id": "R085E1",
+    "id": "R085",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1265,7 +1265,7 @@
   },
   {
     "nama": "Meteorite E2",
-    "id": "R085E2",
+    "id": "R085U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1273,7 +1273,7 @@
   },
   {
     "nama": "Grani E1",
-    "id": "R086E1",
+    "id": "R086",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1281,7 +1281,7 @@
   },
   {
     "nama": "Grani E2",
-    "id": "R086E2",
+    "id": "R086U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1289,7 +1289,7 @@
   },
   {
     "nama": "Bagpipe E1",
-    "id": "R087E1",
+    "id": "R087",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1297,7 +1297,7 @@
   },
   {
     "nama": "Bagpipe E2",
-    "id": "R087E2",
+    "id": "R087U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1305,7 +1305,7 @@
   },
   {
     "nama": "Aak E1",
-    "id": "R088E1",
+    "id": "R088",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1313,7 +1313,7 @@
   },
   {
     "nama": "Aak E2",
-    "id": "R088E2",
+    "id": "R088U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1321,7 +1321,7 @@
   },
   {
     "nama": "Hung E1",
-    "id": "R089E1",
+    "id": "R089",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1329,7 +1329,7 @@
   },
   {
     "nama": "Hung E2",
-    "id": "R089E2",
+    "id": "R089U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1337,7 +1337,7 @@
   },
   {
     "nama": "Savage E1",
-    "id": "R090E1",
+    "id": "R090",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1345,7 +1345,7 @@
   },
   {
     "nama": "Savage E2",
-    "id": "R090E2",
+    "id": "R090U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1353,7 +1353,7 @@
   },
   {
     "nama": "Jessica E1",
-    "id": "R091E1",
+    "id": "R091",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1361,7 +1361,7 @@
   },
   {
     "nama": "Jessica E2",
-    "id": "R091E2",
+    "id": "R091U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1369,7 +1369,7 @@
   },
   {
     "nama": "Rope E1",
-    "id": "R092E1",
+    "id": "R092",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1377,7 +1377,7 @@
   },
   {
     "nama": "Rope E2",
-    "id": "R092E2",
+    "id": "R092U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1385,7 +1385,7 @@
   },
   {
     "nama": "Gravel E1",
-    "id": "R093E1",
+    "id": "R093",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1393,7 +1393,7 @@
   },
   {
     "nama": "Gravel E2",
-    "id": "R093E2",
+    "id": "R093U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1401,7 +1401,7 @@
   },
   {
     "nama": "Vanilla E1",
-    "id": "R094E1",
+    "id": "R094",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1409,7 +1409,7 @@
   },
   {
     "nama": "FEater E1",
-    "id": "R095E1",
+    "id": "R095",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1417,7 +1417,7 @@
   },
   {
     "nama": "FEater E2",
-    "id": "R095E2",
+    "id": "R095U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1425,7 +1425,7 @@
   },
   {
     "nama": "Mayer E1",
-    "id": "R096E1",
+    "id": "R096",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1433,7 +1433,7 @@
   },
   {
     "nama": "Mayer E2",
-    "id": "R096E2",
+    "id": "R096U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1441,7 +1441,7 @@
   },
   {
     "nama": "Waai Fu E1",
-    "id": "R097E1",
+    "id": "R097",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1449,7 +1449,7 @@
   },
   {
     "nama": "Waai Fu E2",
-    "id": "R097E2",
+    "id": "R097U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1457,7 +1457,7 @@
   },
   {
     "nama": "Magallan E1",
-    "id": "R098E1",
+    "id": "R098",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1465,7 +1465,7 @@
   },
   {
     "nama": "Magallan E2",
-    "id": "R098E2",
+    "id": "R098U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1473,7 +1473,7 @@
   },
   {
     "nama": "Phantom E1",
-    "id": "R099E1",
+    "id": "R099",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1481,7 +1481,7 @@
   },
   {
     "nama": "Phantom E2",
-    "id": "R099E2",
+    "id": "R099U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1489,7 +1489,7 @@
   },
   {
     "nama": "Bibeak E1",
-    "id": "R100E1",
+    "id": "R100",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1497,7 +1497,7 @@
   },
   {
     "nama": "Bibeak E2",
-    "id": "R100E2",
+    "id": "R100U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1505,7 +1505,7 @@
   },
   {
     "nama": "Greyy E1",
-    "id": "R101E1",
+    "id": "R101",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1513,7 +1513,7 @@
   },
   {
     "nama": "Greyy E2",
-    "id": "R101E2",
+    "id": "R101U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1521,7 +1521,7 @@
   },
   {
     "nama": "Shamare E1",
-    "id": "R102E1",
+    "id": "R102",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1529,7 +1529,7 @@
   },
   {
     "nama": "Shamare E2",
-    "id": "R102E2",
+    "id": "R102U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1537,7 +1537,7 @@
   },
   {
     "nama": "Podenco E1",
-    "id": "R103E1",
+    "id": "R103",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1545,7 +1545,7 @@
   },
   {
     "nama": "Podenco E2",
-    "id": "R103E2",
+    "id": "R103U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1553,7 +1553,7 @@
   },
   {
     "nama": "Dur-nar E1",
-    "id": "R104E1",
+    "id": "R104",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1561,7 +1561,7 @@
   },
   {
     "nama": "Dur-nar E2",
-    "id": "R104E2",
+    "id": "R104U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1569,7 +1569,7 @@
   },
   {
     "nama": "Reed E1",
-    "id": "R105E1",
+    "id": "R105",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1577,7 +1577,7 @@
   },
   {
     "nama": "Reed E2",
-    "id": "R105E2",
+    "id": "R105U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1585,7 +1585,7 @@
   },
   {
     "nama": "Skadi E1",
-    "id": "R106E1",
+    "id": "R106",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1593,7 +1593,7 @@
   },
   {
     "nama": "Skadi E2",
-    "id": "R106E2",
+    "id": "R106U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1601,7 +1601,7 @@
   },
   {
     "nama": "Mountain E1",
-    "id": "R107E1",
+    "id": "R107",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1609,7 +1609,7 @@
   },
   {
     "nama": "Mountain E2",
-    "id": "R107E2",
+    "id": "R107U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1617,7 +1617,7 @@
   },
   {
     "nama": "Whislash E1",
-    "id": "R108E1",
+    "id": "R108",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1625,7 +1625,7 @@
   },
   {
     "nama": "Whislash E2",
-    "id": "R108E2",
+    "id": "R108U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1633,7 +1633,7 @@
   },
   {
     "nama": "Arene E1",
-    "id": "R109E1",
+    "id": "R109",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1641,7 +1641,7 @@
   },
   {
     "nama": "Arene E2",
-    "id": "R109E2",
+    "id": "R109U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1649,7 +1649,7 @@
   },
   {
     "nama": "Jaye E1",
-    "id": "R110E1",
+    "id": "R110",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1657,7 +1657,7 @@
   },
   {
     "nama": "Jaye E2",
-    "id": "R110E2",
+    "id": "R110U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1665,7 +1665,7 @@
   },
   {
     "nama": "Astesia E1",
-    "id": "R111E1",
+    "id": "R111",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1673,7 +1673,7 @@
   },
   {
     "nama": "Astesia E2",
-    "id": "R111E2",
+    "id": "R111U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1681,7 +1681,7 @@
   },
   {
     "nama": "Breeze E1",
-    "id": "R112E1",
+    "id": "R112",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1689,7 +1689,7 @@
   },
   {
     "nama": "Breeze E2",
-    "id": "R112E2",
+    "id": "R112U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1697,7 +1697,7 @@
   },
   {
     "nama": "Shaw E1",
-    "id": "R113E1",
+    "id": "R113",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1705,7 +1705,7 @@
   },
   {
     "nama": "Shaw E2",
-    "id": "R113E2",
+    "id": "R113U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1713,7 +1713,7 @@
   },
   {
     "nama": "Orchid E1",
-    "id": "R114E1",
+    "id": "R114",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1721,7 +1721,7 @@
   },
   {
     "nama": "Executor E1",
-    "id": "R115E1",
+    "id": "R115",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1729,7 +1729,7 @@
   },
   {
     "nama": "Executor E2",
-    "id": "R115E2",
+    "id": "R115U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1737,7 +1737,7 @@
   },
   {
     "nama": "Popukar E1",
-    "id": "R116E1",
+    "id": "R116",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1745,7 +1745,7 @@
   },
   {
     "nama": "Catapult E1",
-    "id": "R117E1",
+    "id": "R117",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1753,7 +1753,7 @@
   },
   {
     "nama": "Midnight E1",
-    "id": "R118E1",
+    "id": "R118",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1761,7 +1761,7 @@
   },
   {
     "nama": "Spot E1",
-    "id": "R119E1",
+    "id": "R119",
     "b": 2,
     "harga": 11.2,
     "dropRate": 25,
@@ -1769,7 +1769,7 @@
   },
   {
     "nama": "Matoimaru E1",
-    "id": "R120E1",
+    "id": "R120",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1777,7 +1777,7 @@
   },
   {
     "nama": "Matoimaru E2",
-    "id": "R120E2",
+    "id": "R120U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1785,7 +1785,7 @@
   },
   {
     "nama": "Vigna E1",
-    "id": "R121E1",
+    "id": "R121",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1793,7 +1793,7 @@
   },
   {
     "nama": "Vigna E2",
-    "id": "R121E2",
+    "id": "R121U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1801,7 +1801,7 @@
   },
   {
     "nama": "Angelina E1",
-    "id": "R122E1",
+    "id": "R122",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1809,7 +1809,7 @@
   },
   {
     "nama": "Angelina E2",
-    "id": "R122E2",
+    "id": "R122U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1817,7 +1817,7 @@
   },
   {
     "nama": "Thorns E1",
-    "id": "R123E1",
+    "id": "R123",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1825,7 +1825,7 @@
   },
   {
     "nama": "Thorns E2",
-    "id": "R123E2",
+    "id": "R123U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1833,7 +1833,7 @@
   },
   {
     "nama": "Ayerscarpe E1",
-    "id": "R124E1",
+    "id": "R124",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1841,7 +1841,7 @@
   },
   {
     "nama": "Ayerscarpe E2",
-    "id": "R124E2",
+    "id": "R124U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1849,7 +1849,7 @@
   },
   {
     "nama": "Sussurro E1",
-    "id": "R125E1",
+    "id": "R125",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1857,7 +1857,7 @@
   },
   {
     "nama": "Sussurro E2",
-    "id": "R125E2",
+    "id": "R125U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1865,7 +1865,7 @@
   },
   {
     "nama": "Cutter E1",
-    "id": "R126E1",
+    "id": "R126",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1873,7 +1873,7 @@
   },
   {
     "nama": "Cutter E2",
-    "id": "R126E2",
+    "id": "R126U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1881,7 +1881,7 @@
   },
   {
     "nama": "Ambriel E1",
-    "id": "R127E1",
+    "id": "R127",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1889,7 +1889,7 @@
   },
   {
     "nama": "Ambriel E2",
-    "id": "R127E2",
+    "id": "R127U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -1897,7 +1897,7 @@
   },
   {
     "nama": "Heavyrain E1",
-    "id": "R128E1",
+    "id": "R128",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1905,7 +1905,7 @@
   },
   {
     "nama": "Heavyrain E2",
-    "id": "R128E2",
+    "id": "R128U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1913,7 +1913,7 @@
   },
   {
     "nama": "Leizi E1",
-    "id": "R129E1",
+    "id": "R129",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1921,7 +1921,7 @@
   },
   {
     "nama": "Leizi E2",
-    "id": "R129E2",
+    "id": "R129U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1929,7 +1929,7 @@
   },
   {
     "nama": "Swire E1",
-    "id": "R130E1",
+    "id": "R130",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1937,7 +1937,7 @@
   },
   {
     "nama": "Swire E2",
-    "id": "R130E2",
+    "id": "R130U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1945,7 +1945,7 @@
   },
   {
     "nama": "Mudrock E1",
-    "id": "R131E1",
+    "id": "R131",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1953,7 +1953,7 @@
   },
   {
     "nama": "Mudrock E2",
-    "id": "R131E2",
+    "id": "R131U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -1961,7 +1961,7 @@
   },
   {
     "nama": "Bison E1",
-    "id": "R132E1",
+    "id": "R132",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1969,7 +1969,7 @@
   },
   {
     "nama": "Bison E2",
-    "id": "R132E2",
+    "id": "R132U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1977,7 +1977,7 @@
   },
   {
     "nama": "Glaucus E1",
-    "id": "R133E1",
+    "id": "R133",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1985,7 +1985,7 @@
   },
   {
     "nama": "Glaucus E2",
-    "id": "R133E2",
+    "id": "R133U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -1993,7 +1993,7 @@
   },
   {
     "nama": "Click E1",
-    "id": "R134E1",
+    "id": "R134",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2001,7 +2001,7 @@
   },
   {
     "nama": "Click E2",
-    "id": "R134E2",
+    "id": "R134U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2009,7 +2009,7 @@
   },
   {
     "nama": "Archetto E1",
-    "id": "R135E1",
+    "id": "R135",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2017,7 +2017,7 @@
   },
   {
     "nama": "Archetto E2",
-    "id": "R135E2",
+    "id": "R135U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2025,7 +2025,7 @@
   },
   {
     "nama": "Sideroca E1",
-    "id": "R136E1",
+    "id": "R136",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2033,7 +2033,7 @@
   },
   {
     "nama": "Sideroca E2",
-    "id": "R136E2",
+    "id": "R136U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2041,7 +2041,7 @@
   },
   {
     "nama": "Scene E1",
-    "id": "R137E1",
+    "id": "R137",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2049,7 +2049,7 @@
   },
   {
     "nama": "Scene E2",
-    "id": "R137E2",
+    "id": "R137U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2057,7 +2057,7 @@
   },
   {
     "nama": "Utage E1",
-    "id": "R138E1",
+    "id": "R138",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2065,7 +2065,7 @@
   },
   {
     "nama": "Utage E2",
-    "id": "R138E2",
+    "id": "R138U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2073,7 +2073,7 @@
   },
   {
     "nama": "Iris E1",
-    "id": "R139E1",
+    "id": "R139",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2081,7 +2081,7 @@
   },
   {
     "nama": "Iris E2",
-    "id": "R139E2",
+    "id": "R139U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2089,7 +2089,7 @@
   },
   {
     "nama": "Schwarz E1",
-    "id": "R140E1",
+    "id": "R140",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2097,7 +2097,7 @@
   },
   {
     "nama": "Schwarz E2",
-    "id": "R140E2",
+    "id": "R140U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2105,7 +2105,7 @@
   },
   {
     "nama": "Tsukinogi E1",
-    "id": "R141E1",
+    "id": "R141",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2113,7 +2113,7 @@
   },
   {
     "nama": "Tsukinogi E2",
-    "id": "R141E2",
+    "id": "R141U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2121,7 +2121,7 @@
   },
   {
     "nama": "Beeswax E1",
-    "id": "R142E1",
+    "id": "R142",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2129,7 +2129,7 @@
   },
   {
     "nama": "Beeswax E2",
-    "id": "R142E2",
+    "id": "R142U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2137,7 +2137,7 @@
   },
   {
     "nama": "Folinic E1",
-    "id": "R143E1",
+    "id": "R143",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2145,7 +2145,7 @@
   },
   {
     "nama": "Folinic E2",
-    "id": "R143E2",
+    "id": "R143U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2153,7 +2153,7 @@
   },
   {
     "nama": "Aosta E1",
-    "id": "R144E1",
+    "id": "R144",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2161,7 +2161,7 @@
   },
   {
     "nama": "Aosta E2",
-    "id": "R144E2",
+    "id": "R144U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2169,7 +2169,7 @@
   },
   {
     "nama": "Jackie E1",
-    "id": "R145E1",
+    "id": "R145",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2177,7 +2177,7 @@
   },
   {
     "nama": "Jackie E2",
-    "id": "R145E2",
+    "id": "R145U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2185,7 +2185,7 @@
   },
   {
     "nama": "Ceylon E1",
-    "id": "R146E1",
+    "id": "R146",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2193,7 +2193,7 @@
   },
   {
     "nama": "Ceylon E2",
-    "id": "R146E2",
+    "id": "R146U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2201,7 +2201,7 @@
   },
   {
     "nama": "Chiave E1",
-    "id": "R147E1",
+    "id": "R147",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2209,7 +2209,7 @@
   },
   {
     "nama": "Chiave E2",
-    "id": "R147E2",
+    "id": "R147U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2217,7 +2217,7 @@
   },
   {
     "nama": "Surtr E1",
-    "id": "R148E1",
+    "id": "R148",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2225,7 +2225,7 @@
   },
   {
     "nama": "Surtr E2",
-    "id": "R148E2",
+    "id": "R148U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2233,7 +2233,7 @@
   },
   {
     "nama": "Ethan E1",
-    "id": "R149E1",
+    "id": "R149",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2241,7 +2241,7 @@
   },
   {
     "nama": "Ethan E2",
-    "id": "R149E2",
+    "id": "R149U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2249,7 +2249,7 @@
   },
   {
     "nama": "Broca E1",
-    "id": "R150E1",
+    "id": "R150",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2257,7 +2257,7 @@
   },
   {
     "nama": "Broca E2",
-    "id": "R150E2",
+    "id": "R150U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2265,7 +2265,7 @@
   },
   {
     "nama": "Suzuran E1",
-    "id": "R151E1",
+    "id": "R151",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2273,7 +2273,7 @@
   },
   {
     "nama": "Suzuran E2",
-    "id": "R151E2",
+    "id": "R151U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2281,7 +2281,7 @@
   },
   {
     "nama": "Saga E1",
-    "id": "R152E1",
+    "id": "R152",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2289,7 +2289,7 @@
   },
   {
     "nama": "Saga E2",
-    "id": "R152E2",
+    "id": "R152U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2297,7 +2297,7 @@
   },
   {
     "nama": "Toddifons E1",
-    "id": "R153E1",
+    "id": "R153",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2305,7 +2305,7 @@
   },
   {
     "nama": "Toddifons E2",
-    "id": "R153E2",
+    "id": "R153U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2313,7 +2313,7 @@
   },
   {
     "nama": "April E1",
-    "id": "R154E1",
+    "id": "R154",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2321,7 +2321,7 @@
   },
   {
     "nama": "April E2",
-    "id": "R154E2",
+    "id": "R154U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2329,7 +2329,7 @@
   },
   {
     "nama": "Aciddrop E1",
-    "id": "R155E1",
+    "id": "R155",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2337,7 +2337,7 @@
   },
   {
     "nama": "Aciddrop E2",
-    "id": "R155E2",
+    "id": "R155U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2345,7 +2345,7 @@
   },
   {
     "nama": "GreyThroat E1",
-    "id": "R156E1",
+    "id": "R156",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2353,7 +2353,7 @@
   },
   {
     "nama": "GreyThroat E2",
-    "id": "R156E2",
+    "id": "R156U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2361,7 +2361,7 @@
   },
   {
     "nama": "Leonhardt E1",
-    "id": "R157E1",
+    "id": "R157",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2369,7 +2369,7 @@
   },
   {
     "nama": "Leonhardt E2",
-    "id": "R157E2",
+    "id": "R157U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2377,7 +2377,7 @@
   },
   {
     "nama": "Asbestos E1",
-    "id": "R158E1",
+    "id": "R158",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2385,7 +2385,7 @@
   },
   {
     "nama": "Asbestos E2",
-    "id": "R158E2",
+    "id": "R158U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2393,7 +2393,7 @@
   },
   {
     "nama": "Sesa E1",
-    "id": "R159E1",
+    "id": "R159",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2401,7 +2401,7 @@
   },
   {
     "nama": "Sesa E2",
-    "id": "R159E2",
+    "id": "R159U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2409,7 +2409,7 @@
   },
   {
     "nama": "Bubble E1",
-    "id": "R160E1",
+    "id": "R160",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2417,7 +2417,7 @@
   },
   {
     "nama": "Bubble E2",
-    "id": "R160E2",
+    "id": "R160U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2425,7 +2425,7 @@
   },
   {
     "nama": "Snowsant E1",
-    "id": "R161E1",
+    "id": "R161",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2433,7 +2433,7 @@
   },
   {
     "nama": "Snowsant E2",
-    "id": "R161E2",
+    "id": "R161U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2441,7 +2441,7 @@
   },
   {
     "nama": "Purestream E1",
-    "id": "R162E1",
+    "id": "R162",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2449,7 +2449,7 @@
   },
   {
     "nama": "Purestream E2",
-    "id": "R162E2",
+    "id": "R162U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2457,7 +2457,7 @@
   },
   {
     "nama": "Mint E1",
-    "id": "R163E1",
+    "id": "R163",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2465,7 +2465,7 @@
   },
   {
     "nama": "Mint E2",
-    "id": "R163E2",
+    "id": "R163U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2473,7 +2473,7 @@
   },
   {
     "nama": "Rosmontis E1",
-    "id": "R164E1",
+    "id": "R164",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2481,7 +2481,7 @@
   },
   {
     "nama": "Rosmontis E2",
-    "id": "R164E2",
+    "id": "R164U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2489,7 +2489,7 @@
   },
   {
     "nama": "Weedy E1",
-    "id": "R165E1",
+    "id": "R165",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2497,7 +2497,7 @@
   },
   {
     "nama": "Weedy E2",
-    "id": "R165E2",
+    "id": "R165U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2505,7 +2505,7 @@
   },
   {
     "nama": "Elysium E1",
-    "id": "R166E1",
+    "id": "R166",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2513,7 +2513,7 @@
   },
   {
     "nama": "Elysium E2",
-    "id": "R166E2",
+    "id": "R166U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2521,7 +2521,7 @@
   },
   {
     "nama": "Tuye E1",
-    "id": "R167E1",
+    "id": "R167",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2529,7 +2529,7 @@
   },
   {
     "nama": "Tuye E2",
-    "id": "R167E2",
+    "id": "R167U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2537,7 +2537,7 @@
   },
   {
     "nama": "Absinthe E1",
-    "id": "R168E1",
+    "id": "R168",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2545,7 +2545,7 @@
   },
   {
     "nama": "Absinthe E2",
-    "id": "R168E2",
+    "id": "R168U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2553,7 +2553,7 @@
   },
   {
     "nama": "Tomimi E1",
-    "id": "R169E1",
+    "id": "R169",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2561,7 +2561,7 @@
   },
   {
     "nama": "Tomimi E2",
-    "id": "R169E2",
+    "id": "R169U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2569,7 +2569,7 @@
   },
   {
     "nama": "Flint E1",
-    "id": "R170E1",
+    "id": "R170",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2577,7 +2577,7 @@
   },
   {
     "nama": "Flint E2",
-    "id": "R170E2",
+    "id": "R170U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2585,7 +2585,7 @@
   },
   {
     "nama": "Eunectes E1",
-    "id": "R171E1",
+    "id": "R171",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2593,7 +2593,7 @@
   },
   {
     "nama": "Eunectes E2",
-    "id": "R171E2",
+    "id": "R171U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2601,7 +2601,7 @@
   },
   {
     "nama": "Blemishine E1",
-    "id": "R172E1",
+    "id": "R172",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2609,7 +2609,7 @@
   },
   {
     "nama": "Blemishine E2",
-    "id": "R172E2",
+    "id": "R172U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2617,7 +2617,7 @@
   },
   {
     "nama": "Whisperain E1",
-    "id": "R173E1",
+    "id": "R173",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2625,7 +2625,7 @@
   },
   {
     "nama": "Whisperain E2",
-    "id": "R173E2",
+    "id": "R173U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2633,7 +2633,7 @@
   },
   {
     "nama": "Pinecone E1",
-    "id": "R174E1",
+    "id": "R174",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2641,7 +2641,7 @@
   },
   {
     "nama": "Pinecone E2",
-    "id": "R174E2",
+    "id": "R174U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2649,7 +2649,7 @@
   },
   {
     "nama": "Robin E1",
-    "id": "R175E1",
+    "id": "R175",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2657,7 +2657,7 @@
   },
   {
     "nama": "Robin E2",
-    "id": "R175E2",
+    "id": "R175U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2665,7 +2665,7 @@
   },
   {
     "nama": "Beanstalk E1",
-    "id": "R176E1",
+    "id": "R176",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2673,7 +2673,7 @@
   },
   {
     "nama": "Beanstalk E2",
-    "id": "R176E2",
+    "id": "R176U",
     "b": 3,
     "harga": 13.2,
     "dropRate": 20,
@@ -2681,7 +2681,7 @@
   },
   {
     "nama": "Mr. Nothing E1",
-    "id": "R177E1",
+    "id": "R177",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2689,7 +2689,7 @@
   },
   {
     "nama": "Mr. Nothing E2",
-    "id": "R177E2",
+    "id": "R177U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2697,7 +2697,7 @@
   },
   {
     "nama": "Ash E1",
-    "id": "R178E1",
+    "id": "R178",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2705,7 +2705,7 @@
   },
   {
     "nama": "Ash E2",
-    "id": "R178E2",
+    "id": "R178U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2713,7 +2713,7 @@
   },
   {
     "nama": "Blitz E1",
-    "id": "R179E1",
+    "id": "R179",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2721,7 +2721,7 @@
   },
   {
     "nama": "Blitz E2",
-    "id": "R179E2",
+    "id": "R179U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2729,7 +2729,7 @@
   },
   {
     "nama": "Frost E1",
-    "id": "R180E1",
+    "id": "R180",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2737,7 +2737,7 @@
   },
   {
     "nama": "Frost E2",
-    "id": "R180E2",
+    "id": "R180U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2745,7 +2745,7 @@
   },
   {
     "nama": "Tachanka E1",
-    "id": "R181E1",
+    "id": "R181",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2753,7 +2753,7 @@
   },
   {
     "nama": "Tachanka E2",
-    "id": "R181E2",
+    "id": "R181U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2761,7 +2761,7 @@
   },
   {
     "nama": "Passenger E1",
-    "id": "R182E1",
+    "id": "R182",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2769,7 +2769,7 @@
   },
   {
     "nama": "Passenger E2",
-    "id": "R182E2",
+    "id": "R182U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2777,7 +2777,7 @@
   },
   {
     "nama": "Gladiia E1",
-    "id": "R183E1",
+    "id": "R183",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2785,7 +2785,7 @@
   },
   {
     "nama": "Gladiia E2",
-    "id": "R183E2",
+    "id": "R183U",
     "b": 5,
     "harga": 52,
     "dropRate": 5,
@@ -2793,7 +2793,7 @@
   },
   {
     "nama": "Akafuyu E1",
-    "id": "R184E1",
+    "id": "R184",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,
@@ -2801,7 +2801,7 @@
   },
   {
     "nama": "Akafuyu E2",
-    "id": "R184E2",
+    "id": "R184U",
     "b": 4,
     "harga": 20.2,
     "dropRate": 9,

@@ -1,1 +1,5170 @@
-[]
+[
+  {
+    "nama": "Amiya",
+    "id": "001",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_1%2Bb.png"
+  },
+  {
+    "nama": "Amiya Unique",
+    "id": "001U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_2b.png"
+  },
+  {
+    "nama": "Amiya - Skin 01",
+    "id": "001S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_epoque%234b.png"
+  },
+  {
+    "nama": "Amiya - Skin 02",
+    "id": "001S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_sale%2321b.png"
+  },
+  {
+    "nama": "Amiya - Skin 03",
+    "id": "001S03",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_test%231b.png"
+  },
+  {
+    "nama": "Amiya - Skin 04",
+    "id": "001S04",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_002_amiya_winter%231b.png"
+  },
+  {
+    "nama": "Kal'tsit",
+    "id": "002",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_1b.png"
+  },
+  {
+    "nama": "Kal'tsit Unique",
+    "id": "002U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_2b.png"
+  },
+  {
+    "nama": "Kal'tsit - Skin 01",
+    "id": "002S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_boc%236b.png"
+  },
+  {
+    "nama": "Kal'tsit - Skin 02",
+    "id": "002S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_sale%2314_spb.png"
+  },
+  {
+    "nama": "Kal'tsit - Skin 03",
+    "id": "002S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_003_kalts_sale%2314b.png"
+  },
+  {
+    "nama": "12F",
+    "id": "003",
+    "b": 2,
+    "harga": 11.2,
+    "dropRate": 25,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_009_12fce_1b.png"
+  },
+  {
+    "nama": "Ch'en",
+    "id": "004",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_010_chen_1b.png"
+  },
+  {
+    "nama": "Ch'en Unique",
+    "id": "004U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_010_chen_2b.png"
+  },
+  {
+    "nama": "Ch'en - Skin 01",
+    "id": "004S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_010_chen_nian%232b.png"
+  },
+  {
+    "nama": "Ch'en - Skin 02",
+    "id": "004S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_010_chen_sale%2310b.png"
+  },
+  {
+    "nama": "Blaze",
+    "id": "005",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_017_huang_1b.png"
+  },
+  {
+    "nama": "Blaze Unique",
+    "id": "005U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_017_huang_2b.png"
+  },
+  {
+    "nama": "Blaze - Skin 01",
+    "id": "005S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_017_huang_as%231b.png"
+  },
+  {
+    "nama": "Blaze - Skin 02",
+    "id": "005S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_017_huang_witch%235b.png"
+  },
+  {
+    "nama": "Sora",
+    "id": "006",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_101_sora_1b.png"
+  },
+  {
+    "nama": "Sora Unique",
+    "id": "006U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_101_sora_2b.png"
+  },
+  {
+    "nama": "Sora - Skin 01",
+    "id": "006S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_101_sora_epoque%2317b.png"
+  },
+  {
+    "nama": "Sora - Skin 02",
+    "id": "006S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_101_sora_summer%231b.png"
+  },
+  {
+    "nama": "Lava the Purgatory",
+    "id": "007",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_1b.png"
+  },
+  {
+    "nama": "Lava the Purgatory Unique",
+    "id": "007U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_2b.png"
+  },
+  {
+    "nama": "Lava the Purgatory - Skin 01",
+    "id": "007S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_nian%236b.png"
+  },
+  {
+    "nama": "Lava the Purgatory - Skin 02",
+    "id": "007S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1011_lava2_whirlwind%239b.png"
+  },
+  {
+    "nama": "Skadi the Corrupting Heart",
+    "id": "008",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_1b.png"
+  },
+  {
+    "nama": "Skadi the Corrupting Heart Unique",
+    "id": "008U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_2b.png"
+  },
+  {
+    "nama": "Skadi the Corrupting Heart - Skin 01",
+    "id": "008S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_boc%234b.png"
+  },
+  {
+    "nama": "Skadi the Corrupting Heart - Skin 02",
+    "id": "008S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_1012_skadi2_iteration%232b.png"
+  },
+  {
+    "nama": "Texas",
+    "id": "009",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_102_texas_1b.png"
+  },
+  {
+    "nama": "Texas Unique",
+    "id": "009U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_102_texas_2b.png"
+  },
+  {
+    "nama": "Texas - Skin 01",
+    "id": "009S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_102_texas_epoque%237b.png"
+  },
+  {
+    "nama": "Texas - Skin 02",
+    "id": "009S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_102_texas_winter%231b.png"
+  },
+  {
+    "nama": "Exusiai",
+    "id": "010",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_1b.png"
+  },
+  {
+    "nama": "Exusiai Unique",
+    "id": "010U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_2b.png"
+  },
+  {
+    "nama": "Exusiai - Skin 01",
+    "id": "010S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_kfc%231b.png"
+  },
+  {
+    "nama": "Exusiai - Skin 02",
+    "id": "010S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_sale%238b.png"
+  },
+  {
+    "nama": "Exusiai - Skin 03",
+    "id": "010S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_103_angel_wild%231b.png"
+  },
+  {
+    "nama": "Franka",
+    "id": "011",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_106_franka_1b.png"
+  },
+  {
+    "nama": "Franka Unique",
+    "id": "011U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_106_franka_2b.png"
+  },
+  {
+    "nama": "Franka - Skin 01",
+    "id": "011S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_106_franka_ncg%231b.png"
+  },
+  {
+    "nama": "Liskarm",
+    "id": "012",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_1b.png"
+  },
+  {
+    "nama": "Liskarm Unique",
+    "id": "012U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_2b.png"
+  },
+  {
+    "nama": "Liskarm - Skin 01",
+    "id": "012S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_nian%232b.png"
+  },
+  {
+    "nama": "Liskarm - Skin 02",
+    "id": "012S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_107_liskam_striker%231b.png"
+  },
+  {
+    "nama": "Silence",
+    "id": "013",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_108_silent_1b.png"
+  },
+  {
+    "nama": "Silence Unique",
+    "id": "013U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_108_silent_2b.png"
+  },
+  {
+    "nama": "Silence - Skin 01",
+    "id": "013S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_108_silent_sweep%231b.png"
+  },
+  {
+    "nama": "Silence - Skin 02",
+    "id": "013S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_108_silent_winter%232b.png"
+  },
+  {
+    "nama": "Gitano",
+    "id": "014",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_1b.png"
+  },
+  {
+    "nama": "Gitano Unique",
+    "id": "014U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_2b.png"
+  },
+  {
+    "nama": "Gitano - Skin 01",
+    "id": "014S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_109_fmout_epoque%232b.png"
+  },
+  {
+    "nama": "Deepcolor",
+    "id": "015",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_1b.png"
+  },
+  {
+    "nama": "Deepcolor Unique",
+    "id": "015U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_2b.png"
+  },
+  {
+    "nama": "Deepcolor - Skin 01",
+    "id": "015S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_110_deepcl_winter%233b.png"
+  },
+  {
+    "nama": "Siege",
+    "id": "016",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_112_siege_1b.png"
+  },
+  {
+    "nama": "Siege Unique",
+    "id": "016U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_112_siege_2b.png"
+  },
+  {
+    "nama": "Siege - Skin 01",
+    "id": "016S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_112_siege_striker%232b.png"
+  },
+  {
+    "nama": "Siege - Skin 02",
+    "id": "016S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_112_siege_wild%232b.png"
+  },
+  {
+    "nama": "W",
+    "id": "017",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_1b.png"
+  },
+  {
+    "nama": "W Unique",
+    "id": "017U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_2b.png"
+  },
+  {
+    "nama": "W - Skin 01",
+    "id": "017S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_113_cqbw_epoque%237b.png"
+  },
+  {
+    "nama": "Zima",
+    "id": "018",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_1b.png"
+  },
+  {
+    "nama": "Zima Unique",
+    "id": "018U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_2b.png"
+  },
+  {
+    "nama": "Zima - Skin 01",
+    "id": "018S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_it%231b.png"
+  },
+  {
+    "nama": "Zima - Skin 02",
+    "id": "018S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_115_headbr_marthe%232b.png"
+  },
+  {
+    "nama": "Myrrh",
+    "id": "019",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_1b.png"
+  },
+  {
+    "nama": "Myrrh Unique",
+    "id": "019U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_2b.png"
+  },
+  {
+    "nama": "Myrrh - Skin 01",
+    "id": "019S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_117_myrrh_wild%231b.png"
+  },
+  {
+    "nama": "Shirayuki",
+    "id": "020",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_1b.png"
+  },
+  {
+    "nama": "Shirayuki Unique",
+    "id": "020U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_2b.png"
+  },
+  {
+    "nama": "Shirayuki - Skin 01",
+    "id": "020S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_118_yuki_boc%232b.png"
+  },
+  {
+    "nama": "Hibiscus",
+    "id": "021",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_120_hibisc_1b.png"
+  },
+  {
+    "nama": "Hibiscus - Skin 01",
+    "id": "021S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_120_hibisc_nian%231b.png"
+  },
+  {
+    "nama": "Lava",
+    "id": "022",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_121_lava_1b.png"
+  },
+  {
+    "nama": "Lava - Skin 01",
+    "id": "022S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_121_lava_sale%239b.png"
+  },
+  {
+    "nama": "Beagle",
+    "id": "023",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_122_beagle_1b.png"
+  },
+  {
+    "nama": "Beagle - Skin 01",
+    "id": "023S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_122_beagle_boc%231b.png"
+  },
+  {
+    "nama": "Fang",
+    "id": "024",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_123_fang_1b.png"
+  },
+  {
+    "nama": "Fang - Skin 01",
+    "id": "024S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_123_fang_winter%231b.png"
+  },
+  {
+    "nama": "Kroos",
+    "id": "025",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_124_kroos_1b.png"
+  },
+  {
+    "nama": "Kroos - Skin 01",
+    "id": "025S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_124_kroos_sale%2314_spb.png"
+  },
+  {
+    "nama": "Kroos - Skin 02",
+    "id": "025S02",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_124_kroos_sale%2314b.png"
+  },
+  {
+    "nama": "Kroos - Skin 03",
+    "id": "025S03",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_124_kroos_witch%231b.png"
+  },
+  {
+    "nama": "Meteor",
+    "id": "026",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_1b.png"
+  },
+  {
+    "nama": "Meteor Unique",
+    "id": "026U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_2b.png"
+  },
+  {
+    "nama": "Meteor - Skin 01",
+    "id": "026S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_epoque%2310b.png"
+  },
+  {
+    "nama": "Meteor - Skin 02",
+    "id": "026S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_126_shotst_epoque%2328b.png"
+  },
+  {
+    "nama": "Estelle",
+    "id": "027",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_127_estell_1b.png"
+  },
+  {
+    "nama": "Estelle Unique",
+    "id": "027U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_127_estell_2b.png"
+  },
+  {
+    "nama": "Estelle - Skin 01",
+    "id": "027S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_127_estell_epoque%2350b.png"
+  },
+  {
+    "nama": "Ptilopsis",
+    "id": "028",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_1b.png"
+  },
+  {
+    "nama": "Ptilopsis Unique",
+    "id": "028U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_2b.png"
+  },
+  {
+    "nama": "Ptilopsis - Skin 01",
+    "id": "028S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_epoque%233b.png"
+  },
+  {
+    "nama": "Ptilopsis - Skin 02",
+    "id": "028S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_128_plosis_yun%234b.png"
+  },
+  {
+    "nama": "Blue Poison",
+    "id": "029",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_1b.png"
+  },
+  {
+    "nama": "Blue Poison Unique",
+    "id": "029U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_2b.png"
+  },
+  {
+    "nama": "Blue Poison - Skin 01",
+    "id": "029S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_iteration%232b.png"
+  },
+  {
+    "nama": "Blue Poison - Skin 02",
+    "id": "029S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_129_bluep_marthe%233b.png"
+  },
+  {
+    "nama": "Dobermann",
+    "id": "030",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_1b.png"
+  },
+  {
+    "nama": "Dobermann Unique",
+    "id": "030U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_2b.png"
+  },
+  {
+    "nama": "Dobermann - Skin 01",
+    "id": "030S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_130_doberm_epoque%237b.png"
+  },
+  {
+    "nama": "Flamebringer",
+    "id": "031",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_1b.png"
+  },
+  {
+    "nama": "Flamebringer Unique",
+    "id": "031U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_2b.png"
+  },
+  {
+    "nama": "Flamebringer - Skin 01",
+    "id": "031S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_summer%238b.png"
+  },
+  {
+    "nama": "Flamebringer - Skin 02",
+    "id": "031S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_131_flameb_whirlwind%236b.png"
+  },
+  {
+    "nama": "May",
+    "id": "032",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_133_mm_1b.png"
+  },
+  {
+    "nama": "May Unique",
+    "id": "032U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_133_mm_2b.png"
+  },
+  {
+    "nama": "May - Skin 01",
+    "id": "032S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_133_mm_summer%2320b.png"
+  },
+  {
+    "nama": "Ifrit",
+    "id": "033",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_1b.png"
+  },
+  {
+    "nama": "Ifrit Unique",
+    "id": "033U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_2b.png"
+  },
+  {
+    "nama": "Ifrit - Skin 01",
+    "id": "033S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_kfc%231b.png"
+  },
+  {
+    "nama": "Ifrit - Skin 02",
+    "id": "033S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_rilakkuma%231b.png"
+  },
+  {
+    "nama": "Ifrit - Skin 03",
+    "id": "033S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_134_ifrit_summer%231b.png"
+  },
+  {
+    "nama": "Hoshiguma",
+    "id": "034",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_1b.png"
+  },
+  {
+    "nama": "Hoshiguma Unique",
+    "id": "034U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_2b.png"
+  },
+  {
+    "nama": "Hoshiguma - Skin 01",
+    "id": "034S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_nian%233b.png"
+  },
+  {
+    "nama": "Hoshiguma - Skin 02",
+    "id": "034S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_136_hsguma_summer%2316b.png"
+  },
+  {
+    "nama": "Beehunter",
+    "id": "035",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_1b.png"
+  },
+  {
+    "nama": "Beehunter Unique",
+    "id": "035U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_2b.png"
+  },
+  {
+    "nama": "Beehunter - Skin 01",
+    "id": "035S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_137_brownb_kitchen%231b.png"
+  },
+  {
+    "nama": "Lappland",
+    "id": "036",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_1b.png"
+  },
+  {
+    "nama": "Lappland Unique",
+    "id": "036U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_2b.png"
+  },
+  {
+    "nama": "Lappland - Skin 01",
+    "id": "036S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_140_whitew_boc%231b.png"
+  },
+  {
+    "nama": "Haze",
+    "id": "037",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_141_nights_1b.png"
+  },
+  {
+    "nama": "Haze Unique",
+    "id": "037U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_141_nights_2b.png"
+  },
+  {
+    "nama": "Haze - Skin 01",
+    "id": "037S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_141_nights_breaker%231b.png"
+  },
+  {
+    "nama": "Specter",
+    "id": "038",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_1b.png"
+  },
+  {
+    "nama": "Specter Unique",
+    "id": "038U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_2b.png"
+  },
+  {
+    "nama": "Specter - Skin 01",
+    "id": "038S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_143_ghost_winter%231b.png"
+  },
+  {
+    "nama": "Projekt Red",
+    "id": "039",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_144_red_1b.png"
+  },
+  {
+    "nama": "Projekt Red Unique",
+    "id": "039U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_144_red_2b.png"
+  },
+  {
+    "nama": "Projekt Red - Skin 01",
+    "id": "039S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_144_red_summer%236b.png"
+  },
+  {
+    "nama": "Provence",
+    "id": "040",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_145_prove_1b.png"
+  },
+  {
+    "nama": "Provence Unique",
+    "id": "040U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_145_prove_2b.png"
+  },
+  {
+    "nama": "Provence - Skin 01",
+    "id": "040S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_145_prove_summer%233b.png"
+  },
+  {
+    "nama": "Provence - Skin 02",
+    "id": "040S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_145_prove_wild%235b.png"
+  },
+  {
+    "nama": "Shining",
+    "id": "041",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_147_shining_1b.png"
+  },
+  {
+    "nama": "Shining Unique",
+    "id": "041U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_147_shining_2b.png"
+  },
+  {
+    "nama": "Shining - Skin 01",
+    "id": "041S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_147_shining_summer%231b.png"
+  },
+  {
+    "nama": "Nearl",
+    "id": "042",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_1b.png"
+  },
+  {
+    "nama": "Nearl Unique",
+    "id": "042U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_2b.png"
+  },
+  {
+    "nama": "Nearl - Skin 01",
+    "id": "042S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_148_nearl_summer%232b.png"
+  },
+  {
+    "nama": "Scavenger",
+    "id": "043",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_149_scave_1b.png"
+  },
+  {
+    "nama": "Scavenger Unique",
+    "id": "043U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_149_scave_2b.png"
+  },
+  {
+    "nama": "Scavenger - Skin 01",
+    "id": "043S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_149_scave_striker%232b.png"
+  },
+  {
+    "nama": "Cuora",
+    "id": "044",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_1b.png"
+  },
+  {
+    "nama": "Cuora Unique",
+    "id": "044U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_2b.png"
+  },
+  {
+    "nama": "Cuora - Skin 01",
+    "id": "044S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_wild%231b.png"
+  },
+  {
+    "nama": "Cuora - Skin 02",
+    "id": "044S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_150_snakek_yun%237b.png"
+  },
+  {
+    "nama": "Myrtle",
+    "id": "045",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_1b.png"
+  },
+  {
+    "nama": "Myrtle Unique",
+    "id": "045U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_2b.png"
+  },
+  {
+    "nama": "Myrtle - Skin 01",
+    "id": "045S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_epoque%2312b.png"
+  },
+  {
+    "nama": "Myrtle - Skin 02",
+    "id": "045S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_summer%2312b.png"
+  },
+  {
+    "nama": "Myrtle - Skin 03",
+    "id": "045S03",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_151_myrtle_taiko%231b.png"
+  },
+  {
+    "nama": "Indra",
+    "id": "046",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_1b.png"
+  },
+  {
+    "nama": "Indra Unique",
+    "id": "046U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_2b.png"
+  },
+  {
+    "nama": "Indra - Skin 01",
+    "id": "046S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_155_tiger_striker%232b.png"
+  },
+  {
+    "nama": "Firewatch",
+    "id": "047",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_158_milu_1b.png"
+  },
+  {
+    "nama": "Firewatch Unique",
+    "id": "047U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_158_milu_2b.png"
+  },
+  {
+    "nama": "Firewatch - Skin 01",
+    "id": "047S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_158_milu_snow%232b.png"
+  },
+  {
+    "nama": "Firewatch - Skin 02",
+    "id": "047S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_158_milu_wild%232b.png"
+  },
+  {
+    "nama": "Conviction",
+    "id": "048",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_1b.png"
+  },
+  {
+    "nama": "Conviction Unique",
+    "id": "048U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_2b.png"
+  },
+  {
+    "nama": "Conviction - Skin 01",
+    "id": "048S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_159_peacok_game%231b.png"
+  },
+  {
+    "nama": "Vulcan",
+    "id": "049",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_1b.png"
+  },
+  {
+    "nama": "Vulcan Unique",
+    "id": "049U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_2b.png"
+  },
+  {
+    "nama": "Vulcan - Skin 01",
+    "id": "049S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_163_hpsts_boc%2310b.png"
+  },
+  {
+    "nama": "Nightmare",
+    "id": "050",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_1b.png"
+  },
+  {
+    "nama": "Nightmare Unique",
+    "id": "050U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_2b.png"
+  },
+  {
+    "nama": "Nightmare - Skin 01",
+    "id": "050S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_epoque%235b.png"
+  },
+  {
+    "nama": "Nightmare - Skin 02",
+    "id": "050S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_164_nightm_unveiling%232b.png"
+  },
+  {
+    "nama": "Skyfire",
+    "id": "051",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_1b.png"
+  },
+  {
+    "nama": "Skyfire Unique",
+    "id": "051U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_2b.png"
+  },
+  {
+    "nama": "Skyfire - Skin 01",
+    "id": "051S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_166_skfire_summer%231b.png"
+  },
+  {
+    "nama": "Warfarin",
+    "id": "052",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_1b.png"
+  },
+  {
+    "nama": "Warfarin Unique",
+    "id": "052U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_2b.png"
+  },
+  {
+    "nama": "Warfarin - Skin 01",
+    "id": "052S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_summer%237b.png"
+  },
+  {
+    "nama": "Warfarin - Skin 02",
+    "id": "052S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_171_bldsk_witch%231b.png"
+  },
+  {
+    "nama": "SilverAsh",
+    "id": "053",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_1b.png"
+  },
+  {
+    "nama": "SilverAsh Unique",
+    "id": "053U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_2b.png"
+  },
+  {
+    "nama": "SilverAsh - Skin 01",
+    "id": "053S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_ambienceSynesthesia%234b.png"
+  },
+  {
+    "nama": "SilverAsh - Skin 02",
+    "id": "053S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_snow%231b.png"
+  },
+  {
+    "nama": "SilverAsh - Skin 03",
+    "id": "053S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_172_svrash_summer%234b.png"
+  },
+  {
+    "nama": "Cliffheart",
+    "id": "054",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_1b.png"
+  },
+  {
+    "nama": "Cliffheart Unique",
+    "id": "054U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_2b.png"
+  },
+  {
+    "nama": "Cliffheart - Skin 01",
+    "id": "054S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_wild%231b.png"
+  },
+  {
+    "nama": "Cliffheart - Skin 02",
+    "id": "054S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_173_slchan_wwf%231b.png"
+  },
+  {
+    "nama": "Pramanix",
+    "id": "055",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_1b.png"
+  },
+  {
+    "nama": "Pramanix Unique",
+    "id": "055U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_2b.png"
+  },
+  {
+    "nama": "Pramanix - Skin 01",
+    "id": "055S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_174_slbell_snow%231b.png"
+  },
+  {
+    "nama": "Nightingale",
+    "id": "056",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_1b.png"
+  },
+  {
+    "nama": "Nightingale Unique",
+    "id": "056U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_2b.png"
+  },
+  {
+    "nama": "Nightingale - Skin 01",
+    "id": "056S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_sightseer%231b.png"
+  },
+  {
+    "nama": "Nightingale - Skin 02",
+    "id": "056S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_179_cgbird_witch%231b.png"
+  },
+  {
+    "nama": "Eyjafjalla",
+    "id": "057",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_1b.png"
+  },
+  {
+    "nama": "Eyjafjalla Unique",
+    "id": "057U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_2b.png"
+  },
+  {
+    "nama": "Eyjafjalla - Skin 01",
+    "id": "057S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_sanrio%232b.png"
+  },
+  {
+    "nama": "Eyjafjalla - Skin 02",
+    "id": "057S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_180_amgoat_summer%235b.png"
+  },
+  {
+    "nama": "Perfumer",
+    "id": "058",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_181_flower_1b.png"
+  },
+  {
+    "nama": "Perfumer Unique",
+    "id": "058U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_181_flower_2b.png"
+  },
+  {
+    "nama": "Perfumer - Skin 01",
+    "id": "058S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_181_flower_daily%231b.png"
+  },
+  {
+    "nama": "Perfumer - Skin 02",
+    "id": "058S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_181_flower_epoque%239b.png"
+  },
+  {
+    "nama": "Earthspirit",
+    "id": "059",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_1b.png"
+  },
+  {
+    "nama": "Earthspirit Unique",
+    "id": "059U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_2b.png"
+  },
+  {
+    "nama": "Earthspirit - Skin 01",
+    "id": "059S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_183_skgoat_epoque%2330b.png"
+  },
+  {
+    "nama": "Mousse",
+    "id": "060",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_1b.png"
+  },
+  {
+    "nama": "Mousse Unique",
+    "id": "060U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_2b.png"
+  },
+  {
+    "nama": "Mousse - Skin 01",
+    "id": "060S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_marthe%2312b.png"
+  },
+  {
+    "nama": "Mousse - Skin 02",
+    "id": "060S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_185_frncat_wild%237b.png"
+  },
+  {
+    "nama": "Gavial",
+    "id": "061",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_1b.png"
+  },
+  {
+    "nama": "Gavial Unique",
+    "id": "061U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_2b.png"
+  },
+  {
+    "nama": "Gavial - Skin 01",
+    "id": "061S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_187_ccheal_epoque%232b.png"
+  },
+  {
+    "nama": "Hellagur",
+    "id": "062",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_188_helage_1b.png"
+  },
+  {
+    "nama": "Hellagur Unique",
+    "id": "062U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_188_helage_2b.png"
+  },
+  {
+    "nama": "Hellagur - Skin 01",
+    "id": "062S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_188_helage_boc%232b.png"
+  },
+  {
+    "nama": "Hellagur - Skin 02",
+    "id": "062S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_188_helage_snow%239b.png"
+  },
+  {
+    "nama": "Vermeil",
+    "id": "063",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_190_clour_1b.png"
+  },
+  {
+    "nama": "Vermeil Unique",
+    "id": "063U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_190_clour_2b.png"
+  },
+  {
+    "nama": "Vermeil - Skin 01",
+    "id": "063S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_190_clour_epoque%2343b.png"
+  },
+  {
+    "nama": "Plume",
+    "id": "064",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_192_falco_1b.png"
+  },
+  {
+    "nama": "Plume - Skin 01",
+    "id": "064S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_192_falco_marthe%236b.png"
+  },
+  {
+    "nama": "Frostleaf",
+    "id": "065",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_1b.png"
+  },
+  {
+    "nama": "Frostleaf Unique",
+    "id": "065U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_2b.png"
+  },
+  {
+    "nama": "Frostleaf - Skin 01",
+    "id": "065S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_193_frostl_boc%234b.png"
+  },
+  {
+    "nama": "Istina",
+    "id": "066",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_1b.png"
+  },
+  {
+    "nama": "Istina Unique",
+    "id": "066U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_2b.png"
+  },
+  {
+    "nama": "Istina - Skin 01",
+    "id": "066S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_195_glassb_kitchen%231b.png"
+  },
+  {
+    "nama": "Gummy",
+    "id": "067",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_1b.png"
+  },
+  {
+    "nama": "Gummy Unique",
+    "id": "067U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_2b.png"
+  },
+  {
+    "nama": "Gummy - Skin 01",
+    "id": "067S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_196_sunbr_summer%231b.png"
+  },
+  {
+    "nama": "Rosa",
+    "id": "068",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_197_poca_1b.png"
+  },
+  {
+    "nama": "Rosa Unique",
+    "id": "068U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_197_poca_2b.png"
+  },
+  {
+    "nama": "Rosa - Skin 01",
+    "id": "068S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_197_poca_epoque%2312b.png"
+  },
+  {
+    "nama": "Rosa - Skin 02",
+    "id": "068S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_197_poca_rilakkuma%231b.png"
+  },
+  {
+    "nama": "Courier",
+    "id": "069",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_1b.png"
+  },
+  {
+    "nama": "Courier Unique",
+    "id": "069U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_2b.png"
+  },
+  {
+    "nama": "Courier - Skin 01",
+    "id": "069S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_as%231b.png"
+  },
+  {
+    "nama": "Courier - Skin 02",
+    "id": "069S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_198_blackd_winter%231b.png"
+  },
+  {
+    "nama": "Matterhorn",
+    "id": "070",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_199_yak_1b.png"
+  },
+  {
+    "nama": "Matterhorn Unique",
+    "id": "070U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_199_yak_2b.png"
+  },
+  {
+    "nama": "Matterhorn - Skin 01",
+    "id": "070S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_199_yak_summer%231b.png"
+  },
+  {
+    "nama": "Croissant",
+    "id": "071",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_1b.png"
+  },
+  {
+    "nama": "Croissant Unique",
+    "id": "071U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_2b.png"
+  },
+  {
+    "nama": "Croissant - Skin 01",
+    "id": "071S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_kfc%231b.png"
+  },
+  {
+    "nama": "Croissant - Skin 02",
+    "id": "071S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_201_moeshd_summer%234b.png"
+  },
+  {
+    "nama": "Ceobe",
+    "id": "072",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_1b.png"
+  },
+  {
+    "nama": "Ceobe Unique",
+    "id": "072U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_2b.png"
+  },
+  {
+    "nama": "Ceobe - Skin 01",
+    "id": "072S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_summer%234b.png"
+  },
+  {
+    "nama": "Ceobe - Skin 02",
+    "id": "072S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2013_cerber_whirlwind%232b.png"
+  },
+  {
+    "nama": "Nian",
+    "id": "073",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_1b.png"
+  },
+  {
+    "nama": "Nian Unique",
+    "id": "073U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_2b.png"
+  },
+  {
+    "nama": "Nian - Skin 01",
+    "id": "073S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_cfa%231b.png"
+  },
+  {
+    "nama": "Nian - Skin 02",
+    "id": "073S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2014_nian_nian%234b.png"
+  },
+  {
+    "nama": "Dusk",
+    "id": "074",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_1b.png"
+  },
+  {
+    "nama": "Dusk Unique",
+    "id": "074U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_2b.png"
+  },
+  {
+    "nama": "Dusk - Skin 01",
+    "id": "074S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_nian%2312b.png"
+  },
+  {
+    "nama": "Dusk - Skin 02",
+    "id": "074S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_2015_dusk_nian%237b.png"
+  },
+  {
+    "nama": "Saria",
+    "id": "075",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_1b.png"
+  },
+  {
+    "nama": "Saria Unique",
+    "id": "075U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_2b.png"
+  },
+  {
+    "nama": "Saria - Skin 01",
+    "id": "075S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_ambienceSynesthesia%237b.png"
+  },
+  {
+    "nama": "Saria - Skin 02",
+    "id": "075S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_boc%231b.png"
+  },
+  {
+    "nama": "Saria - Skin 03",
+    "id": "075S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_202_demkni_test%231b.png"
+  },
+  {
+    "nama": "Platinum",
+    "id": "076",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_1b.png"
+  },
+  {
+    "nama": "Platinum Unique",
+    "id": "076U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_2b.png"
+  },
+  {
+    "nama": "Platinum - Skin 01",
+    "id": "076S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_204_platnm_summer%233b.png"
+  },
+  {
+    "nama": "Melantha",
+    "id": "077",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_208_melan_1b.png"
+  },
+  {
+    "nama": "Melantha - Skin 01",
+    "id": "077S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_208_melan_epoque%231b.png"
+  },
+  {
+    "nama": "Cardigan",
+    "id": "078",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_209_ardign_1b.png"
+  },
+  {
+    "nama": "Cardigan - Skin 01",
+    "id": "078S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_209_ardign_epoque%2326b.png"
+  },
+  {
+    "nama": "Cardigan - Skin 02",
+    "id": "078S02",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_209_ardign_snow%231b.png"
+  },
+  {
+    "nama": "Steward",
+    "id": "079",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_210_stward_1b.png"
+  },
+  {
+    "nama": "Steward - Skin 01",
+    "id": "079S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_210_stward_sale%236b.png"
+  },
+  {
+    "nama": "Adnachiel",
+    "id": "080",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_211_adnach_1b.png"
+  },
+  {
+    "nama": "Adnachiel - Skin 01",
+    "id": "080S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_211_adnach_sale%235b.png"
+  },
+  {
+    "nama": "Ansel",
+    "id": "081",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_212_ansel_1b.png"
+  },
+  {
+    "nama": "Ansel - Skin 01",
+    "id": "081S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_212_ansel_epoque%2329b.png"
+  },
+  {
+    "nama": "Ansel - Skin 02",
+    "id": "081S02",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_212_ansel_summer%231b.png"
+  },
+  {
+    "nama": "Mostima",
+    "id": "082",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_1b.png"
+  },
+  {
+    "nama": "Mostima Unique",
+    "id": "082U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_2b.png"
+  },
+  {
+    "nama": "Mostima - Skin 01",
+    "id": "082S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_ambienceSynesthesia%236b.png"
+  },
+  {
+    "nama": "Mostima - Skin 02",
+    "id": "082S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_213_mostma_epoque%235b.png"
+  },
+  {
+    "nama": "Kafka",
+    "id": "083",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_1b.png"
+  },
+  {
+    "nama": "Kafka Unique",
+    "id": "083U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_2b.png"
+  },
+  {
+    "nama": "Kafka - Skin 01",
+    "id": "083S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_214_kafka_snow%233b.png"
+  },
+  {
+    "nama": "Manticore",
+    "id": "084",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_1b.png"
+  },
+  {
+    "nama": "Manticore Unique",
+    "id": "084U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_2b.png"
+  },
+  {
+    "nama": "Manticore - Skin 01",
+    "id": "084S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_epoque%2319b.png"
+  },
+  {
+    "nama": "Manticore - Skin 02",
+    "id": "084S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_215_mantic_epoque%234b.png"
+  },
+  {
+    "nama": "Andreana",
+    "id": "085",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_1b.png"
+  },
+  {
+    "nama": "Andreana Unique",
+    "id": "085U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_2b.png"
+  },
+  {
+    "nama": "Andreana - Skin 01",
+    "id": "085S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_218_cuttle_epoque%2312b.png"
+  },
+  {
+    "nama": "Meteorite",
+    "id": "086",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_1b.png"
+  },
+  {
+    "nama": "Meteorite Unique",
+    "id": "086U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_2b.png"
+  },
+  {
+    "nama": "Meteorite - Skin 01",
+    "id": "086S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_summer%2322b.png"
+  },
+  {
+    "nama": "Meteorite - Skin 02",
+    "id": "086S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_219_meteo_sweep%231b.png"
+  },
+  {
+    "nama": "Grani",
+    "id": "087",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_220_grani_1b.png"
+  },
+  {
+    "nama": "Grani Unique",
+    "id": "087U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_220_grani_2b.png"
+  },
+  {
+    "nama": "Grani - Skin 01",
+    "id": "087S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_220_grani_epoque%236b.png"
+  },
+  {
+    "nama": "Bagpipe",
+    "id": "088",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_1b.png"
+  },
+  {
+    "nama": "Bagpipe Unique",
+    "id": "088U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_2b.png"
+  },
+  {
+    "nama": "Bagpipe - Skin 01",
+    "id": "088S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_epoque%2328b.png"
+  },
+  {
+    "nama": "Bagpipe - Skin 02",
+    "id": "088S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_epoque%2340b.png"
+  },
+  {
+    "nama": "Bagpipe - Skin 03",
+    "id": "088S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_222_bpipe_race%231b.png"
+  },
+  {
+    "nama": "Aak",
+    "id": "089",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_225_haak_1b.png"
+  },
+  {
+    "nama": "Aak Unique",
+    "id": "089U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_225_haak_2b.png"
+  },
+  {
+    "nama": "Aak - Skin 01",
+    "id": "089S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_225_haak_nian%234b.png"
+  },
+  {
+    "nama": "Aak - Skin 02",
+    "id": "089S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_225_haak_nian%235b.png"
+  },
+  {
+    "nama": "Hung",
+    "id": "090",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_1b.png"
+  },
+  {
+    "nama": "Hung Unique",
+    "id": "090U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_2b.png"
+  },
+  {
+    "nama": "Hung - Skin 01",
+    "id": "090S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_226_hmau_nian%234b.png"
+  },
+  {
+    "nama": "Savage",
+    "id": "091",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_1b.png"
+  },
+  {
+    "nama": "Savage Unique",
+    "id": "091U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_2b.png"
+  },
+  {
+    "nama": "Savage - Skin 01",
+    "id": "091S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_boc%238b.png"
+  },
+  {
+    "nama": "Savage - Skin 02",
+    "id": "091S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_kitchen%233b.png"
+  },
+  {
+    "nama": "Savage - Skin 03",
+    "id": "091S03",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_230_savage_sale%2317b.png"
+  },
+  {
+    "nama": "Jessica",
+    "id": "092",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_1b.png"
+  },
+  {
+    "nama": "Jessica Unique",
+    "id": "092U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_2b.png"
+  },
+  {
+    "nama": "Jessica - Skin 01",
+    "id": "092S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_nian%232b.png"
+  },
+  {
+    "nama": "Jessica - Skin 02",
+    "id": "092S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_sweep%231b.png"
+  },
+  {
+    "nama": "Jessica - Skin 03",
+    "id": "092S03",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_235_jesica_wild%232b.png"
+  },
+  {
+    "nama": "Rope",
+    "id": "093",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_236_rope_1b.png"
+  },
+  {
+    "nama": "Rope Unique",
+    "id": "093U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_236_rope_2b.png"
+  },
+  {
+    "nama": "Rope - Skin 01",
+    "id": "093S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_236_rope_summer%232b.png"
+  },
+  {
+    "nama": "Rope - Skin 02",
+    "id": "093S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_236_rope_witch%231b.png"
+  },
+  {
+    "nama": "Gravel",
+    "id": "094",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_1b.png"
+  },
+  {
+    "nama": "Gravel Unique",
+    "id": "094U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_2b.png"
+  },
+  {
+    "nama": "Gravel - Skin 01",
+    "id": "094S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_237_gravel_winter%232b.png"
+  },
+  {
+    "nama": "Vanilla",
+    "id": "095",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_240_wyvern_1b.png"
+  },
+  {
+    "nama": "Vanilla - Skin 01",
+    "id": "095S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_240_wyvern_game%234b.png"
+  },
+  {
+    "nama": "FEater",
+    "id": "096",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_241_panda_1b.png"
+  },
+  {
+    "nama": "FEater Unique",
+    "id": "096U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_241_panda_2b.png"
+  },
+  {
+    "nama": "FEater - Skin 01",
+    "id": "096S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_241_panda_marthe%231b.png"
+  },
+  {
+    "nama": "FEater - Skin 02",
+    "id": "096S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_241_panda_nian%237b.png"
+  },
+  {
+    "nama": "Mayer",
+    "id": "097",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_242_otter_1b.png"
+  },
+  {
+    "nama": "Mayer Unique",
+    "id": "097U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_242_otter_2b.png"
+  },
+  {
+    "nama": "Mayer - Skin 01",
+    "id": "097S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_242_otter_ghost%231b.png"
+  },
+  {
+    "nama": "Waai Fu",
+    "id": "098",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_1b.png"
+  },
+  {
+    "nama": "Waai Fu Unique",
+    "id": "098U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_2b.png"
+  },
+  {
+    "nama": "Waai Fu - Skin 01",
+    "id": "098S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_243_waaifu_whirlwind%232b.png"
+  },
+  {
+    "nama": "Magallan",
+    "id": "099",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_1b.png"
+  },
+  {
+    "nama": "Magallan Unique",
+    "id": "099U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_2b.png"
+  },
+  {
+    "nama": "Magallan - Skin 01",
+    "id": "099S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_epoque%2360b.png"
+  },
+  {
+    "nama": "Magallan - Skin 02",
+    "id": "099S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_248_mgllan_kitchen%231b.png"
+  },
+  {
+    "nama": "Phantom",
+    "id": "100",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_1b.png"
+  },
+  {
+    "nama": "Phantom Unique",
+    "id": "100U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_2b.png"
+  },
+  {
+    "nama": "Phantom - Skin 01",
+    "id": "100S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_ghost%231b.png"
+  },
+  {
+    "nama": "Phantom - Skin 02",
+    "id": "100S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_250_phatom_sale%234b.png"
+  },
+  {
+    "nama": "Bibeak",
+    "id": "101",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_1b.png"
+  },
+  {
+    "nama": "Bibeak Unique",
+    "id": "101U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_2b.png"
+  },
+  {
+    "nama": "Bibeak - Skin 01",
+    "id": "101S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_252_bibeak_winter%232b.png"
+  },
+  {
+    "nama": "Greyy",
+    "id": "102",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_1b.png"
+  },
+  {
+    "nama": "Greyy Unique",
+    "id": "102U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_2b.png"
+  },
+  {
+    "nama": "Greyy - Skin 01",
+    "id": "102S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_epoque%23515b.png"
+  },
+  {
+    "nama": "Greyy - Skin 02",
+    "id": "102S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_253_greyy_epoque%238b.png"
+  },
+  {
+    "nama": "Shamare",
+    "id": "103",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_1b.png"
+  },
+  {
+    "nama": "Shamare Unique",
+    "id": "103U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_2b.png"
+  },
+  {
+    "nama": "Shamare - Skin 01",
+    "id": "103S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_witch%232b.png"
+  },
+  {
+    "nama": "Shamare - Skin 02",
+    "id": "103S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_254_vodfox_yun%238b.png"
+  },
+  {
+    "nama": "Podenco",
+    "id": "104",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_258_podego_1b.png"
+  },
+  {
+    "nama": "Podenco Unique",
+    "id": "104U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_258_podego_2b.png"
+  },
+  {
+    "nama": "Podenco - Skin 01",
+    "id": "104S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_258_podego_epoque%239b.png"
+  },
+  {
+    "nama": "Dur-nar",
+    "id": "105",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_1b.png"
+  },
+  {
+    "nama": "Dur-nar Unique",
+    "id": "105U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_2b.png"
+  },
+  {
+    "nama": "Dur-nar - Skin 01",
+    "id": "105S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_260_durnar_epoque%2342b.png"
+  },
+  {
+    "nama": "Reed",
+    "id": "106",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_1b.png"
+  },
+  {
+    "nama": "Reed Unique",
+    "id": "106U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_2b.png"
+  },
+  {
+    "nama": "Reed - Skin 01",
+    "id": "106S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_261_sddrag_ambienceSynesthesia%232b.png"
+  },
+  {
+    "nama": "Skadi",
+    "id": "107",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_1b.png"
+  },
+  {
+    "nama": "Skadi Unique",
+    "id": "107U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_2b.png"
+  },
+  {
+    "nama": "Skadi - Skin 01",
+    "id": "107S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_marthe%235b.png"
+  },
+  {
+    "nama": "Skadi - Skin 02",
+    "id": "107S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_263_skadi_summer%233b.png"
+  },
+  {
+    "nama": "Mountain",
+    "id": "108",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_1b.png"
+  },
+  {
+    "nama": "Mountain Unique",
+    "id": "108U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_2b.png"
+  },
+  {
+    "nama": "Mountain - Skin 01",
+    "id": "108S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_boc%233b.png"
+  },
+  {
+    "nama": "Mountain - Skin 02",
+    "id": "108S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_epoque%2315b.png"
+  },
+  {
+    "nama": "Mountain - Skin 03",
+    "id": "108S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_264_f12yin_marthe%2313b.png"
+  },
+  {
+    "nama": "Whislash",
+    "id": "109",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_1b.png"
+  },
+  {
+    "nama": "Whislash Unique",
+    "id": "109U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_2b.png"
+  },
+  {
+    "nama": "Whislash - Skin 01",
+    "id": "109S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_265_sophia_epoque%2311b.png"
+  },
+  {
+    "nama": "Arene",
+    "id": "110",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_1b.png"
+  },
+  {
+    "nama": "Arene Unique",
+    "id": "110U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_2b.png"
+  },
+  {
+    "nama": "Arene - Skin 01",
+    "id": "110S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_unveiling%231b.png"
+  },
+  {
+    "nama": "Arene - Skin 02",
+    "id": "110S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_271_spikes_winter%232b.png"
+  },
+  {
+    "nama": "Jaye",
+    "id": "111",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_272_strong_1b.png"
+  },
+  {
+    "nama": "Jaye Unique",
+    "id": "111U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_272_strong_2b.png"
+  },
+  {
+    "nama": "Jaye - Skin 01",
+    "id": "111S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_272_strong_summer%236b.png"
+  },
+  {
+    "nama": "Astesia",
+    "id": "112",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_1b.png"
+  },
+  {
+    "nama": "Astesia Unique",
+    "id": "112U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_2b.png"
+  },
+  {
+    "nama": "Astesia - Skin 01",
+    "id": "112S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_epoque%2323b.png"
+  },
+  {
+    "nama": "Astesia - Skin 02",
+    "id": "112S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_epoque%235b.png"
+  },
+  {
+    "nama": "Astesia - Skin 03",
+    "id": "112S03",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_274_astesi_shining%231b.png"
+  },
+  {
+    "nama": "Breeze",
+    "id": "113",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_1b.png"
+  },
+  {
+    "nama": "Breeze Unique",
+    "id": "113U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_2b.png"
+  },
+  {
+    "nama": "Breeze - Skin 01",
+    "id": "113S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_275_breeze_unveiling%234b.png"
+  },
+  {
+    "nama": "Shaw",
+    "id": "114",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_1b.png"
+  },
+  {
+    "nama": "Shaw Unique",
+    "id": "114U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_2b.png"
+  },
+  {
+    "nama": "Shaw - Skin 01",
+    "id": "114S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_277_sqrrel_ghost%231b.png"
+  },
+  {
+    "nama": "Orchid",
+    "id": "115",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_278_orchid_1b.png"
+  },
+  {
+    "nama": "Orchid - Skin 01",
+    "id": "115S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_278_orchid_boc%236b.png"
+  },
+  {
+    "nama": "Executor",
+    "id": "116",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_279_excu_1b.png"
+  },
+  {
+    "nama": "Executor Unique",
+    "id": "116U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_279_excu_2b.png"
+  },
+  {
+    "nama": "Executor - Skin 01",
+    "id": "116S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_279_excu_boc%231b.png"
+  },
+  {
+    "nama": "Popukar",
+    "id": "117",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_281_popka_1b.png"
+  },
+  {
+    "nama": "Popukar - Skin 01",
+    "id": "117S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_281_popka_sale%2317b.png"
+  },
+  {
+    "nama": "Popukar - Skin 02",
+    "id": "117S02",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_281_popka_sale%2318b.png"
+  },
+  {
+    "nama": "Popukar - Skin 03",
+    "id": "117S03",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_281_popka_witch%235b.png"
+  },
+  {
+    "nama": "Catapult",
+    "id": "118",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_282_catap_1b.png"
+  },
+  {
+    "nama": "Catapult - Skin 01",
+    "id": "118S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_282_catap_summer%2317b.png"
+  },
+  {
+    "nama": "Midnight",
+    "id": "119",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_283_midn_1b.png"
+  },
+  {
+    "nama": "Midnight - Skin 01",
+    "id": "119S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_283_midn_boc%231b.png"
+  },
+  {
+    "nama": "Spot",
+    "id": "120",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_284_spot_1b.png"
+  },
+  {
+    "nama": "Spot - Skin 01",
+    "id": "120S01",
+    "b": 3,
+    "harga": 13.2,
+    "dropRate": 15,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_284_spot_boc%233b.png"
+  },
+  {
+    "nama": "Lancet-2",
+    "id": "121",
+    "b": 1,
+    "harga": 9.2,
+    "dropRate": 50,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_285_medic2_1b.png"
+  },
+  {
+    "nama": "Lancet-2 - Skin 01",
+    "id": "121S01",
+    "b": 1,
+    "harga": 9.2,
+    "dropRate": 50,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_285_medic2_boc%234b.png"
+  },
+  {
+    "nama": "Castle-3",
+    "id": "122",
+    "b": 1,
+    "harga": 9.2,
+    "dropRate": 50,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_286_cast3_1b.png"
+  },
+  {
+    "nama": "Castle-3 - Skin 01",
+    "id": "122S01",
+    "b": 1,
+    "harga": 9.2,
+    "dropRate": 50,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_286_cast3_summer%231b.png"
+  },
+  {
+    "nama": "Matoimaru",
+    "id": "123",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_1b.png"
+  },
+  {
+    "nama": "Matoimaru Unique",
+    "id": "123U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_2b.png"
+  },
+  {
+    "nama": "Matoimaru - Skin 01",
+    "id": "123S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_289_gyuki_epoque%2340b.png"
+  },
+  {
+    "nama": "Vigna",
+    "id": "124",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_1b.png"
+  },
+  {
+    "nama": "Vigna Unique",
+    "id": "124U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_2b.png"
+  },
+  {
+    "nama": "Vigna - Skin 01",
+    "id": "124S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_as%231b.png"
+  },
+  {
+    "nama": "Vigna - Skin 02",
+    "id": "124S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_290_vigna_summer%231b.png"
+  },
+  {
+    "nama": "Angelina",
+    "id": "125",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_1b.png"
+  },
+  {
+    "nama": "Angelina Unique",
+    "id": "125U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_2b.png"
+  },
+  {
+    "nama": "Angelina - Skin 01",
+    "id": "125S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_boc%231b.png"
+  },
+  {
+    "nama": "Angelina - Skin 02",
+    "id": "125S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_291_aglina_summer%235b.png"
+  },
+  {
+    "nama": "Thorns",
+    "id": "126",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_1b.png"
+  },
+  {
+    "nama": "Thorns Unique",
+    "id": "126U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_2b.png"
+  },
+  {
+    "nama": "Thorns - Skin 01",
+    "id": "126S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_boc%238b.png"
+  },
+  {
+    "nama": "Thorns - Skin 02",
+    "id": "126S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_293_thorns_it%231b.png"
+  },
+  {
+    "nama": "Ayerscarpe",
+    "id": "127",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_1b.png"
+  },
+  {
+    "nama": "Ayerscarpe Unique",
+    "id": "127U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_2b.png"
+  },
+  {
+    "nama": "Ayerscarpe - Skin 01",
+    "id": "127S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_294_ayer_boc%233b.png"
+  },
+  {
+    "nama": "Sussurro",
+    "id": "128",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_1b.png"
+  },
+  {
+    "nama": "Sussurro Unique",
+    "id": "128U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_2b.png"
+  },
+  {
+    "nama": "Sussurro - Skin 01",
+    "id": "128S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_summer%236b.png"
+  },
+  {
+    "nama": "Sussurro - Skin 02",
+    "id": "128S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_298_susuro_winter%234b.png"
+  },
+  {
+    "nama": "Cutter",
+    "id": "129",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_1b.png"
+  },
+  {
+    "nama": "Cutter Unique",
+    "id": "129U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_2b.png"
+  },
+  {
+    "nama": "Cutter - Skin 01",
+    "id": "129S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_301_cutter_marthe%238b.png"
+  },
+  {
+    "nama": "Ambriel",
+    "id": "130",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_1b.png"
+  },
+  {
+    "nama": "Ambriel Unique",
+    "id": "130U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_2b.png"
+  },
+  {
+    "nama": "Ambriel - Skin 01",
+    "id": "130S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_302_glaze_summer%2311b.png"
+  },
+  {
+    "nama": "Heavyrain",
+    "id": "131",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_1b.png"
+  },
+  {
+    "nama": "Heavyrain Unique",
+    "id": "131U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_2b.png"
+  },
+  {
+    "nama": "Heavyrain - Skin 01",
+    "id": "131S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_304_zebra_wild%236b.png"
+  },
+  {
+    "nama": "Leizi",
+    "id": "132",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_1b.png"
+  },
+  {
+    "nama": "Leizi Unique",
+    "id": "132U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_2b.png"
+  },
+  {
+    "nama": "Leizi - Skin 01",
+    "id": "132S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_306_leizi_game%233b.png"
+  },
+  {
+    "nama": "Swire",
+    "id": "133",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_308_swire_1b.png"
+  },
+  {
+    "nama": "Swire Unique",
+    "id": "133U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_308_swire_2b.png"
+  },
+  {
+    "nama": "Swire - Skin 01",
+    "id": "133S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_308_swire_nian%232b.png"
+  },
+  {
+    "nama": "Mudrock",
+    "id": "134",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_1b.png"
+  },
+  {
+    "nama": "Mudrock Unique",
+    "id": "134U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_2b.png"
+  },
+  {
+    "nama": "Mudrock - Skin 01",
+    "id": "134S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_ambienceSynesthesia%232b.png"
+  },
+  {
+    "nama": "Mudrock - Skin 02",
+    "id": "134S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_summer%236b.png"
+  },
+  {
+    "nama": "Mudrock - Skin 03",
+    "id": "134S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_311_mudrok_wild%2310b.png"
+  },
+  {
+    "nama": "Bison",
+    "id": "135",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_325_bison_1b.png"
+  },
+  {
+    "nama": "Bison Unique",
+    "id": "135U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_325_bison_2b.png"
+  },
+  {
+    "nama": "Bison - Skin 01",
+    "id": "135S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_325_bison_yun%237b.png"
+  },
+  {
+    "nama": "Glaucus",
+    "id": "136",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_1b.png"
+  },
+  {
+    "nama": "Glaucus Unique",
+    "id": "136U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_2b.png"
+  },
+  {
+    "nama": "Glaucus - Skin 01",
+    "id": "136S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_326_glacus_ghost%231b.png"
+  },
+  {
+    "nama": "Click",
+    "id": "137",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_1b.png"
+  },
+  {
+    "nama": "Click Unique",
+    "id": "137U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_2b.png"
+  },
+  {
+    "nama": "Click - Skin 01",
+    "id": "137S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_summer%2322b.png"
+  },
+  {
+    "nama": "Click - Skin 02",
+    "id": "137S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_328_cammou_witch%232b.png"
+  },
+  {
+    "nama": "Archetto",
+    "id": "138",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_332_archet_1b.png"
+  },
+  {
+    "nama": "Archetto Unique",
+    "id": "138U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_332_archet_2b.png"
+  },
+  {
+    "nama": "Archetto - Skin 01",
+    "id": "138S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_332_archet_sale%2314b.png"
+  },
+  {
+    "nama": "Archetto - Skin 02",
+    "id": "138S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_332_archet_shining%231b.png"
+  },
+  {
+    "nama": "Sideroca",
+    "id": "139",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_1b.png"
+  },
+  {
+    "nama": "Sideroca Unique",
+    "id": "139U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_2b.png"
+  },
+  {
+    "nama": "Sideroca - Skin 01",
+    "id": "139S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_333_sidero_summer%236b.png"
+  },
+  {
+    "nama": "Scene",
+    "id": "140",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_1b.png"
+  },
+  {
+    "nama": "Scene Unique",
+    "id": "140U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_2b.png"
+  },
+  {
+    "nama": "Scene - Skin 01",
+    "id": "140S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_epoque%2322b.png"
+  },
+  {
+    "nama": "Scene - Skin 02",
+    "id": "140S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_336_folivo_wild%2311b.png"
+  },
+  {
+    "nama": "Utage",
+    "id": "141",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_337_utage_1b.png"
+  },
+  {
+    "nama": "Utage Unique",
+    "id": "141U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_337_utage_2b.png"
+  },
+  {
+    "nama": "Utage - Skin 01",
+    "id": "141S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_337_utage_epoque%2315b.png"
+  },
+  {
+    "nama": "Utage - Skin 02",
+    "id": "141S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_337_utage_summer%234b.png"
+  },
+  {
+    "nama": "Iris",
+    "id": "142",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_338_iris_1b.png"
+  },
+  {
+    "nama": "Iris Unique",
+    "id": "142U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_338_iris_2b.png"
+  },
+  {
+    "nama": "Iris - Skin 01",
+    "id": "142S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_338_iris_witch%233b.png"
+  },
+  {
+    "nama": "Schwarz",
+    "id": "143",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_1b.png"
+  },
+  {
+    "nama": "Schwarz Unique",
+    "id": "143U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_2b.png"
+  },
+  {
+    "nama": "Schwarz - Skin 01",
+    "id": "143S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_snow%231b.png"
+  },
+  {
+    "nama": "Schwarz - Skin 02",
+    "id": "143S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_340_shwaz_striker%231b.png"
+  },
+  {
+    "nama": "Tsukinogi",
+    "id": "144",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_1b.png"
+  },
+  {
+    "nama": "Tsukinogi Unique",
+    "id": "144U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_2b.png"
+  },
+  {
+    "nama": "Tsukinogi - Skin 01",
+    "id": "144S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_epoque%239b.png"
+  },
+  {
+    "nama": "Tsukinogi - Skin 02",
+    "id": "144S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_343_tknogi_snow%236b.png"
+  },
+  {
+    "nama": "Beeswax",
+    "id": "145",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_1b.png"
+  },
+  {
+    "nama": "Beeswax Unique",
+    "id": "145U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_2b.png"
+  },
+  {
+    "nama": "Beeswax - Skin 01",
+    "id": "145S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_epoque%239b.png"
+  },
+  {
+    "nama": "Beeswax - Skin 02",
+    "id": "145S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_344_beewax_summer%2311b.png"
+  },
+  {
+    "nama": "Folinic",
+    "id": "146",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_1b.png"
+  },
+  {
+    "nama": "Folinic Unique",
+    "id": "146U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_2b.png"
+  },
+  {
+    "nama": "Folinic - Skin 01",
+    "id": "146S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_345_folnic_wild%234b.png"
+  },
+  {
+    "nama": "Aosta",
+    "id": "147",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_1b.png"
+  },
+  {
+    "nama": "Aosta Unique",
+    "id": "147U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_2b.png"
+  },
+  {
+    "nama": "Aosta - Skin 01",
+    "id": "147S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_346_aosta_game%232b.png"
+  },
+  {
+    "nama": "Jackie",
+    "id": "148",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_1b.png"
+  },
+  {
+    "nama": "Jackie Unique",
+    "id": "148U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_2b.png"
+  },
+  {
+    "nama": "Jackie - Skin 01",
+    "id": "148S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_347_jaksel_whirlwind%232b.png"
+  },
+  {
+    "nama": "Ceylon",
+    "id": "149",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_1b.png"
+  },
+  {
+    "nama": "Ceylon Unique",
+    "id": "149U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_2b.png"
+  },
+  {
+    "nama": "Ceylon - Skin 01",
+    "id": "149S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_348_ceylon_summer%2313b.png"
+  },
+  {
+    "nama": "Chiave",
+    "id": "150",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_1b.png"
+  },
+  {
+    "nama": "Chiave Unique",
+    "id": "150U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_2b.png"
+  },
+  {
+    "nama": "Chiave - Skin 01",
+    "id": "150S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_349_chiave_race%232b.png"
+  },
+  {
+    "nama": "Surtr",
+    "id": "151",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_1b.png"
+  },
+  {
+    "nama": "Surtr Unique",
+    "id": "151U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_2b.png"
+  },
+  {
+    "nama": "Surtr - Skin 01",
+    "id": "151S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_ambienceSynesthesia%236b.png"
+  },
+  {
+    "nama": "Surtr - Skin 02",
+    "id": "151S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_it%231b.png"
+  },
+  {
+    "nama": "Surtr - Skin 03",
+    "id": "151S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_350_surtr_summer%239b.png"
+  },
+  {
+    "nama": "Ethan",
+    "id": "152",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_1b.png"
+  },
+  {
+    "nama": "Ethan Unique",
+    "id": "152U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_2b.png"
+  },
+  {
+    "nama": "Ethan - Skin 01",
+    "id": "152S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_355_ethan_epoque%237b.png"
+  },
+  {
+    "nama": "Broca",
+    "id": "153",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_356_broca_1b.png"
+  },
+  {
+    "nama": "Broca Unique",
+    "id": "153U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_356_broca_2b.png"
+  },
+  {
+    "nama": "Broca - Skin 01",
+    "id": "153S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_356_broca_marthe%234b.png"
+  },
+  {
+    "nama": "Suzuran",
+    "id": "154",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_1b.png"
+  },
+  {
+    "nama": "Suzuran Unique",
+    "id": "154U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_2b.png"
+  },
+  {
+    "nama": "Suzuran - Skin 01",
+    "id": "154S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_epoque%2322b.png"
+  },
+  {
+    "nama": "Suzuran - Skin 02",
+    "id": "154S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_lxh%231b.png"
+  },
+  {
+    "nama": "Suzuran - Skin 03",
+    "id": "154S03",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_358_lisa_wild%233b.png"
+  },
+  {
+    "nama": "Saga",
+    "id": "155",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_362_saga_1b.png"
+  },
+  {
+    "nama": "Saga Unique",
+    "id": "155U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_362_saga_2b.png"
+  },
+  {
+    "nama": "Saga - Skin 01",
+    "id": "155S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_362_saga_sale%239b.png"
+  },
+  {
+    "nama": "Toddifons",
+    "id": "156",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_363_toddi_1b.png"
+  },
+  {
+    "nama": "Toddifons Unique",
+    "id": "156U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_363_toddi_2b.png"
+  },
+  {
+    "nama": "April",
+    "id": "157",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_1b.png"
+  },
+  {
+    "nama": "April Unique",
+    "id": "157U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_2b.png"
+  },
+  {
+    "nama": "April - Skin 01",
+    "id": "157S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_365_aprl_wild%233b.png"
+  },
+  {
+    "nama": "Aciddrop",
+    "id": "158",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_1b.png"
+  },
+  {
+    "nama": "Aciddrop Unique",
+    "id": "158U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_2b.png"
+  },
+  {
+    "nama": "Aciddrop - Skin 01",
+    "id": "158S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_summer%2321b.png"
+  },
+  {
+    "nama": "Aciddrop - Skin 02",
+    "id": "158S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_366_acdrop_whirlwind%234b.png"
+  },
+  {
+    "nama": "GreyThroat",
+    "id": "159",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_1b.png"
+  },
+  {
+    "nama": "GreyThroat Unique",
+    "id": "159U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_2b.png"
+  },
+  {
+    "nama": "GreyThroat - Skin 01",
+    "id": "159S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_367_swllow_boc%231b.png"
+  },
+  {
+    "nama": "Leonhardt",
+    "id": "160",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_1b.png"
+  },
+  {
+    "nama": "Leonhardt Unique",
+    "id": "160U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_2b.png"
+  },
+  {
+    "nama": "Leonhardt - Skin 01",
+    "id": "160S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_snow%233b.png"
+  },
+  {
+    "nama": "Leonhardt - Skin 02",
+    "id": "160S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_373_lionhd_wild%233b.png"
+  },
+  {
+    "nama": "THRM-EX",
+    "id": "161",
+    "b": 1,
+    "harga": 9.2,
+    "dropRate": 50,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_376_therex_1b.png"
+  },
+  {
+    "nama": "THRM-EX - Skin 01",
+    "id": "161S01",
+    "b": 1,
+    "harga": 9.2,
+    "dropRate": 50,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_376_therex_marthe%237b.png"
+  },
+  {
+    "nama": "Asbestos",
+    "id": "162",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_1b.png"
+  },
+  {
+    "nama": "Asbestos Unique",
+    "id": "162U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_2b.png"
+  },
+  {
+    "nama": "Asbestos - Skin 01",
+    "id": "162S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_378_asbest_whirlwind%233b.png"
+  },
+  {
+    "nama": "Sesa",
+    "id": "163",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_1b.png"
+  },
+  {
+    "nama": "Sesa Unique",
+    "id": "163U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_2b.png"
+  },
+  {
+    "nama": "Sesa - Skin 01",
+    "id": "163S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_379_sesa_game%235b.png"
+  },
+  {
+    "nama": "Bubble",
+    "id": "164",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_1b.png"
+  },
+  {
+    "nama": "Bubble Unique",
+    "id": "164U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_2b.png"
+  },
+  {
+    "nama": "Bubble - Skin 01",
+    "id": "164S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_381_bubble_marthe%2311b.png"
+  },
+  {
+    "nama": "Snowsant",
+    "id": "165",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_1b.png"
+  },
+  {
+    "nama": "Snowsant Unique",
+    "id": "165U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_2b.png"
+  },
+  {
+    "nama": "Snowsant - Skin 01",
+    "id": "165S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_383_snsant_witch%232b.png"
+  },
+  {
+    "nama": "Purestream",
+    "id": "166",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_1b.png"
+  },
+  {
+    "nama": "Purestream Unique",
+    "id": "166U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_2b.png"
+  },
+  {
+    "nama": "Purestream - Skin 01",
+    "id": "166S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_385_finlpp_nian%2311b.png"
+  },
+  {
+    "nama": "Mint",
+    "id": "167",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_388_mint_1b.png"
+  },
+  {
+    "nama": "Mint Unique",
+    "id": "167U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_388_mint_2b.png"
+  },
+  {
+    "nama": "Mint - Skin 01",
+    "id": "167S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_388_mint_epoque%2322b.png"
+  },
+  {
+    "nama": "Mint - Skin 02",
+    "id": "167S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_388_mint_epoque%2330b.png"
+  },
+  {
+    "nama": "Rosmontis",
+    "id": "168",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_1b.png"
+  },
+  {
+    "nama": "Rosmontis Unique",
+    "id": "168U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_2b.png"
+  },
+  {
+    "nama": "Rosmontis - Skin 01",
+    "id": "168S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_epoque%2317b.png"
+  },
+  {
+    "nama": "Rosmontis - Skin 02",
+    "id": "168S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_391_rosmon_sale%2316b.png"
+  },
+  {
+    "nama": "Weedy",
+    "id": "169",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_1b.png"
+  },
+  {
+    "nama": "Weedy Unique",
+    "id": "169U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_2b.png"
+  },
+  {
+    "nama": "Weedy - Skin 01",
+    "id": "169S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_sightseer%231b.png"
+  },
+  {
+    "nama": "Weedy - Skin 02",
+    "id": "169S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_400_weedy_snow%232b.png"
+  },
+  {
+    "nama": "Elysium",
+    "id": "170",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_1b.png"
+  },
+  {
+    "nama": "Elysium Unique",
+    "id": "170U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_2b.png"
+  },
+  {
+    "nama": "Elysium - Skin 01",
+    "id": "170S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_snow%232b.png"
+  },
+  {
+    "nama": "Elysium - Skin 02",
+    "id": "170S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_401_elysm_summer%239b.png"
+  },
+  {
+    "nama": "Tuye",
+    "id": "171",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_1b.png"
+  },
+  {
+    "nama": "Tuye Unique",
+    "id": "171U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_2b.png"
+  },
+  {
+    "nama": "Tuye - Skin 01",
+    "id": "171S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_402_tuye_epoque%2314b.png"
+  },
+  {
+    "nama": "Absinthe",
+    "id": "172",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_405_absin_1b.png"
+  },
+  {
+    "nama": "Absinthe Unique",
+    "id": "172U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_405_absin_2b.png"
+  },
+  {
+    "nama": "Absinthe - Skin 01",
+    "id": "172S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_405_absin_epoque%2328b.png"
+  },
+  {
+    "nama": "Tomimi",
+    "id": "173",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_1b.png"
+  },
+  {
+    "nama": "Tomimi Unique",
+    "id": "173U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_2b.png"
+  },
+  {
+    "nama": "Tomimi - Skin 01",
+    "id": "173S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_411_tomimi_summer%235b.png"
+  },
+  {
+    "nama": "Flint",
+    "id": "174",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_415_flint_1b.png"
+  },
+  {
+    "nama": "Flint Unique",
+    "id": "174U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_415_flint_2b.png"
+  },
+  {
+    "nama": "Flint - Skin 01",
+    "id": "174S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_415_flint_boc%233b.png"
+  },
+  {
+    "nama": "Eunectes",
+    "id": "175",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_1b.png"
+  },
+  {
+    "nama": "Eunectes Unique",
+    "id": "175U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_2b.png"
+  },
+  {
+    "nama": "Eunectes - Skin 01",
+    "id": "175S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_416_zumama_boc%233b.png"
+  },
+  {
+    "nama": "Blemishine",
+    "id": "176",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_1b.png"
+  },
+  {
+    "nama": "Blemishine Unique",
+    "id": "176U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_2b.png"
+  },
+  {
+    "nama": "Blemishine - Skin 01",
+    "id": "176S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_littlePony%231b.png"
+  },
+  {
+    "nama": "Blemishine - Skin 02",
+    "id": "176S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_423_blemsh_witch%232b.png"
+  },
+  {
+    "nama": "Whisperain",
+    "id": "177",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_1b.png"
+  },
+  {
+    "nama": "Whisperain Unique",
+    "id": "177U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_2b.png"
+  },
+  {
+    "nama": "Whisperain - Skin 01",
+    "id": "177S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_nian%234b.png"
+  },
+  {
+    "nama": "Whisperain - Skin 02",
+    "id": "177S02",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_436_whispr_witch%234b.png"
+  },
+  {
+    "nama": "Pinecone",
+    "id": "178",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_1b.png"
+  },
+  {
+    "nama": "Pinecone Unique",
+    "id": "178U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_2b.png"
+  },
+  {
+    "nama": "Pinecone - Skin 01",
+    "id": "178S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_epoque%2331b.png"
+  },
+  {
+    "nama": "Pinecone - Skin 02",
+    "id": "178S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_440_pinecn_shining%231b.png"
+  },
+  {
+    "nama": "Robin",
+    "id": "179",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_451_robin_1b.png"
+  },
+  {
+    "nama": "Robin Unique",
+    "id": "179U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_451_robin_2b.png"
+  },
+  {
+    "nama": "Robin - Skin 01",
+    "id": "179S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_451_robin_epoque%2313b.png"
+  },
+  {
+    "nama": "Beanstalk",
+    "id": "180",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_1b.png"
+  },
+  {
+    "nama": "Beanstalk Unique",
+    "id": "180U",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_2b.png"
+  },
+  {
+    "nama": "Beanstalk - Skin 01",
+    "id": "180S01",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_snow%234b.png"
+  },
+  {
+    "nama": "Beanstalk - Skin 02",
+    "id": "180S02",
+    "b": 4,
+    "harga": 20.2,
+    "dropRate": 8,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_452_bstalk_unveiling%234b.png"
+  },
+  {
+    "nama": "Mr. Nothing",
+    "id": "181",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_1b.png"
+  },
+  {
+    "nama": "Mr. Nothing Unique",
+    "id": "181U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_2b.png"
+  },
+  {
+    "nama": "Mr. Nothing - Skin 01",
+    "id": "181S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_455_nothin_nian%237b.png"
+  },
+  {
+    "nama": "Ash",
+    "id": "182",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_456_ash_1b.png"
+  },
+  {
+    "nama": "Ash Unique",
+    "id": "182U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_456_ash_2b.png"
+  },
+  {
+    "nama": "Ash - Skin 01",
+    "id": "182S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_456_ash_rainbow6%231b.png"
+  },
+  {
+    "nama": "Blitz",
+    "id": "183",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_457_blitz_1b.png"
+  },
+  {
+    "nama": "Blitz Unique",
+    "id": "183U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_457_blitz_2b.png"
+  },
+  {
+    "nama": "Frost",
+    "id": "184",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_458_rfrost_1b.png"
+  },
+  {
+    "nama": "Frost Unique",
+    "id": "184U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_458_rfrost_2b.png"
+  },
+  {
+    "nama": "Tachanka",
+    "id": "185",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_1b.png"
+  },
+  {
+    "nama": "Tachanka Unique",
+    "id": "185U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_2b.png"
+  },
+  {
+    "nama": "Tachanka - Skin 01",
+    "id": "185S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_459_tachak_rainbow6%231b.png"
+  },
+  {
+    "nama": "Passenger",
+    "id": "186",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_1b.png"
+  },
+  {
+    "nama": "Passenger Unique",
+    "id": "186U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_2b.png"
+  },
+  {
+    "nama": "Passenger - Skin 01",
+    "id": "186S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_472_pasngr_epoque%2317b.png"
+  },
+  {
+    "nama": "Gladiia",
+    "id": "187",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_474_glady_1b.png"
+  },
+  {
+    "nama": "Gladiia Unique",
+    "id": "187U",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_474_glady_2b.png"
+  },
+  {
+    "nama": "Gladiia - Skin 01",
+    "id": "187S01",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_474_glady_boc%235b.png"
+  },
+  {
+    "nama": "Gladiia - Skin 02",
+    "id": "187S02",
+    "b": 6,
+    "harga": 70.2,
+    "dropRate": 0.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_474_glady_epoque%2333b.png"
+  },
+  {
+    "nama": "Akafuyu",
+    "id": "188",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_1b.png"
+  },
+  {
+    "nama": "Akafuyu Unique",
+    "id": "188U",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_2b.png"
+  },
+  {
+    "nama": "Akafuyu - Skin 01",
+    "id": "188S01",
+    "b": 5,
+    "harga": 52,
+    "dropRate": 1.5,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_475_akafyu_epoque%2315b.png"
+  },
+  {
+    "nama": "Noir Corne",
+    "id": "189",
+    "b": 2,
+    "harga": 11.2,
+    "dropRate": 25,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_500_noirc_1b.png"
+  },
+  {
+    "nama": "Durin",
+    "id": "190",
+    "b": 2,
+    "harga": 11.2,
+    "dropRate": 25,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_501_durin_1b.png"
+  },
+  {
+    "nama": "Yato",
+    "id": "191",
+    "b": 2,
+    "harga": 11.2,
+    "dropRate": 25,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_502_nblade_1b.png"
+  },
+  {
+    "nama": "Rangers",
+    "id": "192",
+    "b": 2,
+    "harga": 11.2,
+    "dropRate": 25,
+    "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/refs/heads/main/skin/char_503_rang_1b.png"
+  }
+]

@@ -8,7 +8,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_002_amiya_1%2Bb.png"
   },
   {
-    "nama": "Amiya Elite 2",
+    "nama": "Amiya",
     "id": "00E2",
     "b": 5,
     "harga": 52,
@@ -56,7 +56,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_003_kalts_1b.png"
   },
   {
-    "nama": "Kal'tsit Elite 2",
+    "nama": "Kal'tsit",
     "id": "00E2",
     "b": 6,
     "harga": 70.2,
@@ -104,7 +104,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_010_chen_1b.png"
   },
   {
-    "nama": "Ch'en Elite 2",
+    "nama": "Ch'en",
     "id": "00E2",
     "b": 6,
     "harga": 70.2,
@@ -136,7 +136,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_017_huang_1b.png"
   },
   {
-    "nama": "Blaze Elite 2",
+    "nama": "Blaze",
     "id": "00E2",
     "b": 6,
     "harga": 70.2,
@@ -168,7 +168,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_101_sora_1b.png"
   },
   {
-    "nama": "Sora Elite 2",
+    "nama": "Sora",
     "id": "00E2",
     "b": 5,
     "harga": 52,
@@ -200,7 +200,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1011_lava2_1b.png"
   },
   {
-    "nama": "Lava the Purgatory Elite 2",
+    "nama": "Lava the Purgatory",
     "id": "00E2",
     "b": 5,
     "harga": 52,
@@ -232,7 +232,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1012_skadi2_1b.png"
   },
   {
-    "nama": "Skadi the Corrupting Heart Elite 2",
+    "nama": "Skadi the Corrupting Heart",
     "id": "00E2",
     "b": 6,
     "harga": 70.2,
@@ -240,7 +240,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1012_skadi2_2b.png"
   },
   {
-    "nama": "Skadi the Corrupting Heart Sublimation",
+    "nama": "Skadi Sublimation",
     "id": "008S1",
     "b": 6,
     "harga": 70.2,
@@ -248,7 +248,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1012_skadi2_boc%234b.png"
   },
   {
-    "nama": "Skadi the Corrupting Heart Red Countess",
+    "nama": "Skadi Red Countess",
     "id": "008S2",
     "b": 6,
     "harga": 70.2,
@@ -264,7 +264,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1013_chen2_1b.png"
   },
   {
-    "nama": "Ch'en the Holungday Elite 2",
+    "nama": "Ch'en the Holungday",
     "id": "00E2",
     "b": 6,
     "harga": 70.2,
@@ -280,7 +280,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1013_chen2_summer%2320b.png"
   },
   {
-    "nama": "Ch'en the Holungday Ten Thousand Mountains",
+    "nama": "Ch'en Ten Thousand Mountains",
     "id": "009S2",
     "b": 6,
     "harga": 70.2,
@@ -296,7 +296,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1014_nearl2_1b.png"
   },
   {
-    "nama": "Nearl the Radiant Knight Elite 2",
+    "nama": "Nearl the Radiant Knight",
     "id": "01E2",
     "b": 6,
     "harga": 70.2,
@@ -320,7 +320,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1016_agoat2_1b.png"
   },
   {
-    "nama": "Eyjafjalla the Hvít Aska Elite 2",
+    "nama": "Eyjafjalla the Hvít Aska",
     "id": "01E2",
     "b": 6,
     "harga": 70.2,
@@ -328,7 +328,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1016_agoat2_2b.png"
   },
   {
-    "nama": "Eyjafjalla the Hvít Aska A Picnic Before A Long Trip",
+    "nama": "Eyjafjalla A Picnic Before A Long",
     "id": "011S1",
     "b": 6,
     "harga": 70.2,
@@ -336,7 +336,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1016_agoat2_epoque%2334b.png"
   },
   {
-    "nama": "Eyjafjalla the Hvít Aska A Picnic Before A Long Trip",
+    "nama": "Eyjafjalla A Picnic Before A Long",
     "id": "011S2",
     "b": 6,
     "harga": 70.2,
@@ -352,7 +352,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1019_siege2_1b.png"
   },
   {
-    "nama": "Vina Victoria Elite 2",
+    "nama": "Vina Victoria",
     "id": "01E2",
     "b": 6,
     "harga": 70.2,
@@ -376,7 +376,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_102_texas_1b.png"
   },
   {
-    "nama": "Texas Elite 2",
+    "nama": "Texas",
     "id": "01E2",
     "b": 5,
     "harga": 52,
@@ -408,7 +408,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1020_reed2_1b.png"
   },
   {
-    "nama": "Reed the Flame Shadow Elite 2",
+    "nama": "Reed the Flame Shadow",
     "id": "01E2",
     "b": 6,
     "harga": 70.2,
@@ -424,7 +424,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1020_reed2_epoque%2330b.png"
   },
   {
-    "nama": "Reed the Flame Shadow Summer Flowers FA075",
+    "nama": "Reed Summer Flowers FA075",
     "id": "014S2",
     "b": 6,
     "harga": 70.2,
@@ -432,7 +432,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1020_reed2_summer%2317b.png"
   },
   {
-    "nama": "Reed the Flame Shadow Glowing Flame in the Night",
+    "nama": "Reed Glowing Flame in the Night",
     "id": "014S3",
     "b": 6,
     "harga": 70.2,
@@ -448,7 +448,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1021_kroos2_1b.png"
   },
   {
-    "nama": "Kroos the Keen Glint Elite 2",
+    "nama": "Kroos the Keen Glint",
     "id": "01E2",
     "b": 5,
     "harga": 52,
@@ -456,7 +456,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1021_kroos2_2b.png"
   },
   {
-    "nama": "Kroos the Keen Glint Along the Corridor",
+    "nama": "Kroos Along the Corridor",
     "id": "015S1",
     "b": 5,
     "harga": 52,
@@ -464,7 +464,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1021_kroos2_nian%238b.png"
   },
   {
-    "nama": "Kroos the Keen Glint The Apprentice and Her Aura",
+    "nama": "Kroos The Apprentice and Her Aura",
     "id": "015S2",
     "b": 5,
     "harga": 52,
@@ -480,7 +480,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1023_ghost2_1b.png"
   },
   {
-    "nama": "Specter the Unchained Elite 2",
+    "nama": "Specter the Unchained",
     "id": "01E2",
     "b": 6,
     "harga": 70.2,
@@ -488,7 +488,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1023_ghost2_2b.png"
   },
   {
-    "nama": "Specter the Unchained Born as One",
+    "nama": "Specter Born as One",
     "id": "016S1",
     "b": 6,
     "harga": 70.2,
@@ -504,7 +504,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1024_hbisc2_1b.png"
   },
   {
-    "nama": "Hibiscus the Purifier Elite 2",
+    "nama": "Hibiscus the Purifier",
     "id": "01E2",
     "b": 5,
     "harga": 52,
@@ -512,7 +512,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1024_hbisc2_2b.png"
   },
   {
-    "nama": "Hibiscus the Purifier Romance Overflow",
+    "nama": "Hibiscus Romance Overflow",
     "id": "017S1",
     "b": 5,
     "harga": 52,
@@ -528,7 +528,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1026_gvial2_1b.png"
   },
   {
-    "nama": "Gavial the Invincible Elite 2",
+    "nama": "Gavial the Invincible",
     "id": "01E2",
     "b": 6,
     "harga": 70.2,
@@ -552,7 +552,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1027_greyy2_1b.png"
   },
   {
-    "nama": "Greyy the Lightningbearer Elite 2",
+    "nama": "Greyy the Lightningbearer",
     "id": "01E2",
     "b": 5,
     "harga": 52,
@@ -568,7 +568,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1027_greyy2_snow%235b.png"
   },
   {
-    "nama": "Greyy the Lightningbearer Biochemical Submergence",
+    "nama": "Greyy Biochemical Submergence",
     "id": "019S2",
     "b": 5,
     "harga": 52,
@@ -592,7 +592,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1028_texas2_1b.png"
   },
   {
-    "nama": "Texas the Omertosa Elite 2",
+    "nama": "Texas the Omertosa",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -600,7 +600,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1028_texas2_2b.png"
   },
   {
-    "nama": "Texas the Omertosa Il Segreto Della Notte",
+    "nama": "Texas Il Segreto Della Notte",
     "id": "020S1",
     "b": 6,
     "harga": 70.2,
@@ -624,7 +624,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1029_yato2_1b.png"
   },
   {
-    "nama": "Kirin R Yato Elite 2",
+    "nama": "Kirin R Yato",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -640,7 +640,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_103_angel_1b.png"
   },
   {
-    "nama": "Exusiai Elite 2",
+    "nama": "Exusiai",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -680,7 +680,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1030_noirc2_1b.png"
   },
   {
-    "nama": "Rathalos S Noir Corne Elite 2",
+    "nama": "Rathalos S Noir Corne",
     "id": "02E2",
     "b": 5,
     "harga": 52,
@@ -696,7 +696,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1031_slent2_1b.png"
   },
   {
-    "nama": "Silence the Paradigmatic Elite 2",
+    "nama": "Silence the Paradigmatic",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -720,7 +720,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1032_excu2_1b.png"
   },
   {
-    "nama": "Executor the Ex Foedere Elite 2",
+    "nama": "Executor the Ex Foedere",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -728,7 +728,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1032_excu2_2b.png"
   },
   {
-    "nama": "Executor the Ex Foedere Allmind As One",
+    "nama": "Executor Allmind As One",
     "id": "025S1",
     "b": 6,
     "harga": 70.2,
@@ -736,7 +736,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1032_excu2_sale%2312b.png"
   },
   {
-    "nama": "Executor the Ex Foedere The Train Runner",
+    "nama": "Executor The Train Runner",
     "id": "025S2",
     "b": 6,
     "harga": 70.2,
@@ -752,7 +752,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1033_swire2_1b.png"
   },
   {
-    "nama": "Swire the Elegant Wit Elite 2",
+    "nama": "Swire the Elegant Wit",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -760,7 +760,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1033_swire2_2b.png"
   },
   {
-    "nama": "Swire the Elegant Wit Rhythmic Blocks",
+    "nama": "Swire Rhythmic Blocks",
     "id": "026S1",
     "b": 6,
     "harga": 70.2,
@@ -768,7 +768,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1033_swire2_ambienceSynesthesia%234b.png"
   },
   {
-    "nama": "Swire the Elegant Wit Skin 2",
+    "nama": "Swire Skin 2",
     "id": "026S2",
     "b": 6,
     "harga": 70.2,
@@ -784,7 +784,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1034_jesca2_1b.png"
   },
   {
-    "nama": "Jessica the Liberated Elite 2",
+    "nama": "Jessica the Liberated",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -792,7 +792,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1034_jesca2_2b.png"
   },
   {
-    "nama": "Jessica the Liberated 'Ride to Davistown'",
+    "nama": "Jessica 'Ride to Davistown'",
     "id": "027S1",
     "b": 6,
     "harga": 70.2,
@@ -808,7 +808,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1035_wisdel_1b.png"
   },
   {
-    "nama": "Wiš'adel Elite 2",
+    "nama": "Wiš'adel",
     "id": "02E2",
     "b": 6,
     "harga": 70.2,
@@ -840,7 +840,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1036_fang2_1b.png"
   },
   {
-    "nama": "Fang the Fire-Sharpened Elite 2",
+    "nama": "Fang the Fire-Sharpened",
     "id": "02E2",
     "b": 5,
     "harga": 52,
@@ -848,7 +848,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1036_fang2_2b.png"
   },
   {
-    "nama": "Fang the Fire-Sharpened A Pure Pianissimo",
+    "nama": "Fang A Pure Pianissimo",
     "id": "029S1",
     "b": 5,
     "harga": 52,
@@ -864,7 +864,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1038_whitw2_1b.png"
   },
   {
-    "nama": "Lappland the Decadenza Elite 2",
+    "nama": "Lappland the Decadenza",
     "id": "03E2",
     "b": 6,
     "harga": 70.2,
@@ -872,7 +872,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1038_whitw2_2b.png"
   },
   {
-    "nama": "Lappland the Decadenza Unruly Humbleness",
+    "nama": "Lappland Unruly Humbleness",
     "id": "030S1",
     "b": 6,
     "harga": 70.2,
@@ -888,7 +888,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1039_thorn2_1b.png"
   },
   {
-    "nama": "Thorns the Lodestar Elite 2",
+    "nama": "Thorns the Lodestar",
     "id": "03E2",
     "b": 6,
     "harga": 70.2,
@@ -912,7 +912,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1040_blaze2_1b.png"
   },
   {
-    "nama": "Blaze the Igniting Spark Elite 2",
+    "nama": "Blaze the Igniting Spark",
     "id": "03E2",
     "b": 6,
     "harga": 70.2,
@@ -920,7 +920,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1040_blaze2_2b.png"
   },
   {
-    "nama": "Blaze the Igniting Spark Homecoming Night",
+    "nama": "Blaze Homecoming Night",
     "id": "032S1",
     "b": 6,
     "harga": 70.2,
@@ -928,7 +928,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1040_blaze2_winter%235b.png"
   },
   {
-    "nama": "Blaze the Igniting Spark Skin 2",
+    "nama": "Blaze Skin 2",
     "id": "032S2",
     "b": 6,
     "harga": 70.2,
@@ -944,7 +944,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1041_angel2_1b.png"
   },
   {
-    "nama": "Exusiai the New Covenant Elite 2",
+    "nama": "Exusiai the New Covenant",
     "id": "03E2",
     "b": 6,
     "harga": 70.2,
@@ -952,7 +952,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1041_angel2_2b.png"
   },
   {
-    "nama": "Exusiai the New Covenant The Legend Seeker",
+    "nama": "Exusiai The Legend Seeker",
     "id": "033S1",
     "b": 6,
     "harga": 70.2,
@@ -960,7 +960,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1041_angel2_iteration%236_spb.png"
   },
   {
-    "nama": "Exusiai the New Covenant The Legend Seeker",
+    "nama": "Exusiai The Legend Seeker",
     "id": "033S2",
     "b": 6,
     "harga": 70.2,
@@ -976,7 +976,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1042_phatm2_1b.png"
   },
   {
-    "nama": "Tragodia Elite 2",
+    "nama": "Tragodia",
     "id": "03E2",
     "b": 6,
     "harga": 70.2,
@@ -1000,7 +1000,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_106_franka_1b.png"
   },
   {
-    "nama": "Franka Elite 2",
+    "nama": "Franka",
     "id": "03E2",
     "b": 5,
     "harga": 52,
@@ -1024,7 +1024,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_107_liskam_1b.png"
   },
   {
-    "nama": "Liskarm Elite 2",
+    "nama": "Liskarm",
     "id": "03E2",
     "b": 5,
     "harga": 52,
@@ -1056,7 +1056,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_108_silent_1b.png"
   },
   {
-    "nama": "Silence Elite 2",
+    "nama": "Silence",
     "id": "03E2",
     "b": 5,
     "harga": 52,
@@ -1088,7 +1088,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_109_fmout_1b.png"
   },
   {
-    "nama": "Gitano Elite 2",
+    "nama": "Gitano",
     "id": "03E2",
     "b": 4,
     "harga": 20.2,
@@ -1112,7 +1112,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_110_deepcl_1b.png"
   },
   {
-    "nama": "Deepcolor Elite 2",
+    "nama": "Deepcolor",
     "id": "03E2",
     "b": 4,
     "harga": 20.2,
@@ -1136,7 +1136,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_112_siege_1b.png"
   },
   {
-    "nama": "Siege Elite 2",
+    "nama": "Siege",
     "id": "04E2",
     "b": 6,
     "harga": 70.2,
@@ -1168,7 +1168,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_113_cqbw_1b.png"
   },
   {
-    "nama": "W Elite 2",
+    "nama": "W",
     "id": "04E2",
     "b": 6,
     "harga": 70.2,
@@ -1192,7 +1192,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_115_headbr_1b.png"
   },
   {
-    "nama": "Zima Elite 2",
+    "nama": "Zima",
     "id": "04E2",
     "b": 5,
     "harga": 52,
@@ -1224,7 +1224,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_117_myrrh_1b.png"
   },
   {
-    "nama": "Myrrh Elite 2",
+    "nama": "Myrrh",
     "id": "04E2",
     "b": 4,
     "harga": 20.2,
@@ -1248,7 +1248,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_118_yuki_1b.png"
   },
   {
-    "nama": "Shirayuki Elite 2",
+    "nama": "Shirayuki",
     "id": "04E2",
     "b": 4,
     "harga": 20.2,
@@ -1368,7 +1368,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_126_shotst_1b.png"
   },
   {
-    "nama": "Meteor Elite 2",
+    "nama": "Meteor",
     "id": "05E2",
     "b": 4,
     "harga": 20.2,
@@ -1400,7 +1400,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_127_estell_1b.png"
   },
   {
-    "nama": "Estelle Elite 2",
+    "nama": "Estelle",
     "id": "05E2",
     "b": 4,
     "harga": 20.2,
@@ -1424,7 +1424,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_128_plosis_1b.png"
   },
   {
-    "nama": "Ptilopsis Elite 2",
+    "nama": "Ptilopsis",
     "id": "05E2",
     "b": 5,
     "harga": 52,
@@ -1456,7 +1456,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_129_bluep_1b.png"
   },
   {
-    "nama": "Blue Poison Elite 2",
+    "nama": "Blue Poison",
     "id": "05E2",
     "b": 5,
     "harga": 52,
@@ -1488,7 +1488,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_130_doberm_1b.png"
   },
   {
-    "nama": "Dobermann Elite 2",
+    "nama": "Dobermann",
     "id": "05E2",
     "b": 4,
     "harga": 20.2,
@@ -1512,7 +1512,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_131_flameb_1b.png"
   },
   {
-    "nama": "Flamebringer Elite 2",
+    "nama": "Flamebringer",
     "id": "05E2",
     "b": 5,
     "harga": 52,
@@ -1544,7 +1544,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_133_mm_1b.png"
   },
   {
-    "nama": "May Elite 2",
+    "nama": "May",
     "id": "05E2",
     "b": 4,
     "harga": 20.2,
@@ -1568,7 +1568,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_134_ifrit_1b.png"
   },
   {
-    "nama": "Ifrit Elite 2",
+    "nama": "Ifrit",
     "id": "05E2",
     "b": 6,
     "harga": 70.2,
@@ -1608,7 +1608,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_135_halo_1b.png"
   },
   {
-    "nama": "Astgenne Elite 2",
+    "nama": "Astgenne",
     "id": "05E2",
     "b": 5,
     "harga": 52,
@@ -1632,7 +1632,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_136_hsguma_1b.png"
   },
   {
-    "nama": "Hoshiguma Elite 2",
+    "nama": "Hoshiguma",
     "id": "05E2",
     "b": 6,
     "harga": 70.2,
@@ -1664,7 +1664,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_137_brownb_1b.png"
   },
   {
-    "nama": "Beehunter Elite 2",
+    "nama": "Beehunter",
     "id": "06E2",
     "b": 4,
     "harga": 20.2,
@@ -1688,7 +1688,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_140_whitew_1b.png"
   },
   {
-    "nama": "Lappland Elite 2",
+    "nama": "Lappland",
     "id": "06E2",
     "b": 5,
     "harga": 52,
@@ -1712,7 +1712,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_141_nights_1b.png"
   },
   {
-    "nama": "Haze Elite 2",
+    "nama": "Haze",
     "id": "06E2",
     "b": 4,
     "harga": 20.2,
@@ -1736,7 +1736,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_143_ghost_1b.png"
   },
   {
-    "nama": "Specter Elite 2",
+    "nama": "Specter",
     "id": "06E2",
     "b": 5,
     "harga": 52,
@@ -1760,7 +1760,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_144_red_1b.png"
   },
   {
-    "nama": "Projekt Red Elite 2",
+    "nama": "Projekt Red",
     "id": "06E2",
     "b": 5,
     "harga": 52,
@@ -1784,7 +1784,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_145_prove_1b.png"
   },
   {
-    "nama": "Provence Elite 2",
+    "nama": "Provence",
     "id": "06E2",
     "b": 5,
     "harga": 52,
@@ -1816,7 +1816,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_147_shining_1b.png"
   },
   {
-    "nama": "Shining Elite 2",
+    "nama": "Shining",
     "id": "06E2",
     "b": 6,
     "harga": 70.2,
@@ -1840,7 +1840,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_148_nearl_1b.png"
   },
   {
-    "nama": "Nearl Elite 2",
+    "nama": "Nearl",
     "id": "06E2",
     "b": 5,
     "harga": 52,
@@ -1864,7 +1864,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_149_scave_1b.png"
   },
   {
-    "nama": "Scavenger Elite 2",
+    "nama": "Scavenger",
     "id": "06E2",
     "b": 4,
     "harga": 20.2,
@@ -1888,7 +1888,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_150_snakek_1b.png"
   },
   {
-    "nama": "Cuora Elite 2",
+    "nama": "Cuora",
     "id": "06E2",
     "b": 4,
     "harga": 20.2,
@@ -1920,7 +1920,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_1502_crosly_1b.png"
   },
   {
-    "nama": "Crownslayer Elite 2",
+    "nama": "Crownslayer",
     "id": "07E2",
     "b": 6,
     "harga": 70.2,
@@ -1944,7 +1944,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_151_myrtle_1b.png"
   },
   {
-    "nama": "Myrtle Elite 2",
+    "nama": "Myrtle",
     "id": "07E2",
     "b": 4,
     "harga": 20.2,
@@ -1984,7 +1984,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_154_morgan_1b.png"
   },
   {
-    "nama": "Morgan Elite 2",
+    "nama": "Morgan",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2008,7 +2008,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_155_tiger_1b.png"
   },
   {
-    "nama": "Indra Elite 2",
+    "nama": "Indra",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2032,7 +2032,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_157_dagda_1b.png"
   },
   {
-    "nama": "Dagda Elite 2",
+    "nama": "Dagda",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2048,7 +2048,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_158_milu_1b.png"
   },
   {
-    "nama": "Firewatch Elite 2",
+    "nama": "Firewatch",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2080,7 +2080,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_159_peacok_1b.png"
   },
   {
-    "nama": "Conviction Elite 2",
+    "nama": "Conviction",
     "id": "07E2",
     "b": 4,
     "harga": 20.2,
@@ -2104,7 +2104,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_163_hpsts_1b.png"
   },
   {
-    "nama": "Vulcan Elite 2",
+    "nama": "Vulcan",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2128,7 +2128,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_164_nightm_1b.png"
   },
   {
-    "nama": "Nightmare Elite 2",
+    "nama": "Nightmare",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2160,7 +2160,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_166_skfire_1b.png"
   },
   {
-    "nama": "Skyfire Elite 2",
+    "nama": "Skyfire",
     "id": "07E2",
     "b": 5,
     "harga": 52,
@@ -2184,7 +2184,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_171_bldsk_1b.png"
   },
   {
-    "nama": "Warfarin Elite 2",
+    "nama": "Warfarin",
     "id": "08E2",
     "b": 5,
     "harga": 52,
@@ -2216,7 +2216,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_172_svrash_1b.png"
   },
   {
-    "nama": "SilverAsh Elite 2",
+    "nama": "SilverAsh",
     "id": "08E2",
     "b": 6,
     "harga": 70.2,
@@ -2256,7 +2256,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_173_slchan_1b.png"
   },
   {
-    "nama": "Cliffheart Elite 2",
+    "nama": "Cliffheart",
     "id": "08E2",
     "b": 5,
     "harga": 52,
@@ -2288,7 +2288,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_174_slbell_1b.png"
   },
   {
-    "nama": "Pramanix Elite 2",
+    "nama": "Pramanix",
     "id": "08E2",
     "b": 5,
     "harga": 52,
@@ -2312,7 +2312,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_179_cgbird_1b.png"
   },
   {
-    "nama": "Nightingale Elite 2",
+    "nama": "Nightingale",
     "id": "08E2",
     "b": 6,
     "harga": 70.2,
@@ -2344,7 +2344,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_180_amgoat_1b.png"
   },
   {
-    "nama": "Eyjafjalla Elite 2",
+    "nama": "Eyjafjalla",
     "id": "08E2",
     "b": 6,
     "harga": 70.2,
@@ -2376,7 +2376,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_181_flower_1b.png"
   },
   {
-    "nama": "Perfumer Elite 2",
+    "nama": "Perfumer",
     "id": "08E2",
     "b": 4,
     "harga": 20.2,
@@ -2408,7 +2408,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_183_skgoat_1b.png"
   },
   {
-    "nama": "Earthspirit Elite 2",
+    "nama": "Earthspirit",
     "id": "08E2",
     "b": 4,
     "harga": 20.2,
@@ -2432,7 +2432,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_185_frncat_1b.png"
   },
   {
-    "nama": "Mousse Elite 2",
+    "nama": "Mousse",
     "id": "08E2",
     "b": 4,
     "harga": 20.2,
@@ -2464,7 +2464,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_187_ccheal_1b.png"
   },
   {
-    "nama": "Gavial Elite 2",
+    "nama": "Gavial",
     "id": "08E2",
     "b": 4,
     "harga": 20.2,
@@ -2488,7 +2488,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_188_helage_1b.png"
   },
   {
-    "nama": "Hellagur Elite 2",
+    "nama": "Hellagur",
     "id": "09E2",
     "b": 6,
     "harga": 70.2,
@@ -2520,7 +2520,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_190_clour_1b.png"
   },
   {
-    "nama": "Vermeil Elite 2",
+    "nama": "Vermeil",
     "id": "09E2",
     "b": 4,
     "harga": 20.2,
@@ -2560,7 +2560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_193_frostl_1b.png"
   },
   {
-    "nama": "Frostleaf Elite 2",
+    "nama": "Frostleaf",
     "id": "09E2",
     "b": 4,
     "harga": 20.2,
@@ -2584,7 +2584,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_194_leto_1b.png"
   },
   {
-    "nama": "Leto Elite 2",
+    "nama": "Leto",
     "id": "09E2",
     "b": 5,
     "harga": 52,
@@ -2608,7 +2608,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_195_glassb_1b.png"
   },
   {
-    "nama": "Istina Elite 2",
+    "nama": "Istina",
     "id": "09E2",
     "b": 5,
     "harga": 52,
@@ -2632,7 +2632,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_196_sunbr_1b.png"
   },
   {
-    "nama": "Gummy Elite 2",
+    "nama": "Gummy",
     "id": "09E2",
     "b": 4,
     "harga": 20.2,
@@ -2656,7 +2656,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_197_poca_1b.png"
   },
   {
-    "nama": "Rosa Elite 2",
+    "nama": "Rosa",
     "id": "09E2",
     "b": 6,
     "harga": 70.2,
@@ -2688,7 +2688,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_198_blackd_1b.png"
   },
   {
-    "nama": "Courier Elite 2",
+    "nama": "Courier",
     "id": "09E2",
     "b": 4,
     "harga": 20.2,
@@ -2720,7 +2720,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_199_yak_1b.png"
   },
   {
-    "nama": "Matterhorn Elite 2",
+    "nama": "Matterhorn",
     "id": "09E2",
     "b": 4,
     "harga": 20.2,
@@ -2744,7 +2744,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_201_moeshd_1b.png"
   },
   {
-    "nama": "Croissant Elite 2",
+    "nama": "Croissant",
     "id": "10E2",
     "b": 5,
     "harga": 52,
@@ -2776,7 +2776,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2012_typhon_1b.png"
   },
   {
-    "nama": "Typhon Elite 2",
+    "nama": "Typhon",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -2808,7 +2808,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2013_cerber_1b.png"
   },
   {
-    "nama": "Ceobe Elite 2",
+    "nama": "Ceobe",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -2840,7 +2840,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2014_nian_1b.png"
   },
   {
-    "nama": "Nian Elite 2",
+    "nama": "Nian",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -2872,7 +2872,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2015_dusk_1b.png"
   },
   {
-    "nama": "Dusk Elite 2",
+    "nama": "Dusk",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -2904,7 +2904,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_202_demkni_1b.png"
   },
   {
-    "nama": "Saria Elite 2",
+    "nama": "Saria",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -2944,7 +2944,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2023_ling_1b.png"
   },
   {
-    "nama": "Ling Elite 2",
+    "nama": "Ling",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -2984,7 +2984,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2024_chyue_1b.png"
   },
   {
-    "nama": "Chongyue Elite 2",
+    "nama": "Chongyue",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -3016,7 +3016,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2025_shu_1b.png"
   },
   {
-    "nama": "Shu Elite 2",
+    "nama": "Shu",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -3048,7 +3048,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_2026_yu_1b.png"
   },
   {
-    "nama": "Yu Elite 2",
+    "nama": "Yu",
     "id": "10E2",
     "b": 6,
     "harga": 70.2,
@@ -3072,7 +3072,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_204_platnm_1b.png"
   },
   {
-    "nama": "Platinum Elite 2",
+    "nama": "Platinum",
     "id": "11E2",
     "b": 5,
     "harga": 52,
@@ -3096,7 +3096,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_206_gnosis_1b.png"
   },
   {
-    "nama": "Gnosis Elite 2",
+    "nama": "Gnosis",
     "id": "11E2",
     "b": 6,
     "harga": 70.2,
@@ -3216,7 +3216,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_213_mostma_1b.png"
   },
   {
-    "nama": "Mostima Elite 2",
+    "nama": "Mostima",
     "id": "11E2",
     "b": 6,
     "harga": 70.2,
@@ -3248,7 +3248,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_214_kafka_1b.png"
   },
   {
-    "nama": "Kafka Elite 2",
+    "nama": "Kafka",
     "id": "11E2",
     "b": 5,
     "harga": 52,
@@ -3272,7 +3272,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_215_mantic_1b.png"
   },
   {
-    "nama": "Manticore Elite 2",
+    "nama": "Manticore",
     "id": "11E2",
     "b": 5,
     "harga": 52,
@@ -3304,7 +3304,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_218_cuttle_1b.png"
   },
   {
-    "nama": "Andreana Elite 2",
+    "nama": "Andreana",
     "id": "12E2",
     "b": 5,
     "harga": 52,
@@ -3328,7 +3328,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_219_meteo_1b.png"
   },
   {
-    "nama": "Meteorite Elite 2",
+    "nama": "Meteorite",
     "id": "12E2",
     "b": 5,
     "harga": 52,
@@ -3360,7 +3360,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_220_grani_1b.png"
   },
   {
-    "nama": "Grani Elite 2",
+    "nama": "Grani",
     "id": "12E2",
     "b": 5,
     "harga": 52,
@@ -3384,7 +3384,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_222_bpipe_1b.png"
   },
   {
-    "nama": "Bagpipe Elite 2",
+    "nama": "Bagpipe",
     "id": "12E2",
     "b": 6,
     "harga": 70.2,
@@ -3424,7 +3424,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_225_haak_1b.png"
   },
   {
-    "nama": "Aak Elite 2",
+    "nama": "Aak",
     "id": "12E2",
     "b": 6,
     "harga": 70.2,
@@ -3456,7 +3456,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_226_hmau_1b.png"
   },
   {
-    "nama": "Hung Elite 2",
+    "nama": "Hung",
     "id": "12E2",
     "b": 5,
     "harga": 52,
@@ -3480,7 +3480,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_230_savage_1b.png"
   },
   {
-    "nama": "Savage Elite 2",
+    "nama": "Savage",
     "id": "12E2",
     "b": 5,
     "harga": 52,
@@ -3520,7 +3520,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_235_jesica_1b.png"
   },
   {
-    "nama": "Jessica Elite 2",
+    "nama": "Jessica",
     "id": "12E2",
     "b": 4,
     "harga": 20.2,
@@ -3560,7 +3560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_236_rope_1b.png"
   },
   {
-    "nama": "Rope Elite 2",
+    "nama": "Rope",
     "id": "12E2",
     "b": 4,
     "harga": 20.2,
@@ -3592,7 +3592,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_237_gravel_1b.png"
   },
   {
-    "nama": "Gravel Elite 2",
+    "nama": "Gravel",
     "id": "12E2",
     "b": 4,
     "harga": 20.2,
@@ -3632,7 +3632,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_241_panda_1b.png"
   },
   {
-    "nama": "FEater Elite 2",
+    "nama": "FEater",
     "id": "13E2",
     "b": 5,
     "harga": 52,
@@ -3664,7 +3664,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_242_otter_1b.png"
   },
   {
-    "nama": "Mayer Elite 2",
+    "nama": "Mayer",
     "id": "13E2",
     "b": 5,
     "harga": 52,
@@ -3688,7 +3688,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_243_waaifu_1b.png"
   },
   {
-    "nama": "Waai Fu Elite 2",
+    "nama": "Waai Fu",
     "id": "13E2",
     "b": 5,
     "harga": 52,
@@ -3712,7 +3712,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_245_cello_1b.png"
   },
   {
-    "nama": "Virtuosa Elite 2",
+    "nama": "Virtuosa",
     "id": "13E2",
     "b": 6,
     "harga": 70.2,
@@ -3736,7 +3736,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_248_mgllan_1b.png"
   },
   {
-    "nama": "Magallan Elite 2",
+    "nama": "Magallan",
     "id": "13E2",
     "b": 6,
     "harga": 70.2,
@@ -3768,7 +3768,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_249_mlyss_1b.png"
   },
   {
-    "nama": "Muelsyse Elite 2",
+    "nama": "Muelsyse",
     "id": "13E2",
     "b": 6,
     "harga": 70.2,
@@ -3800,7 +3800,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_250_phatom_1b.png"
   },
   {
-    "nama": "Phantom Elite 2",
+    "nama": "Phantom",
     "id": "13E2",
     "b": 6,
     "harga": 70.2,
@@ -3832,7 +3832,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_252_bibeak_1b.png"
   },
   {
-    "nama": "Bibeak Elite 2",
+    "nama": "Bibeak",
     "id": "13E2",
     "b": 5,
     "harga": 52,
@@ -3856,7 +3856,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_253_greyy_1b.png"
   },
   {
-    "nama": "Greyy Elite 2",
+    "nama": "Greyy",
     "id": "13E2",
     "b": 4,
     "harga": 20.2,
@@ -3888,7 +3888,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_254_vodfox_1b.png"
   },
   {
-    "nama": "Shamare Elite 2",
+    "nama": "Shamare",
     "id": "14E2",
     "b": 5,
     "harga": 52,
@@ -3920,7 +3920,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_258_podego_1b.png"
   },
   {
-    "nama": "Podenco Elite 2",
+    "nama": "Podenco",
     "id": "14E2",
     "b": 4,
     "harga": 20.2,
@@ -3944,7 +3944,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_260_durnar_1b.png"
   },
   {
-    "nama": "Dur-nar Elite 2",
+    "nama": "Dur-nar",
     "id": "14E2",
     "b": 4,
     "harga": 20.2,
@@ -3968,7 +3968,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_261_sddrag_1b.png"
   },
   {
-    "nama": "Reed Elite 2",
+    "nama": "Reed",
     "id": "14E2",
     "b": 5,
     "harga": 52,
@@ -3992,7 +3992,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_263_skadi_1b.png"
   },
   {
-    "nama": "Skadi Elite 2",
+    "nama": "Skadi",
     "id": "14E2",
     "b": 6,
     "harga": 70.2,
@@ -4024,7 +4024,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_264_f12yin_1b.png"
   },
   {
-    "nama": "Mountain Elite 2",
+    "nama": "Mountain",
     "id": "14E2",
     "b": 6,
     "harga": 70.2,
@@ -4064,7 +4064,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_265_sophia_1b.png"
   },
   {
-    "nama": "Whislash Elite 2",
+    "nama": "Whislash",
     "id": "14E2",
     "b": 5,
     "harga": 52,
@@ -4088,7 +4088,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_271_spikes_1b.png"
   },
   {
-    "nama": "Arene Elite 2",
+    "nama": "Arene",
     "id": "14E2",
     "b": 4,
     "harga": 20.2,
@@ -4120,7 +4120,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_272_strong_1b.png"
   },
   {
-    "nama": "Jaye Elite 2",
+    "nama": "Jaye",
     "id": "14E2",
     "b": 4,
     "harga": 20.2,
@@ -4144,7 +4144,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_274_astesi_1b.png"
   },
   {
-    "nama": "Astesia Elite 2",
+    "nama": "Astesia",
     "id": "14E2",
     "b": 5,
     "harga": 52,
@@ -4184,7 +4184,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_275_breeze_1b.png"
   },
   {
-    "nama": "Breeze Elite 2",
+    "nama": "Breeze",
     "id": "15E2",
     "b": 5,
     "harga": 52,
@@ -4208,7 +4208,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_277_sqrrel_1b.png"
   },
   {
-    "nama": "Shaw Elite 2",
+    "nama": "Shaw",
     "id": "15E2",
     "b": 4,
     "harga": 20.2,
@@ -4248,7 +4248,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_279_excu_1b.png"
   },
   {
-    "nama": "Executor Elite 2",
+    "nama": "Executor",
     "id": "15E2",
     "b": 5,
     "harga": 52,
@@ -4384,7 +4384,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_289_gyuki_1b.png"
   },
   {
-    "nama": "Matoimaru Elite 2",
+    "nama": "Matoimaru",
     "id": "16E2",
     "b": 4,
     "harga": 20.2,
@@ -4408,7 +4408,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_290_vigna_1b.png"
   },
   {
-    "nama": "Vigna Elite 2",
+    "nama": "Vigna",
     "id": "16E2",
     "b": 4,
     "harga": 20.2,
@@ -4440,7 +4440,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_291_aglina_1b.png"
   },
   {
-    "nama": "Angelina Elite 2",
+    "nama": "Angelina",
     "id": "16E2",
     "b": 6,
     "harga": 70.2,
@@ -4472,7 +4472,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_293_thorns_1b.png"
   },
   {
-    "nama": "Thorns Elite 2",
+    "nama": "Thorns",
     "id": "16E2",
     "b": 6,
     "harga": 70.2,
@@ -4504,7 +4504,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_294_ayer_1b.png"
   },
   {
-    "nama": "Ayerscarpe Elite 2",
+    "nama": "Ayerscarpe",
     "id": "16E2",
     "b": 5,
     "harga": 52,
@@ -4528,7 +4528,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_297_hamoni_1b.png"
   },
   {
-    "nama": "Harmonie Elite 2",
+    "nama": "Harmonie",
     "id": "16E2",
     "b": 5,
     "harga": 52,
@@ -4560,7 +4560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_298_susuro_1b.png"
   },
   {
-    "nama": "Sussurro Elite 2",
+    "nama": "Sussurro",
     "id": "16E2",
     "b": 4,
     "harga": 20.2,
@@ -4592,7 +4592,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_300_phenxi_1b.png"
   },
   {
-    "nama": "Fiammetta Elite 2",
+    "nama": "Fiammetta",
     "id": "16E2",
     "b": 6,
     "harga": 70.2,
@@ -4624,7 +4624,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_301_cutter_1b.png"
   },
   {
-    "nama": "Cutter Elite 2",
+    "nama": "Cutter",
     "id": "16E2",
     "b": 4,
     "harga": 20.2,
@@ -4648,7 +4648,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_302_glaze_1b.png"
   },
   {
-    "nama": "Ambriel Elite 2",
+    "nama": "Ambriel",
     "id": "16E2",
     "b": 4,
     "harga": 20.2,
@@ -4672,7 +4672,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_304_zebra_1b.png"
   },
   {
-    "nama": "Heavyrain Elite 2",
+    "nama": "Heavyrain",
     "id": "17E2",
     "b": 5,
     "harga": 52,
@@ -4696,7 +4696,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_306_leizi_1b.png"
   },
   {
-    "nama": "Leizi Elite 2",
+    "nama": "Leizi",
     "id": "17E2",
     "b": 5,
     "harga": 52,
@@ -4720,7 +4720,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_308_swire_1b.png"
   },
   {
-    "nama": "Swire Elite 2",
+    "nama": "Swire",
     "id": "17E2",
     "b": 5,
     "harga": 52,
@@ -4744,7 +4744,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_311_mudrok_1b.png"
   },
   {
-    "nama": "Mudrock Elite 2",
+    "nama": "Mudrock",
     "id": "17E2",
     "b": 6,
     "harga": 70.2,
@@ -4784,7 +4784,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_322_lmlee_1b.png"
   },
   {
-    "nama": "Lee Elite 2",
+    "nama": "Lee",
     "id": "17E2",
     "b": 6,
     "harga": 70.2,
@@ -4808,7 +4808,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_322_lmlee_witch%233b.png"
   },
   {
-    "nama": "Lee Remedy In A Cup Of Leung Cha",
+    "nama": "Lee Remedy In A Cup Of",
     "id": "174S3",
     "b": 6,
     "harga": 70.2,
@@ -4824,7 +4824,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_325_bison_1b.png"
   },
   {
-    "nama": "Bison Elite 2",
+    "nama": "Bison",
     "id": "17E2",
     "b": 5,
     "harga": 52,
@@ -4848,7 +4848,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_326_glacus_1b.png"
   },
   {
-    "nama": "Glaucus Elite 2",
+    "nama": "Glaucus",
     "id": "17E2",
     "b": 5,
     "harga": 52,
@@ -4872,7 +4872,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_328_cammou_1b.png"
   },
   {
-    "nama": "Click Elite 2",
+    "nama": "Click",
     "id": "17E2",
     "b": 4,
     "harga": 20.2,
@@ -4904,7 +4904,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_332_archet_1b.png"
   },
   {
-    "nama": "Archetto Elite 2",
+    "nama": "Archetto",
     "id": "17E2",
     "b": 6,
     "harga": 70.2,
@@ -4936,7 +4936,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_333_sidero_1b.png"
   },
   {
-    "nama": "Sideroca Elite 2",
+    "nama": "Sideroca",
     "id": "17E2",
     "b": 5,
     "harga": 52,
@@ -4960,7 +4960,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_336_folivo_1b.png"
   },
   {
-    "nama": "Scene Elite 2",
+    "nama": "Scene",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -4992,7 +4992,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_337_utage_1b.png"
   },
   {
-    "nama": "Utage Elite 2",
+    "nama": "Utage",
     "id": "18E2",
     "b": 4,
     "harga": 20.2,
@@ -5024,7 +5024,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_338_iris_1b.png"
   },
   {
-    "nama": "Iris Elite 2",
+    "nama": "Iris",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -5048,7 +5048,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_340_shwaz_1b.png"
   },
   {
-    "nama": "Schwarz Elite 2",
+    "nama": "Schwarz",
     "id": "18E2",
     "b": 6,
     "harga": 70.2,
@@ -5080,7 +5080,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_341_sntlla_1b.png"
   },
   {
-    "nama": "Santalla Elite 2",
+    "nama": "Santalla",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -5104,7 +5104,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_343_tknogi_1b.png"
   },
   {
-    "nama": "Tsukinogi Elite 2",
+    "nama": "Tsukinogi",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -5136,7 +5136,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_344_beewax_1b.png"
   },
   {
-    "nama": "Beeswax Elite 2",
+    "nama": "Beeswax",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -5168,7 +5168,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_345_folnic_1b.png"
   },
   {
-    "nama": "Folinic Elite 2",
+    "nama": "Folinic",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -5192,7 +5192,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_346_aosta_1b.png"
   },
   {
-    "nama": "Aosta Elite 2",
+    "nama": "Aosta",
     "id": "18E2",
     "b": 5,
     "harga": 52,
@@ -5216,7 +5216,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_347_jaksel_1b.png"
   },
   {
-    "nama": "Jackie Elite 2",
+    "nama": "Jackie",
     "id": "18E2",
     "b": 4,
     "harga": 20.2,
@@ -5240,7 +5240,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_348_ceylon_1b.png"
   },
   {
-    "nama": "Ceylon Elite 2",
+    "nama": "Ceylon",
     "id": "19E2",
     "b": 5,
     "harga": 52,
@@ -5264,7 +5264,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_349_chiave_1b.png"
   },
   {
-    "nama": "Chiave Elite 2",
+    "nama": "Chiave",
     "id": "19E2",
     "b": 5,
     "harga": 52,
@@ -5288,7 +5288,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_350_surtr_1b.png"
   },
   {
-    "nama": "Surtr Elite 2",
+    "nama": "Surtr",
     "id": "19E2",
     "b": 6,
     "harga": 70.2,
@@ -5328,7 +5328,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_355_ethan_1b.png"
   },
   {
-    "nama": "Ethan Elite 2",
+    "nama": "Ethan",
     "id": "19E2",
     "b": 4,
     "harga": 20.2,
@@ -5352,7 +5352,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_356_broca_1b.png"
   },
   {
-    "nama": "Broca Elite 2",
+    "nama": "Broca",
     "id": "19E2",
     "b": 5,
     "harga": 52,
@@ -5376,7 +5376,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_358_lisa_1b.png"
   },
   {
-    "nama": "Suzuran Elite 2",
+    "nama": "Suzuran",
     "id": "19E2",
     "b": 6,
     "harga": 70.2,
@@ -5416,7 +5416,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_362_saga_1b.png"
   },
   {
-    "nama": "Saga Elite 2",
+    "nama": "Saga",
     "id": "19E2",
     "b": 6,
     "harga": 70.2,
@@ -5440,7 +5440,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_363_toddi_1b.png"
   },
   {
-    "nama": "Toddifons Elite 2",
+    "nama": "Toddifons",
     "id": "19E2",
     "b": 5,
     "harga": 52,
@@ -5456,7 +5456,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_365_aprl_1b.png"
   },
   {
-    "nama": "April Elite 2",
+    "nama": "April",
     "id": "19E2",
     "b": 5,
     "harga": 52,
@@ -5480,7 +5480,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_366_acdrop_1b.png"
   },
   {
-    "nama": "Aciddrop Elite 2",
+    "nama": "Aciddrop",
     "id": "19E2",
     "b": 4,
     "harga": 20.2,
@@ -5512,7 +5512,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_367_swllow_1b.png"
   },
   {
-    "nama": "GreyThroat Elite 2",
+    "nama": "GreyThroat",
     "id": "20E2",
     "b": 5,
     "harga": 52,
@@ -5536,7 +5536,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_369_bena_1b.png"
   },
   {
-    "nama": "Bena Elite 2",
+    "nama": "Bena",
     "id": "20E2",
     "b": 5,
     "harga": 52,
@@ -5560,7 +5560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_373_lionhd_1b.png"
   },
   {
-    "nama": "Leonhardt Elite 2",
+    "nama": "Leonhardt",
     "id": "20E2",
     "b": 5,
     "harga": 52,
@@ -5608,7 +5608,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_377_gdglow_1b.png"
   },
   {
-    "nama": "Goldenglow Elite 2",
+    "nama": "Goldenglow",
     "id": "20E2",
     "b": 6,
     "harga": 70.2,
@@ -5648,7 +5648,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_378_asbest_1b.png"
   },
   {
-    "nama": "Asbestos Elite 2",
+    "nama": "Asbestos",
     "id": "20E2",
     "b": 5,
     "harga": 52,
@@ -5672,7 +5672,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_379_sesa_1b.png"
   },
   {
-    "nama": "Sesa Elite 2",
+    "nama": "Sesa",
     "id": "20E2",
     "b": 5,
     "harga": 52,
@@ -5696,7 +5696,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_381_bubble_1b.png"
   },
   {
-    "nama": "Bubble Elite 2",
+    "nama": "Bubble",
     "id": "20E2",
     "b": 4,
     "harga": 20.2,
@@ -5720,7 +5720,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_383_snsant_1b.png"
   },
   {
-    "nama": "Snowsant Elite 2",
+    "nama": "Snowsant",
     "id": "20E2",
     "b": 5,
     "harga": 52,
@@ -5744,7 +5744,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_385_finlpp_1b.png"
   },
   {
-    "nama": "Purestream Elite 2",
+    "nama": "Purestream",
     "id": "20E2",
     "b": 4,
     "harga": 20.2,
@@ -5768,7 +5768,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_388_mint_1b.png"
   },
   {
-    "nama": "Mint Elite 2",
+    "nama": "Mint",
     "id": "21E2",
     "b": 5,
     "harga": 52,
@@ -5800,7 +5800,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_391_rosmon_1b.png"
   },
   {
-    "nama": "Rosmontis Elite 2",
+    "nama": "Rosmontis",
     "id": "21E2",
     "b": 6,
     "harga": 70.2,
@@ -5832,7 +5832,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_400_weedy_1b.png"
   },
   {
-    "nama": "Weedy Elite 2",
+    "nama": "Weedy",
     "id": "21E2",
     "b": 6,
     "harga": 70.2,
@@ -5880,7 +5880,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4004_pudd_1b.png"
   },
   {
-    "nama": "Pudding Elite 2",
+    "nama": "Pudding",
     "id": "21E2",
     "b": 4,
     "harga": 20.2,
@@ -5904,7 +5904,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4006_melnte_1b.png"
   },
   {
-    "nama": "Melanite Elite 2",
+    "nama": "Melanite",
     "id": "21E2",
     "b": 5,
     "harga": 52,
@@ -5928,7 +5928,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4009_irene_1b.png"
   },
   {
-    "nama": "Irene Elite 2",
+    "nama": "Irene",
     "id": "21E2",
     "b": 6,
     "harga": 70.2,
@@ -5960,7 +5960,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_401_elysm_1b.png"
   },
   {
-    "nama": "Elysium Elite 2",
+    "nama": "Elysium",
     "id": "21E2",
     "b": 5,
     "harga": 52,
@@ -5992,7 +5992,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4010_etlchi_1b.png"
   },
   {
-    "nama": "Entelechia Elite 2",
+    "nama": "Entelechia",
     "id": "21E2",
     "b": 6,
     "harga": 70.2,
@@ -6016,7 +6016,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4011_lessng_1b.png"
   },
   {
-    "nama": "Lessing Elite 2",
+    "nama": "Lessing",
     "id": "21E2",
     "b": 6,
     "harga": 70.2,
@@ -6040,7 +6040,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4013_kjera_1b.png"
   },
   {
-    "nama": "Kjera Elite 2",
+    "nama": "Kjera",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6064,7 +6064,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4014_lunacu_1b.png"
   },
   {
-    "nama": "Lunacub Elite 2",
+    "nama": "Lunacub",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6072,7 +6072,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4014_lunacu_2b.png"
   },
   {
-    "nama": "Lunacub Clouds Float Like Ideas of Art",
+    "nama": "Lunacub Clouds Float Like Ideas of",
     "id": "221S1",
     "b": 5,
     "harga": 52,
@@ -6088,7 +6088,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4015_spuria_1b.png"
   },
   {
-    "nama": "Spuria Elite 2",
+    "nama": "Spuria",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6112,7 +6112,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4016_kazema_1b.png"
   },
   {
-    "nama": "Kazemaru Elite 2",
+    "nama": "Kazemaru",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6136,7 +6136,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4017_puzzle_1b.png"
   },
   {
-    "nama": "Puzzle Elite 2",
+    "nama": "Puzzle",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6168,7 +6168,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4019_ncdeer_1b.png"
   },
   {
-    "nama": "Nine-Colored Deer Elite 2",
+    "nama": "Nine-Colored Deer",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6176,7 +6176,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4019_ncdeer_2b.png"
   },
   {
-    "nama": "Nine-Colored Deer A Silvern Caress On the Flow of Time",
+    "nama": "Nine-Colored Deer A Silvern Caress On the",
     "id": "225S1",
     "b": 5,
     "harga": 52,
@@ -6192,7 +6192,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_402_tuye_1b.png"
   },
   {
-    "nama": "Tuye Elite 2",
+    "nama": "Tuye",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6216,7 +6216,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4023_rfalcn_1b.png"
   },
   {
-    "nama": "Kestrel Elite 2",
+    "nama": "Kestrel",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6240,7 +6240,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4025_aprot2_1b.png"
   },
   {
-    "nama": "Shalem Elite 2",
+    "nama": "Shalem",
     "id": "22E2",
     "b": 5,
     "harga": 52,
@@ -6264,7 +6264,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4026_vulpis_1b.png"
   },
   {
-    "nama": "Vulpisfoglia Elite 2",
+    "nama": "Vulpisfoglia",
     "id": "22E2",
     "b": 6,
     "harga": 70.2,
@@ -6288,7 +6288,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4027_heyak_1b.png"
   },
   {
-    "nama": "Ho'olheyak Elite 2",
+    "nama": "Ho'olheyak",
     "id": "23E2",
     "b": 6,
     "harga": 70.2,
@@ -6304,7 +6304,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4027_heyak_epoque%2350b.png"
   },
   {
-    "nama": "Ho'olheyak Carriage of the Winds of Time",
+    "nama": "Ho'olheyak Carriage of the Winds of",
     "id": "230S2",
     "b": 6,
     "harga": 70.2,
@@ -6320,7 +6320,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4032_provs_1b.png"
   },
   {
-    "nama": "Proviso Elite 2",
+    "nama": "Proviso",
     "id": "23E2",
     "b": 5,
     "harga": 52,
@@ -6352,7 +6352,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4036_forcer_1b.png"
   },
   {
-    "nama": "Enforcer Elite 2",
+    "nama": "Enforcer",
     "id": "23E2",
     "b": 5,
     "harga": 52,
@@ -6376,7 +6376,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4039_horn_1b.png"
   },
   {
-    "nama": "Horn Elite 2",
+    "nama": "Horn",
     "id": "23E2",
     "b": 6,
     "harga": 70.2,
@@ -6408,7 +6408,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4040_rockr_1b.png"
   },
   {
-    "nama": "Rockrock Elite 2",
+    "nama": "Rockrock",
     "id": "23E2",
     "b": 5,
     "harga": 52,
@@ -6432,7 +6432,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4041_chnut_1b.png"
   },
   {
-    "nama": "Chestnut Elite 2",
+    "nama": "Chestnut",
     "id": "23E2",
     "b": 4,
     "harga": 20.2,
@@ -6456,7 +6456,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4042_lumen_1b.png"
   },
   {
-    "nama": "Lumen Elite 2",
+    "nama": "Lumen",
     "id": "23E2",
     "b": 6,
     "harga": 70.2,
@@ -6488,7 +6488,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4043_erato_1b.png"
   },
   {
-    "nama": "Erato Elite 2",
+    "nama": "Erato",
     "id": "23E2",
     "b": 5,
     "harga": 52,
@@ -6512,7 +6512,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4045_heidi_1b.png"
   },
   {
-    "nama": "Heidi Elite 2",
+    "nama": "Heidi",
     "id": "23E2",
     "b": 5,
     "harga": 52,
@@ -6536,7 +6536,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4046_ebnhlz_1b.png"
   },
   {
-    "nama": "Ebenholz Elite 2",
+    "nama": "Ebenholz",
     "id": "23E2",
     "b": 6,
     "harga": 70.2,
@@ -6560,7 +6560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4047_pianst_1b.png"
   },
   {
-    "nama": "Czerny Elite 2",
+    "nama": "Czerny",
     "id": "24E2",
     "b": 5,
     "harga": 52,
@@ -6584,7 +6584,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4048_doroth_1b.png"
   },
   {
-    "nama": "Dorothy Elite 2",
+    "nama": "Dorothy",
     "id": "24E2",
     "b": 6,
     "harga": 70.2,
@@ -6608,7 +6608,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_405_absin_1b.png"
   },
   {
-    "nama": "Absinthe Elite 2",
+    "nama": "Absinthe",
     "id": "24E2",
     "b": 5,
     "harga": 52,
@@ -6632,7 +6632,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4052_surfer_1b.png"
   },
   {
-    "nama": "Surfer Elite 2",
+    "nama": "Surfer",
     "id": "24E2",
     "b": 5,
     "harga": 52,
@@ -6656,7 +6656,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4054_malist_1b.png"
   },
   {
-    "nama": "Minimalist Elite 2",
+    "nama": "Minimalist",
     "id": "24E2",
     "b": 5,
     "harga": 52,
@@ -6680,7 +6680,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4055_bgsnow_1b.png"
   },
   {
-    "nama": "Pozëmka Elite 2",
+    "nama": "Pozëmka",
     "id": "24E2",
     "b": 6,
     "harga": 70.2,
@@ -6712,7 +6712,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4058_pepe_1b.png"
   },
   {
-    "nama": "Pepe Elite 2",
+    "nama": "Pepe",
     "id": "24E2",
     "b": 6,
     "harga": 70.2,
@@ -6736,7 +6736,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4062_totter_1b.png"
   },
   {
-    "nama": "Totter Elite 2",
+    "nama": "Totter",
     "id": "24E2",
     "b": 4,
     "harga": 20.2,
@@ -6760,7 +6760,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4063_quartz_1b.png"
   },
   {
-    "nama": "Quartz Elite 2",
+    "nama": "Quartz",
     "id": "24E2",
     "b": 4,
     "harga": 20.2,
@@ -6784,7 +6784,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4064_mlynar_1b.png"
   },
   {
-    "nama": "Młynar Elite 2",
+    "nama": "Młynar",
     "id": "24E2",
     "b": 6,
     "harga": 70.2,
@@ -6816,7 +6816,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4065_judge_1b.png"
   },
   {
-    "nama": "Penance Elite 2",
+    "nama": "Penance",
     "id": "25E2",
     "b": 6,
     "harga": 70.2,
@@ -6848,7 +6848,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4066_highmo_1b.png"
   },
   {
-    "nama": "Highmore Elite 2",
+    "nama": "Highmore",
     "id": "25E2",
     "b": 5,
     "harga": 52,
@@ -6880,7 +6880,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4067_lolxh_1b.png"
   },
   {
-    "nama": "Luo Xiaohei Elite 2",
+    "nama": "Luo Xiaohei",
     "id": "25E2",
     "b": 4,
     "harga": 20.2,
@@ -6896,7 +6896,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4071_peper_1b.png"
   },
   {
-    "nama": "Paprika Elite 2",
+    "nama": "Paprika",
     "id": "25E2",
     "b": 5,
     "harga": 52,
@@ -6920,7 +6920,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4072_ironmn_1b.png"
   },
   {
-    "nama": "Stainless Elite 2",
+    "nama": "Stainless",
     "id": "25E2",
     "b": 6,
     "harga": 70.2,
@@ -6952,7 +6952,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4077_palico_1b.png"
   },
   {
-    "nama": "Terra Research Commission Fly Into the Street",
+    "nama": "Terra Research Fly Into the Street",
     "id": "255S1",
     "b": 1,
     "harga": 9.2,
@@ -6968,7 +6968,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4078_bdhkgt_1b.png"
   },
   {
-    "nama": "Jieyun Elite 2",
+    "nama": "Jieyun",
     "id": "25E2",
     "b": 5,
     "harga": 52,
@@ -6992,7 +6992,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4079_haini_1b.png"
   },
   {
-    "nama": "Lucilla Elite 2",
+    "nama": "Lucilla",
     "id": "25E2",
     "b": 5,
     "harga": 52,
@@ -7016,7 +7016,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4080_lin_1b.png"
   },
   {
-    "nama": "Lin Elite 2",
+    "nama": "Lin",
     "id": "25E2",
     "b": 6,
     "harga": 70.2,
@@ -7056,7 +7056,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4081_warmy_1b.png"
   },
   {
-    "nama": "Warmy Elite 2",
+    "nama": "Warmy",
     "id": "25E2",
     "b": 5,
     "harga": 52,
@@ -7080,7 +7080,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4082_qiubai_1b.png"
   },
   {
-    "nama": "Qiubai Elite 2",
+    "nama": "Qiubai",
     "id": "26E2",
     "b": 6,
     "harga": 70.2,
@@ -7096,7 +7096,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4082_qiubai_epoque%2331b.png"
   },
   {
-    "nama": "Qiubai Wine flushed is Woods of Rime",
+    "nama": "Qiubai Wine flushed is Woods of",
     "id": "260S2",
     "b": 6,
     "harga": 70.2,
@@ -7112,7 +7112,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4083_chimes_1b.png"
   },
   {
-    "nama": "Wind Chimes Elite 2",
+    "nama": "Wind Chimes",
     "id": "26E2",
     "b": 5,
     "harga": 52,
@@ -7136,7 +7136,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4087_ines_1b.png"
   },
   {
-    "nama": "Ines Elite 2",
+    "nama": "Ines",
     "id": "26E2",
     "b": 6,
     "harga": 70.2,
@@ -7168,7 +7168,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4088_hodrer_1b.png"
   },
   {
-    "nama": "Hoederer Elite 2",
+    "nama": "Hoederer",
     "id": "26E2",
     "b": 6,
     "harga": 70.2,
@@ -7216,7 +7216,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4098_vvana_1b.png"
   },
   {
-    "nama": "Viviana Elite 2",
+    "nama": "Viviana",
     "id": "26E2",
     "b": 6,
     "harga": 70.2,
@@ -7248,7 +7248,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4100_caper_1b.png"
   },
   {
-    "nama": "Caper Elite 2",
+    "nama": "Caper",
     "id": "26E2",
     "b": 4,
     "harga": 20.2,
@@ -7272,7 +7272,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4102_threye_1b.png"
   },
   {
-    "nama": "Valarqvin Elite 2",
+    "nama": "Valarqvin",
     "id": "26E2",
     "b": 5,
     "harga": 52,
@@ -7296,7 +7296,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4104_coldst_1b.png"
   },
   {
-    "nama": "Coldshot Elite 2",
+    "nama": "Coldshot",
     "id": "26E2",
     "b": 5,
     "harga": 52,
@@ -7320,7 +7320,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4105_almond_1b.png"
   },
   {
-    "nama": "Almond Elite 2",
+    "nama": "Almond",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7344,7 +7344,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4106_bryota_1b.png"
   },
   {
-    "nama": "Bryophyta Elite 2",
+    "nama": "Bryophyta",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7368,7 +7368,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4107_vrdant_1b.png"
   },
   {
-    "nama": "Verdant Elite 2",
+    "nama": "Verdant",
     "id": "27E2",
     "b": 4,
     "harga": 20.2,
@@ -7392,7 +7392,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4109_baslin_1b.png"
   },
   {
-    "nama": "Bassline Elite 2",
+    "nama": "Bassline",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7416,7 +7416,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_411_tomimi_1b.png"
   },
   {
-    "nama": "Tomimi Elite 2",
+    "nama": "Tomimi",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7440,7 +7440,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4110_delphn_1b.png"
   },
   {
-    "nama": "Delphine Elite 2",
+    "nama": "Delphine",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7456,7 +7456,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4114_harold_1b.png"
   },
   {
-    "nama": "Harold Elite 2",
+    "nama": "Harold",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7480,7 +7480,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4116_blkkgt_1b.png"
   },
   {
-    "nama": "Degenbrecher Elite 2",
+    "nama": "Degenbrecher",
     "id": "27E2",
     "b": 6,
     "harga": 70.2,
@@ -7488,7 +7488,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4116_blkkgt_2b.png"
   },
   {
-    "nama": "Degenbrecher The Shadow of the Dark Moon",
+    "nama": "Degenbrecher The Shadow of the Dark",
     "id": "277S1",
     "b": 6,
     "harga": 70.2,
@@ -7504,7 +7504,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4117_ray_1b.png"
   },
   {
-    "nama": "Ray Elite 2",
+    "nama": "Ray",
     "id": "27E2",
     "b": 6,
     "harga": 70.2,
@@ -7536,7 +7536,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4119_wanqin_1b.png"
   },
   {
-    "nama": "Wanqing Elite 2",
+    "nama": "Wanqing",
     "id": "27E2",
     "b": 5,
     "harga": 52,
@@ -7560,7 +7560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4121_zuole_1b.png"
   },
   {
-    "nama": "Zuo Le Elite 2",
+    "nama": "Zuo Le",
     "id": "28E2",
     "b": 6,
     "harga": 70.2,
@@ -7592,7 +7592,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4122_grabds_1b.png"
   },
   {
-    "nama": "Grain Buds Elite 2",
+    "nama": "Grain Buds",
     "id": "28E2",
     "b": 5,
     "harga": 52,
@@ -7616,7 +7616,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4123_ela_1b.png"
   },
   {
-    "nama": "Ela Elite 2",
+    "nama": "Ela",
     "id": "28E2",
     "b": 6,
     "harga": 70.2,
@@ -7640,7 +7640,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4124_iana_1b.png"
   },
   {
-    "nama": "Iana Elite 2",
+    "nama": "Iana",
     "id": "28E2",
     "b": 5,
     "harga": 52,
@@ -7664,7 +7664,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4125_rdoc_1b.png"
   },
   {
-    "nama": "Doc Elite 2",
+    "nama": "Doc",
     "id": "28E2",
     "b": 5,
     "harga": 52,
@@ -7688,7 +7688,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4126_fuze_1b.png"
   },
   {
-    "nama": "Fuze Elite 2",
+    "nama": "Fuze",
     "id": "28E2",
     "b": 5,
     "harga": 52,
@@ -7704,7 +7704,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4130_luton_1b.png"
   },
   {
-    "nama": "Lutonada Elite 2",
+    "nama": "Lutonada",
     "id": "28E2",
     "b": 4,
     "harga": 20.2,
@@ -7728,7 +7728,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4131_odda_1b.png"
   },
   {
-    "nama": "Odda Elite 2",
+    "nama": "Odda",
     "id": "28E2",
     "b": 5,
     "harga": 52,
@@ -7752,7 +7752,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4132_ascln_1b.png"
   },
   {
-    "nama": "Ascalon Elite 2",
+    "nama": "Ascalon",
     "id": "28E2",
     "b": 6,
     "harga": 70.2,
@@ -7784,7 +7784,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4133_logos_1b.png"
   },
   {
-    "nama": "Logos Elite 2",
+    "nama": "Logos",
     "id": "28E2",
     "b": 6,
     "harga": 70.2,
@@ -7816,7 +7816,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4134_cetsyr_1b.png"
   },
   {
-    "nama": "Civilight Eterna Elite 2",
+    "nama": "Civilight Eterna",
     "id": "29E2",
     "b": 6,
     "harga": 70.2,
@@ -7856,7 +7856,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4137_udflow_1b.png"
   },
   {
-    "nama": "Underflow Elite 2",
+    "nama": "Underflow",
     "id": "29E2",
     "b": 5,
     "harga": 52,
@@ -7880,7 +7880,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4138_narant_1b.png"
   },
   {
-    "nama": "Narantuya Elite 2",
+    "nama": "Narantuya",
     "id": "29E2",
     "b": 6,
     "harga": 70.2,
@@ -7912,7 +7912,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4139_papyrs_1b.png"
   },
   {
-    "nama": "Papyrus Elite 2",
+    "nama": "Papyrus",
     "id": "29E2",
     "b": 5,
     "harga": 52,
@@ -7936,7 +7936,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4140_lasher_1b.png"
   },
   {
-    "nama": "Sand Reckoner Elite 2",
+    "nama": "Sand Reckoner",
     "id": "29E2",
     "b": 5,
     "harga": 52,
@@ -7960,7 +7960,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4141_marcil_1b.png"
   },
   {
-    "nama": "Marcille Elite 2",
+    "nama": "Marcille",
     "id": "29E2",
     "b": 6,
     "harga": 70.2,
@@ -7984,7 +7984,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4142_laios_1b.png"
   },
   {
-    "nama": "Laios Elite 2",
+    "nama": "Laios",
     "id": "29E2",
     "b": 5,
     "harga": 52,
@@ -8000,7 +8000,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4143_sensi_1b.png"
   },
   {
-    "nama": "Senshi Elite 2",
+    "nama": "Senshi",
     "id": "29E2",
     "b": 5,
     "harga": 52,
@@ -8016,7 +8016,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4144_chilc_1b.png"
   },
   {
-    "nama": "Chilchuck Elite 2",
+    "nama": "Chilchuck",
     "id": "29E2",
     "b": 5,
     "harga": 52,
@@ -8032,7 +8032,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4145_ulpia_1b.png"
   },
   {
-    "nama": "Ulpianus Elite 2",
+    "nama": "Ulpianus",
     "id": "30E2",
     "b": 6,
     "harga": 70.2,
@@ -8056,7 +8056,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4146_nymph_1b.png"
   },
   {
-    "nama": "Nymph Elite 2",
+    "nama": "Nymph",
     "id": "30E2",
     "b": 6,
     "harga": 70.2,
@@ -8088,7 +8088,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4147_mitm_1b.png"
   },
   {
-    "nama": "Mitm Elite 2",
+    "nama": "Mitm",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8112,7 +8112,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4148_philae_1b.png"
   },
   {
-    "nama": "Philae Elite 2",
+    "nama": "Philae",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8136,7 +8136,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_415_flint_1b.png"
   },
   {
-    "nama": "Flint Elite 2",
+    "nama": "Flint",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8160,7 +8160,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4151_tinman_1b.png"
   },
   {
-    "nama": "Tin Man Elite 2",
+    "nama": "Tin Man",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8184,7 +8184,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4155_talr_1b.png"
   },
   {
-    "nama": "Figurino Elite 2",
+    "nama": "Figurino",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8208,7 +8208,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_416_zumama_1b.png"
   },
   {
-    "nama": "Eunectes Elite 2",
+    "nama": "Eunectes",
     "id": "30E2",
     "b": 6,
     "harga": 70.2,
@@ -8232,7 +8232,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4162_cathy_1b.png"
   },
   {
-    "nama": "Catherine Elite 2",
+    "nama": "Catherine",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8256,7 +8256,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4163_rosesa_1b.png"
   },
   {
-    "nama": "Rose Salt Elite 2",
+    "nama": "Rose Salt",
     "id": "30E2",
     "b": 5,
     "harga": 52,
@@ -8280,7 +8280,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4164_tecno_1b.png"
   },
   {
-    "nama": "Tecno Elite 2",
+    "nama": "Tecno",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8296,7 +8296,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4165_ctrail_1b.png"
   },
   {
-    "nama": "Contrail Elite 2",
+    "nama": "Contrail",
     "id": "31E2",
     "b": 4,
     "harga": 20.2,
@@ -8320,7 +8320,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4171_wulfen_1b.png"
   },
   {
-    "nama": "Wulfenite Elite 2",
+    "nama": "Wulfenite",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8344,7 +8344,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4172_xingzh_1b.png"
   },
   {
-    "nama": "Xingzhu Elite 2",
+    "nama": "Xingzhu",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8368,7 +8368,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4173_nowell_1b.png"
   },
   {
-    "nama": "Nowell Elite 2",
+    "nama": "Nowell",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8392,7 +8392,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4177_brigid_1b.png"
   },
   {
-    "nama": "Brigid Elite 2",
+    "nama": "Brigid",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8416,7 +8416,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4178_alanna_1b.png"
   },
   {
-    "nama": "Alanna Elite 2",
+    "nama": "Alanna",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8440,7 +8440,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4179_monstr_1b.png"
   },
   {
-    "nama": "Mon3tr Elite 2",
+    "nama": "Mon3tr",
     "id": "31E2",
     "b": 6,
     "harga": 70.2,
@@ -8464,7 +8464,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4187_graceb_1b.png"
   },
   {
-    "nama": "Gracebearer Elite 2",
+    "nama": "Gracebearer",
     "id": "31E2",
     "b": 5,
     "harga": 52,
@@ -8496,7 +8496,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4191_tippi_1b.png"
   },
   {
-    "nama": "Tippi Elite 2",
+    "nama": "Tippi",
     "id": "32E2",
     "b": 5,
     "harga": 52,
@@ -8520,7 +8520,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4193_lemuen_1b.png"
   },
   {
-    "nama": "Lemuen Elite 2",
+    "nama": "Lemuen",
     "id": "32E2",
     "b": 6,
     "harga": 70.2,
@@ -8544,7 +8544,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4194_rmixer_1b.png"
   },
   {
-    "nama": "Sankta Miksaparato Elite 2",
+    "nama": "Sankta Miksaparato",
     "id": "32E2",
     "b": 6,
     "harga": 70.2,
@@ -8568,7 +8568,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_4198_christ_1b.png"
   },
   {
-    "nama": "Miss.Christine Elite 2",
+    "nama": "Miss.Christine",
     "id": "32E2",
     "b": 5,
     "harga": 52,
@@ -8592,7 +8592,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_420_flamtl_1b.png"
   },
   {
-    "nama": "Flametail Elite 2",
+    "nama": "Flametail",
     "id": "32E2",
     "b": 6,
     "harga": 70.2,
@@ -8616,7 +8616,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_421_crow_1b.png"
   },
   {
-    "nama": "La Pluma Elite 2",
+    "nama": "La Pluma",
     "id": "32E2",
     "b": 5,
     "harga": 52,
@@ -8640,7 +8640,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_422_aurora_1b.png"
   },
   {
-    "nama": "Aurora Elite 2",
+    "nama": "Aurora",
     "id": "32E2",
     "b": 5,
     "harga": 52,
@@ -8664,7 +8664,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_423_blemsh_1b.png"
   },
   {
-    "nama": "Blemishine Elite 2",
+    "nama": "Blemishine",
     "id": "32E2",
     "b": 6,
     "harga": 70.2,
@@ -8696,7 +8696,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_426_billro_1b.png"
   },
   {
-    "nama": "Carnelian Elite 2",
+    "nama": "Carnelian",
     "id": "32E2",
     "b": 6,
     "harga": 70.2,
@@ -8728,7 +8728,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_427_vigil_1b.png"
   },
   {
-    "nama": "Vigil Elite 2",
+    "nama": "Vigil",
     "id": "32E2",
     "b": 6,
     "harga": 70.2,
@@ -8752,7 +8752,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_430_fartth_1b.png"
   },
   {
-    "nama": "Fartooth Elite 2",
+    "nama": "Fartooth",
     "id": "33E2",
     "b": 6,
     "harga": 70.2,
@@ -8776,7 +8776,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_431_ashlok_1b.png"
   },
   {
-    "nama": "Ashlock Elite 2",
+    "nama": "Ashlock",
     "id": "33E2",
     "b": 5,
     "harga": 52,
@@ -8800,7 +8800,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_433_windft_1b.png"
   },
   {
-    "nama": "Windflit Elite 2",
+    "nama": "Windflit",
     "id": "33E2",
     "b": 5,
     "harga": 52,
@@ -8816,7 +8816,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_436_whispr_1b.png"
   },
   {
-    "nama": "Whisperain Elite 2",
+    "nama": "Whisperain",
     "id": "33E2",
     "b": 5,
     "harga": 52,
@@ -8848,7 +8848,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_437_mizuki_1b.png"
   },
   {
-    "nama": "Mizuki Elite 2",
+    "nama": "Mizuki",
     "id": "33E2",
     "b": 6,
     "harga": 70.2,
@@ -8880,7 +8880,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_440_pinecn_1b.png"
   },
   {
-    "nama": "Pinecone Elite 2",
+    "nama": "Pinecone",
     "id": "33E2",
     "b": 4,
     "harga": 20.2,
@@ -8912,7 +8912,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_445_wscoot_1b.png"
   },
   {
-    "nama": "Windscoot Elite 2",
+    "nama": "Windscoot",
     "id": "33E2",
     "b": 4,
     "harga": 20.2,
@@ -8936,7 +8936,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_446_aroma_1b.png"
   },
   {
-    "nama": "Aroma Elite 2",
+    "nama": "Aroma",
     "id": "33E2",
     "b": 5,
     "harga": 52,
@@ -8960,7 +8960,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_449_glider_1b.png"
   },
   {
-    "nama": "Honeyberry Elite 2",
+    "nama": "Honeyberry",
     "id": "33E2",
     "b": 5,
     "harga": 52,
@@ -8992,7 +8992,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_450_necras_1b.png"
   },
   {
-    "nama": "Necrass Elite 2",
+    "nama": "Necrass",
     "id": "33E2",
     "b": 6,
     "harga": 70.2,
@@ -9024,7 +9024,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_451_robin_1b.png"
   },
   {
-    "nama": "Robin Elite 2",
+    "nama": "Robin",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9048,7 +9048,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_452_bstalk_1b.png"
   },
   {
-    "nama": "Beanstalk Elite 2",
+    "nama": "Beanstalk",
     "id": "34E2",
     "b": 4,
     "harga": 20.2,
@@ -9080,7 +9080,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_455_nothin_1b.png"
   },
   {
-    "nama": "Mr. Nothing Elite 2",
+    "nama": "Mr. Nothing",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9104,7 +9104,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_456_ash_1b.png"
   },
   {
-    "nama": "Ash Elite 2",
+    "nama": "Ash",
     "id": "34E2",
     "b": 6,
     "harga": 70.2,
@@ -9128,7 +9128,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_457_blitz_1b.png"
   },
   {
-    "nama": "Blitz Elite 2",
+    "nama": "Blitz",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9144,7 +9144,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_458_rfrost_1b.png"
   },
   {
-    "nama": "Frost Elite 2",
+    "nama": "Frost",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9160,7 +9160,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_459_tachak_1b.png"
   },
   {
-    "nama": "Tachanka Elite 2",
+    "nama": "Tachanka",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9184,7 +9184,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_464_cement_1b.png"
   },
   {
-    "nama": "Cement Elite 2",
+    "nama": "Cement",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9208,7 +9208,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_466_qanik_1b.png"
   },
   {
-    "nama": "Qanipalaat Elite 2",
+    "nama": "Qanipalaat",
     "id": "34E2",
     "b": 5,
     "harga": 52,
@@ -9232,7 +9232,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_469_indigo_1b.png"
   },
   {
-    "nama": "Indigo Elite 2",
+    "nama": "Indigo",
     "id": "34E2",
     "b": 4,
     "harga": 20.2,
@@ -9256,7 +9256,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_472_pasngr_1b.png"
   },
   {
-    "nama": "Passenger Elite 2",
+    "nama": "Passenger",
     "id": "35E2",
     "b": 6,
     "harga": 70.2,
@@ -9280,7 +9280,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_473_mberry_1b.png"
   },
   {
-    "nama": "Mulberry Elite 2",
+    "nama": "Mulberry",
     "id": "35E2",
     "b": 5,
     "harga": 52,
@@ -9312,7 +9312,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_474_glady_1b.png"
   },
   {
-    "nama": "Gladiia Elite 2",
+    "nama": "Gladiia",
     "id": "35E2",
     "b": 6,
     "harga": 70.2,
@@ -9344,7 +9344,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_475_akafyu_1b.png"
   },
   {
-    "nama": "Akafuyu Elite 2",
+    "nama": "Akafuyu",
     "id": "35E2",
     "b": 5,
     "harga": 52,
@@ -9368,7 +9368,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_476_blkngt_1b.png"
   },
   {
-    "nama": "Blacknight Elite 2",
+    "nama": "Blacknight",
     "id": "35E2",
     "b": 5,
     "harga": 52,
@@ -9400,7 +9400,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_478_kirara_1b.png"
   },
   {
-    "nama": "Kirara Elite 2",
+    "nama": "Kirara",
     "id": "35E2",
     "b": 5,
     "harga": 52,
@@ -9432,7 +9432,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_479_sleach_1b.png"
   },
   {
-    "nama": "Saileach Elite 2",
+    "nama": "Saileach",
     "id": "35E2",
     "b": 6,
     "harga": 70.2,
@@ -9464,7 +9464,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_484_robrta_1b.png"
   },
   {
-    "nama": "Roberta Elite 2",
+    "nama": "Roberta",
     "id": "35E2",
     "b": 4,
     "harga": 20.2,
@@ -9496,7 +9496,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_485_pallas_1b.png"
   },
   {
-    "nama": "Pallas Elite 2",
+    "nama": "Pallas",
     "id": "35E2",
     "b": 6,
     "harga": 70.2,
@@ -9512,7 +9512,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_485_pallas_epoque%2312b.png"
   },
   {
-    "nama": "Pallas A Drip of Orea and Potamous",
+    "nama": "Pallas A Drip of Orea and",
     "id": "358S2",
     "b": 6,
     "harga": 70.2,
@@ -9528,7 +9528,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_486_takila_1b.png"
   },
   {
-    "nama": "Tequila Elite 2",
+    "nama": "Tequila",
     "id": "35E2",
     "b": 5,
     "harga": 52,
@@ -9560,7 +9560,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_487_bobb_1b.png"
   },
   {
-    "nama": "Bobbing Elite 2",
+    "nama": "Bobbing",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9584,7 +9584,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_488_buildr_1b.png"
   },
   {
-    "nama": "Poncirus Elite 2",
+    "nama": "Poncirus",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9608,7 +9608,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_489_serum_1b.png"
   },
   {
-    "nama": "Corroserum Elite 2",
+    "nama": "Corroserum",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9632,7 +9632,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_491_humus_1b.png"
   },
   {
-    "nama": "Humus Elite 2",
+    "nama": "Humus",
     "id": "36E2",
     "b": 4,
     "harga": 20.2,
@@ -9656,7 +9656,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_492_quercu_1b.png"
   },
   {
-    "nama": "Quercus Elite 2",
+    "nama": "Quercus",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9688,7 +9688,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_493_firwhl_1b.png"
   },
   {
-    "nama": "Firewhistle Elite 2",
+    "nama": "Firewhistle",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9704,7 +9704,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_494_vendla_1b.png"
   },
   {
-    "nama": "Vendela Elite 2",
+    "nama": "Vendela",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9728,7 +9728,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_496_wildmn_1b.png"
   },
   {
-    "nama": "Wild Mane Elite 2",
+    "nama": "Wild Mane",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9752,7 +9752,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_497_ctable_1b.png"
   },
   {
-    "nama": "Cantabile Elite 2",
+    "nama": "Cantabile",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9784,7 +9784,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_498_inside_1b.png"
   },
   {
-    "nama": "Insider Elite 2",
+    "nama": "Insider",
     "id": "36E2",
     "b": 5,
     "harga": 52,
@@ -9816,7 +9816,7 @@
     "card": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/skin/char_499_kaitou_1b.png"
   },
   {
-    "nama": "Diamante Elite 2",
+    "nama": "Diamante",
     "id": "37E2",
     "b": 5,
     "harga": 52,
